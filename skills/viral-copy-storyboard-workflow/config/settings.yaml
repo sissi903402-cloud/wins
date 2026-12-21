@@ -1,5 +1,6 @@
 min_shots: 10
-target_chars_per_shot: [35, 60]
+shot_density: balanced
+target_chars_per_shot: [45, 65]
 dependency:
   name: "storyboard-visual-director"
   sibling_path_from_skill_root: '../storyboard-visual-director'
@@ -13,7 +14,7 @@ interaction:
   visible_compliance: "summary_card"
   strict_baseline_when_douyin_selected: true
   max_character_candidates: 5
-  visual_style_candidates: 5
+  visual_style_candidates: 4
   require_stage_start_confirmation: false
   require_stage_completion_confirmation: false
   allow_cross_stage_autopilot: true

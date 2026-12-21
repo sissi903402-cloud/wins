@@ -16,6 +16,22 @@ function isWellFormedUnicode(text) {
   return true;
 }
 
+// Advisory only. A short dramatic beat can merit its own image.
+function reviewDensity(lengths, units) {
+  const total = lengths.reduce((a, b) => a + b, 0);
+  const min = Math.max(10, Math.ceil(total / 65));
+  const max = Math.max(min, Math.round(total / 45));
+  const adjacent = [];
+  for (let i = 1; i < lengths.length; i++) {
+    const shortPair = lengths[i - 1] < 45 && lengths[i] < 45 && lengths[i - 1] + lengths[i] <= 65;
+    const subject = units?.[i]?.primarySubject;
+    const sameSubject = Boolean(subject && subject === units[i - 1]?.primarySubject);
+    if (shortPair || sameSubject) adjacent.push({ shots: [i, i + 1], shortPair, sameSubject });
+  }
+  return { mode: 'balanced', referenceShots: [min, max], reviewHighCount: lengths.length > max,
+    imagesBeforeSubstitution: lengths.length, adjacent };
+}
+
 function validateShots(source, shots, options = {}) {
   if (typeof source !== 'string') {
     throw new TypeError('source must be a string');
@@ -90,6 +106,7 @@ function validateShots(source, shots, options = {}) {
 
   return {
     valid: errors.length === 0,
+    ...(options.reviewDensity ? { densityReview: reviewDensity(lengths, options.narrativeUnitDecisions) } : {}),
     cleanedSource,
     shotCount: shots.length,
     concatenated,
@@ -122,7 +139,7 @@ function runCli() {
     }
   });
 
-  const result = validateShots(input.source, input.shots);
+  const result = validateShots(input.source, input.shots, { reviewDensity: input.reviewDensity === true || Array.isArray(input.narrativeUnitDecisions), narrativeUnitDecisions: input.narrativeUnitDecisions });
   process.stdout.write(`${JSON.stringify(result)}\n`);
   if (!result.valid) {
     process.exitCode = 1;
@@ -139,3 +156,4 @@ if (require.main === module) {
 }
 
 module.exports = { cleanSource, validateShots };
+

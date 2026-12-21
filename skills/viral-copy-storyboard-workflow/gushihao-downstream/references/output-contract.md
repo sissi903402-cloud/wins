@@ -39,7 +39,7 @@
 
 ### 第三部分
 
-第三部分只消费当前有效分镜和 `visual_style_brief`。建立 `continuityCard`、`visualLanguageBible` 与 `silentRetellCheck`，为每镜生成独立完整中文提示词。每条保留 `narrativeUnitId`、`narrativeTask`、`frozenMoment`、`visibleEvidence`、`primaryVisibleChange`、`visualType`、`visualProgressionIds` 和 `inferredDetails` 等内部记录。
+第三部分消费当前有效分镜和 `visual_style_brief`，有荐书时另按 [商品实拍规则](book-visuals.md) 在交付说明中单列实拍替换镜号与素材，保持原有生图文件格式。建立 `continuityCard`、`visualLanguageBible` 与 `silentRetellCheck`，为每镜生成独立完整中文提示词。每条保留 `narrativeUnitId`、`narrativeTask`、`frozenMoment`、`visibleEvidence`、`primaryVisibleChange`、`visualType`、`visualProgressionIds` 和 `inferredDetails` 等内部记录。
 
 先做画面构成检查；失败时重写，不得展示、不得进入合规审核。随后依次运行 `validate-story-visual-quality.js`、`validate-part3-prompts.js`、合规审核和 `build-part3-output.js`。人物镜头执行亚洲面孔默认规则；受限人物使用 `restricted_symbolic`，以建筑、场景、物件、背影或群体关系表达，不得生成可辨识正脸、仿真肖像或冒充档案原照。
 

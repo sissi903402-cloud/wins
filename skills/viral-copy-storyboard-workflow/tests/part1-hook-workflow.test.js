@@ -49,7 +49,7 @@ test('pre-checks and then verbatim-locks the selected original opening', () => {
 test('verifies facts in all three rewrite modes while keeping verification language out of final copy', () => {
   const rules = read(path.join('references', 'part1-rewriting.md'));
 
-  assert.match(rules, /二创、伪原创、伪原创2\.0和故事爆款复刻[\s\S]*真实人物[\s\S]*历史事件[\s\S]*数据[\s\S]*具体事实/);
+  assert.match(rules, /二创、伪原创、伪原创（同一人物）和故事爆款复刻[\s\S]*真实人物[\s\S]*历史事件[\s\S]*数据[\s\S]*具体事实/);
   assert.match(rules, /二创[\s\S]*纠错[\s\S]*必要背景/);
   assert.match(rules, /伪原创[\s\S]*新的真实素材/);
   assert.match(rules, /根据资料[\s\S]*据公开资料[\s\S]*公开显示[\s\S]*经证实[\s\S]*有证据表明/);

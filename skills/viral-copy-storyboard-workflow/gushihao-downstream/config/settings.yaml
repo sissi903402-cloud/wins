@@ -1,5 +1,6 @@
 min_shots: 10
-target_chars_per_shot: [35, 60]
+shot_density: balanced
+target_chars_per_shot: [45, 65]
 visual_defaults:
   default_aspect_ratio: "9:16"
   selection_required: true

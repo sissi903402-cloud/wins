@@ -77,6 +77,10 @@ description: Use when a user says “故事号爆skill”, “调用故事号爆
 
 ### 阶段二：分镜
 
+默认均衡分镜，按一张静态图能否讲清来切分。普通段落每镜参考45—65字。依 part2-shot-splitting.md 完成冗余与生图成本复核，读取 validate-shots.js 的 densityReview，修订后重跑。用户指定镜数或密度优先。
+
+有荐书的篇章先读 [少量商品图的剪辑规则](references/book-visuals.md)，在第二、三阶段及导出时执行。
+
 只从当前有效第一部分拆镜。逐字守恒，按新信息形成叙事单元，并建立角色、物件、环境、状态变化、视觉接力和记忆点。依次运行：
 
 1. `node scripts/validate-shots.js`
@@ -88,7 +92,7 @@ description: Use when a user says “故事号爆skill”, “调用故事号爆
 
 ### 阶段三：图片提示词
 
-用户选定风格后进入 `AUTO_PART3_PART4`。第三部分只读取当前有效分镜、视觉风格和人物资料，建立项目级 `visualLanguageBible`、`visual_composition_brief`、`coreCharacters` 和 `visualProgressionDecisions`；逐镜记录 `characterIds`、`primaryCharacterId` 与 `visualProgressionIds`，再生成独立完整的中文提示词。保持角色、时代和服装连续，使相邻镜头通过动作、视线、物件、空间或结果完成视觉接力。
+用户选定风格后进入 `AUTO_PART3_PART4`。第三部分读取当前有效分镜、视觉风格和人物资料，含荐书时另读 bookBrief 和实拍清单，建立项目级 `visualLanguageBible`、`visual_composition_brief`、`coreCharacters` 和 `visualProgressionDecisions`；逐镜记录 `characterIds`、`primaryCharacterId` 与 `visualProgressionIds`，再生成独立完整的中文提示词。保持角色、时代和服装连续，使相邻镜头通过动作、视线、物件、空间或结果完成视觉接力。
 
 故事后文存在明确主体形象或群像时，第一帧必须出现人物、角色或群像；有主体的故事中，无人物镜头不超过20%且不得连续。普通人物站立、无叙事信息空镜、连续两镜人物居中、连续两镜同一空间、只能依靠旁白才能理解，都属于需重写风险。画面构成检查失败时，在已确认设置内重写相关提示词并重新检查，未通过不得展示或进入合规审核。
 
@@ -101,6 +105,8 @@ description: Use when a user says “故事号爆skill”, “调用故事号爆
 只读取当前有效第一部分，分别生成并审核抖音、视频号、小红书发布内容。第三部分完成后保存前三部分并自动进入平台发布内容；不得把分镜或图片提示词反向写进发布文案。通过后自动保存，无需用户确认。
 
 ### 阶段五：封面
+
+上下篇、上中下篇必须先读 [系列封面](references/series-covers.md)，在同一关口统一选主标题、分篇选悬念、逐篇标明篇次。系列使用该规则组织下述10组选项。
 
 封面默认生成。进入 `COVER_TEXT_OPTIONS` 后，生成并审核10组“大标题＋小号悬念文案”，等待用户单选1组。系统先完成六种模板的推荐与理由，随后沿用第三部分风格自动生成封面、完成图像检查、组合复审和自动导出；只有 `publication_ready` 才进入 `FINAL`。
 

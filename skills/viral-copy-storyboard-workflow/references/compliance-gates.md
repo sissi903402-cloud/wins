@@ -6,7 +6,7 @@
 
 所有普通创作关口使用 `stage: candidate_generation`；最终实际组合使用 `stage: publication_ready`。以当前内容哈希或等价稳定标识作为 `revision`。任何 Hook、正文、标题、画面描述、提示词、封面、商业目的、受众、平台或发布条件变化，都产生新 revision，并使对应旧审核失效。
 
-三集连载模式使用三个独立 unit 组，metadata 必须包含唯一 `episode_id`：上集为 `upper`、中集为 `middle`、下集为 `lower`。`TOPIC_SCREEN` 同时审查逐集文本与三集组合语境；任一集为 T2/T3 时整套暂停。第一至第五部分仍逐集审核，不能用一集 PASS 替代另一集。最终 `publication_ready` 必须三集全部 PASS，并完成共同人物、事实、时间线、伏笔、结局和视觉连续性复核，整套才可进入 `FINAL`。
+两篇或三篇连载按实际篇数使用独立 unit 组，metadata 必须包含唯一 `episode_id`：上集为 `upper`、中集为 `middle`、下集为 `lower`。`TOPIC_SCREEN` 同时审查逐集文本与三集组合语境；任一集为 T2/T3 时整套暂停。第一至第五部分仍逐集审核，不能用一集 PASS 替代另一集。最终 `publication_ready` 必须三集全部 PASS，并完成共同人物、事实、时间线、伏笔、结局和视觉连续性复核，整套才可进入 `FINAL`。
 
 ## 固定循环
 

@@ -13,7 +13,7 @@ test('keeps legacy pseudo-original mode and adds a separate 2.0 mode', () => {
   const rules = read(path.join('references', 'part1-rewriting.md'));
 
   assert.match(rules, /## 伪原创\s[\s\S]*保持段落数[\s\S]*段落功能[\s\S]*情绪弧线/);
-  assert.match(rules, /## 伪原创2\.0/);
+  assert.match(rules, /## 伪原创（同一人物）/);
   assert.match(rules, /受众需求/);
   assert.match(rules, /传播机制/);
   assert.match(rules, /信息路径/);
@@ -45,7 +45,7 @@ test('entrypoint routes pseudo-original writing through the strengthened origina
 
   assert.match(skill, /PART1_SETUP_PENDING[\s\S]*创作模式[\s\S]*项目目录/);
   assert.match(skill, /REVIEW_PART1[\s\S]*等待用户确认或调整/);
-  assert.match(skill, /伪原创2\.0/);
+  assert.match(skill, /伪原创（同一人物）/);
   assert.match(rules, /原创独立/);
   assert.match(rules, /信息路径/);
   assert.match(rules, /五轮自检/);
