@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI真人微型剧情冲突描述"
+  short_description: "为短视频产品广告生成3-8秒真人冲突瞬间。"
+  default_prompt: "使用 $chongtu-skill，根据产品信息生成3-8秒AI真人微型剧情冲突描述。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,73 @@
+{
+  "id": "TECH-0025",
+  "category": "techniques",
+  "title": "字幕卡片与知识可视化",
+  "mechanism": "用字幕层级、知识卡、板书、分屏和图示同步表达核心关系，使抽象财经概念更容易扫描和复看。",
+  "steps": [
+    "提炼每段关键词",
+    "选择字幕卡片板书或图示",
+    "遵守平台安全区和可读性",
+    "确保视觉与口播同步",
+    "核对图表事实"
+  ],
+  "applicable_contexts": [
+    "图文视频",
+    "公式讲解",
+    "对比内容",
+    "知识卡内容"
+  ],
+  "failure_conditions": [
+    "字幕过长或遮脸",
+    "视觉元素超过认知负荷",
+    "图表没有口径",
+    "动画喧宾夺主"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "字幕",
+    "知识卡",
+    "可视化"
+  ],
+  "status": "approved",
+  "notes": "字幕15字、金句停留3秒和下方三分之一均为测试起点，应按画幅、字号和平台UI调整。",
+  "formula": "关键词 → 视觉形式 → 安全区 → 视听同步 → 事实核对",
+  "related_existing_cards": [
+    "TECH-0012"
+  ],
+  "technique_variants": [
+    "AG12 可截图金句",
+    "DD06 可截图金句",
+    "DD16 知识点卡片",
+    "DD18 时间戳重点",
+    "DT11 字幕安全位置",
+    "DT12 控制单行字幕长度",
+    "DT13 高对比字幕",
+    "DT14 金句字幕延长停留",
+    "DT15 开头字幕同步",
+    "MI11 进度条",
+    "MI12 知识点卡片",
+    "MI13 分屏对比",
+    "MI14 时间戳字幕",
+    "PR06 金句高亮",
+    "PR07 关键词加粗",
+    "PR08 数字单独放大",
+    "PR09 思维导图式字幕",
+    "MX11 板书手写笔记",
+    "MX12 像素动画具象化",
+    "MX14 画面解说同步"
+  ],
+  "supplemental_observations": [
+    "知识可视化：用板书、思维导图和重点字幕辅助理解"
+  ],
+  "approved_at": "2026-10-30T07:36:20.779435+00:00"
+}

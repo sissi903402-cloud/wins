@@ -1,0 +1,19 @@
+{
+  "id": "PSY-0021",
+  "category": "psychology",
+  "title": "社会比较与选择参照",
+  "mechanism": "借助相似人群、正反方案或时间结果建立参照系，帮助受众看见选择差异，但不把比较变成羞辱或虚假焦虑。",
+  "steps": ["选择与受众真正可比的参照对象", "统一比较口径和背景条件", "展示不同选择及后果", "引导受众按自身条件判断"],
+  "applicable_contexts": ["消费选择", "职业与副业决策", "财富阶段比较", "A/B观点讨论"],
+  "failure_conditions": ["忽略起点差异制造同辈焦虑", "用极端个案代表多数", "把复杂决策强行简化为二选一"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "career", "business"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "社会比较", "参照", "选择"],
+  "status": "pending",
+  "notes": "比较用于澄清变量，不以贬低普通人或制造优越感为目标。",
+  "formula": "可比对象 → 统一条件 → 选择差异 → 结果差异 → 个体判断",
+  "related_existing_cards": ["PSY-0005"],
+  "psychology_variants": ["11 同辈压力心理", "18 对比反差心理", "25 从众心理", "29 选择困难心理", "37 对比优越感心理", "42 正反对照心理", "57 对比参照心理", "74 对比反差心理", "76 从众心理", "79 选择困难心理", "89 对比数字心理"]
+}

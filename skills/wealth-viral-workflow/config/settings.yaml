@@ -1,0 +1,29 @@
+min_shots: 10
+target_chars_per_shot: [35, 60]
+wealth_content_studio:
+  name: "wealth-content-studio"
+  sibling_path_from_skill_root: '../wealth-content-studio'
+dontbesilent:
+  name: "dontbesilent"
+  sibling_path_from_skill_root: '../dontbesilent'
+dependency:
+  name: "storyboard-visual-director"
+  sibling_path_from_skill_root: '../storyboard-visual-director'
+compliance:
+  name: "cn-content-compliance"
+  mode: "review_and_rewrite"
+  max_rounds: 2
+  platforms: ["douyin", "wechat_channels", "xiaohongshu"]
+interaction:
+  mode: "core_human_gates_with_autopilot"
+  visible_compliance: "summary_card"
+  strict_baseline_when_douyin_selected: true
+  visual_style_candidates: 5
+  require_stage_start_confirmation: false
+  require_stage_completion_confirmation: false
+  allow_cross_stage_autopilot: true
+
+production:
+  composition: C
+  style_catalog: references/styles.md
+  verify_delivery: true

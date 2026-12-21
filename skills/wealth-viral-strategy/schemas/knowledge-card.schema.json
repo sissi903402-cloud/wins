@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KnowledgeCard",
+  "type": "object",
+  "required": [
+    "id",
+    "category",
+    "title",
+    "mechanism",
+    "steps",
+    "applicable_contexts",
+    "failure_conditions",
+    "source_ids",
+    "source_domain",
+    "target_domains",
+    "evidence_level",
+    "tags",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[0-9]{4,}$"
+    },
+    "category": {
+      "enum": [
+        "topics",
+        "hooks",
+        "structures",
+        "psychology",
+        "techniques",
+        "cases"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "mechanism": {
+      "type": "string",
+      "minLength": 15
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "applicable_contexts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "failure_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "source_domain": {
+      "type": "string"
+    },
+    "target_domains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "evidence_level": {
+      "enum": [
+        "hypothesis",
+        "observed",
+        "validated"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "approved"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

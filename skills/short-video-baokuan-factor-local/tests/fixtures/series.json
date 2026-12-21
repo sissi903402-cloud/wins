@@ -1,0 +1,14 @@
+{
+  "seriesMechanism": {
+    "trackingQuestion": "跨集持续追踪的单一问题。",
+    "informationDelay": "上集留下问题，下集前段兑现第一层答案。",
+    "actionChain": "进入任务—遇到阻力—采取行动—阶段结果。",
+    "emotionCurve": "疑问—紧张—阶段释放—收束。",
+    "keyObjects": ["关键物件"],
+    "endingCallback": "结尾回到开头问题。",
+    "episodeFunctions": [
+      {"episodeId": "upper", "function": "提出异常并启动行动"},
+      {"episodeId": "lower", "function": "兑现问题并完成结局"}
+    ]
+  }
+}

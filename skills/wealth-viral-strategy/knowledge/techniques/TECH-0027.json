@@ -1,0 +1,52 @@
+{
+  "id": "TECH-0027",
+  "category": "techniques",
+  "title": "人声音乐与听觉层级",
+  "mechanism": "以清晰人声为中心，用低干扰音乐、适量音效和自然淡出建立听觉层级，并遵守版权要求。",
+  "steps": [
+    "先处理人声和环境噪声",
+    "选择与情绪匹配且可授权的音乐",
+    "控制音乐不遮挡人声",
+    "只在必要处使用音效",
+    "检查耳机和外放"
+  ],
+  "applicable_contexts": [
+    "知识口播",
+    "故事内容",
+    "短视频后期"
+  ],
+  "failure_conditions": [
+    "音乐抢人声",
+    "过度混响降低清晰度",
+    "音效过密",
+    "使用未授权音乐"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "人声",
+    "BGM",
+    "音效"
+  ],
+  "status": "approved",
+  "notes": "音乐为人声三分之一仅作测试起点；声音先出或画面先出都需围绕开场目标测试。",
+  "formula": "清晰人声 → 授权音乐 → 音量层级 → 必要音效 → 多设备检查",
+  "technique_variants": [
+    "DT19 音频先出作为可测试方案",
+    "PR11 BGM优先低干扰纯音乐",
+    "PR12 音效配合重点",
+    "PR13 人声处理干净",
+    "PR14 情绪与BGM匹配",
+    "PR15 结尾音乐渐弱"
+  ],
+  "approved_at": "2026-10-30T07:36:20.908010+00:00"
+}

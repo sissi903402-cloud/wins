@@ -1,0 +1,549 @@
+{
+  "copyRevision": 7,
+  "level": "B",
+  "copy": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+  "sourceCopy": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+  "sourceExclusions": [],
+  "interactionRecords": [],
+  "draftCopy": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+  "sentences": [
+    "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。",
+    "灯一灭，他没有后退，反而带着两个人摸进风雪里。",
+    "可他们刚到半山腰，身后的退路就被炮火截断。",
+    "那一刻他可能已经明白，继续向前意味着什么。",
+    "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。"
+  ],
+  "paragraphs": [
+    "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。"
+  ],
+  "factRegistry": {
+    "revision": "facts-r7",
+    "facts": [
+      {"factId":"fact-signal","statement":"山口最后一盏信号灯熄灭","sourceIds":["source-signal"]},
+      {"factId":"fact-choice-forward","statement":"送名单的人没有后退并继续进山","sourceIds":["source-choice"]},
+      {"factId":"fact-road-cut","statement":"三人到半山腰后退路被截断","sourceIds":["source-road"]},
+      {"factId":"fact-list-delivered","statement":"名单送到但只有两个人回来","sourceIds":["source-result"]}
+    ]
+  },
+  "selectedStoryHandoff": {
+    "status":"PASS","selectedCandidateId":"A01","candidateRevision":"candidate-r7","factRegistryRevision":"facts-r7",
+    "episodeId":"single","mainlinePromise":"信号灯熄灭后名单能不能送到，最后几个人回来",
+    "nodeIds":["node-choice","node-road","node-result"],"protectedNarrativeSpaceIds":["space-psychology"],
+    "bookConversionRequired":false
+  },
+  "part1MaterialRealizationMap": {
+    "status":"PASS","selectedCandidateId":"A01","candidateRevision":"candidate-r7","copyRevision":7,"fixedStageFormulaApplied":false,
+    "nodes":[
+      {"nodeId":"node-choice","factId":"fact-choice-forward","realizationMode":"direct","storyProgressionBeatIds":["beat-1"],"sentenceIndexes":[2],"evidenceQuotes":["他没有后退","摸进风雪里"],"contribution":"让人物在灯灭后真正继续任务"},
+      {"nodeId":"node-road","factId":"fact-road-cut","realizationMode":"direct","storyProgressionBeatIds":["beat-2"],"sentenceIndexes":[3],"evidenceQuotes":["退路就被炮火截断"],"contribution":"把任务代价推进到无法原路返回"},
+      {"nodeId":"node-result","factId":"fact-list-delivered","realizationMode":"direct","storyProgressionBeatIds":["beat-3"],"sentenceIndexes":[5],"evidenceQuotes":["名单送了出去","只看见两个人回来"],"contribution":"兑现任务结果和人员代价"}
+    ],
+    "omittedNodeIds":[]
+  },
+  "storyVoicePlan": {
+    "status":"PASS","fixedVoiceFormulaApplied":false,"voiceKey":"close-plain-storyteller","audience":"中老年历史故事观众",
+    "narrativeDistance":"贴近送名单的人，但不冒充人物原话","rhythmRationale":"用灯灭、进山、断路和送达形成长短变化，不统一切短句。",
+    "concreteLanguageRationale":"用摸进风雪、退路截断、名单送到和回来人数讲处境。","referenceMechanismIds":["factor-spoken-action"]
+  },
+  "storyVoiceRealizationRecords": [
+    {"paragraphIndex":1,"paragraphText":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","voiceKey":"close-plain-storyteller","concreteVerbEvidenceQuote":"摸进风雪里","oralEvidenceQuote":"他没有后退","voiceContinuityExplanation":"同一个讲述者从灯灭讲到送达，始终用人物动作和看得见的结果推进。","segmentType":"story","status":"PASS"}
+  ],
+  "bookConversionRealizationRecord": {
+    "status":"PASS","applicability":"absent","segmentSentenceIndexes":[],"reason":"当前测试故事没有图书商品任务。"
+  },
+  "dimensions": [
+    {
+      "id": "hook_fulfillment",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。"
+      ]
+    },
+    {
+      "id": "storytelling_tone",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "灯一灭，他没有后退，反而带着两个人摸进风雪里。"
+      ]
+    },
+    {
+      "id": "retention_progression",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "可他们刚到半山腰，身后的退路就被炮火截断。"
+      ]
+    },
+    {
+      "id": "emotional_progression",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。"
+      ]
+    },
+    {
+      "id": "bounded_psychology",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "那一刻他可能已经明白，继续向前意味着什么。"
+      ]
+    },
+    {
+      "id": "sentence_continuity",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "灯一灭，他没有后退，反而带着两个人摸进风雪里。"
+      ]
+    },
+    {
+      "id": "paragraph_progression",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。"
+      ]
+    },
+    {
+      "id": "story_delivery",
+      "status": "PASS",
+      "evidenceQuotes": [
+        "可他们刚到半山腰，身后的退路就被炮火截断。"
+      ]
+    }
+  ],
+  "sentenceContinuityPlan": {
+    "fixedContinuityFormulaApplied": false,
+    "rationale": "根据每对相邻句实际存在的人物、任务、处境和结果承接逐对判断，不规定统一连接类型或顺序。"
+  },
+  "sentenceContinuityRecords": [
+    {
+      "fromIndex": 1,
+      "toIndex": 2,
+      "mode": "result_to_consequence",
+      "fromCarry": {"description":"信号灯熄灭后任务是否继续仍未解决","evidenceQuote":"信号灯突然灭了"},
+      "toDevelopment": {"description":"人物没有撤退并继续进山","evidenceQuote":"他没有后退"},
+      "continuityAnchor": {"type":"person","id":"lead","label":"送名单的人","fromEvidenceQuote":"他","toEvidenceQuote":"他"},
+      "bridgeExplanation": "前句把送名单的人留在灯灭后的选择上，后句直接给出他的选择。",
+      "status": "PASS"
+    },
+    {
+      "fromIndex": 2,
+      "toIndex": 3,
+      "mode": "same_carrier_progression",
+      "fromCarry": {"description":"三个人已经进入风雪中的山路","evidenceQuote":"带着两个人摸进风雪里"},
+      "toDevelopment": {"description":"同一组三人抵达半山腰后退路被截","evidenceQuote":"他们刚到半山腰"},
+      "continuityAnchor": {"type":"core_group","id":"lead-group","label":"送名单的三个人","fromEvidenceQuote":"带着两个人","toEvidenceQuote":"他们"},
+      "bridgeExplanation": "后句的“他们”继续指前句正在进山的三个人。",
+      "status": "PASS"
+    },
+    {
+      "fromIndex": 3,
+      "toIndex": 4,
+      "mode": "other_material_driven",
+      "fromCarry": {"description":"退路被截使继续前进的代价变得具体","evidenceQuote":"退路就被炮火截断"},
+      "toDevelopment": {"description":"叙述收紧到领头者对继续前进的认识","evidenceQuote":"继续向前意味着什么"},
+      "continuityAnchor": {"type":"story_promise","id":"deliver-list","label":"名单能否送到","fromEvidenceQuote":"退路","toEvidenceQuote":"继续向前"},
+      "bridgeExplanation": "前句改变送名单任务的处境，后句紧接这个处境落到领头者身上。",
+      "materialDrivenReason": "当前内容需要从三人的共同危险收紧到领头者下一步选择，没有套固定人物交接方式。",
+      "status": "PASS"
+    },
+    {
+      "fromIndex": 4,
+      "toIndex": 5,
+      "mode": "result_to_consequence",
+      "fromCarry": {"description":"继续前进的代价尚未得到结果","evidenceQuote":"继续向前意味着什么"},
+      "toDevelopment": {"description":"名单送到并显出回来人数减少的代价","evidenceQuote":"只看见两个人回来"},
+      "continuityAnchor": {"type":"person","id":"lead","label":"送名单的人","fromEvidenceQuote":"他","toEvidenceQuote":"他"},
+      "bridgeExplanation": "前句把问题停在他继续前进的代价，后句直接交代他的任务结果和人员代价。",
+      "status": "PASS"
+    }
+  ],
+  "paragraphProgressionRecords": [
+    {
+      "paragraphIndex": 1,
+      "paragraphText": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+      "paragraphRole": "action_progression",
+      "entryConnection": {
+        "type": "hook_promise",
+        "previousEvidenceQuote": null,
+        "currentEvidenceQuote": "所有人都以为他会立刻撤退",
+        "continuesHookPromise": true
+      },
+      "newDevelopment": {
+        "value": "信号灯熄灭后人物仍进山，退路被截断后继续送名单",
+        "evidenceQuote": "他没有后退，反而带着两个人摸进风雪里"
+      },
+      "newStateOrUnderstanding": {
+        "value": "名单送到，但返回的人少了一个",
+        "evidenceQuote": "只看见两个人回来"
+      },
+      "mainlineContribution": {
+        "value": "完成从灯灭、继续进山到名单送出并付出代价的主线",
+        "evidenceQuote": "终于把那份名单送了出去"
+      },
+      "exitPull": null,
+      "status": "PASS"
+    }
+  ],
+  "emotionalProgressionRecord": {
+    "status": "PASS",
+    "episodePosition": "single",
+    "progressionMode": "pressure_then_costly_result",
+    "fixedThreeStageFormulaApplied": false,
+    "rationale": "当前故事的情绪来自人物继续进山、退路被截断和名单送到后的人员代价，不用固定三段数字模拟起伏。",
+    "nodes": [
+      {"id":"emotion-1","sentenceIndex":2,"storyProgressionBeatId":"beat-1","triggerEvidenceQuote":"摸进风雪里","audienceBefore":"担心信号熄灭后任务会中止","audienceAfter":"开始担心继续进山会遇到什么","changeReason":"人物没有撤退，反而继续进入风雪","function":"build"},
+      {"id":"emotion-2","sentenceIndex":3,"storyProgressionBeatId":"beat-2","triggerEvidenceQuote":"退路就被炮火截断","audienceBefore":"担心前路受阻","audienceAfter":"意识到人物已经连退路都没有了","changeReason":"危险从前路不明变成无法原路返回","function":"intensify"},
+      {"id":"emotion-3","sentenceIndex":5,"storyProgressionBeatId":"beat-3","triggerEvidenceQuote":"只看见两个人回来","audienceBefore":"等待名单能否送到","audienceAfter":"知道任务完成却付出了人员代价","changeReason":"结果同时给出完成和损失","function":"payoff"}
+    ],
+    "endingFunction": {"type":"costly_payoff","evidenceQuote":"只看见两个人回来","stagePromisePayoff":"名单已经送到，同时让观众看见回来人数减少的代价","opensNextEpisode":false}
+  },
+  "retentionProgressionRecord": {
+    "status": "PASS",
+    "episodePosition": "single",
+    "retentionMode": "action_pressure",
+    "fixedTensionFormulaApplied": false,
+    "coreTrackingQuestion": "信号灯熄灭后，他能不能把名单送出去，最后几个人回来？",
+    "rationale": "观众追看的不是抽象战况，而是人物继续进山、退路被截和名单最终送到的连续结果。",
+    "nodes": [
+      {"id":"retention-1","sentenceIndex":2,"storyProgressionBeatId":"beat-1","evidenceQuote":"摸进风雪里","knownBefore":"信号灯突然熄灭","openQuestionBefore":"任务会不会就此中止","newInformation":"人物没有撤退，而是带着两个人继续进山","questionMovement":"任务已经继续，但进山后的危险还没有答案","openQuestionAfter":"他们能否穿过山路把名单送到"},
+      {"id":"retention-2","sentenceIndex":3,"storyProgressionBeatId":"beat-2","evidenceQuote":"退路就被炮火截断","knownBefore":"三个人已经进入山路","openQuestionBefore":"他们能否继续前进并安全返回","newInformation":"半山腰的退路被炮火截断","questionMovement":"返回已经变得不可能，送名单的代价被具体抬高","openQuestionAfter":"名单能否送到，以及最后几个人回来"},
+      {"id":"retention-3","sentenceIndex":5,"storyProgressionBeatId":"beat-3","evidenceQuote":"只看见两个人回来","knownBefore":"人物在退路被截后仍继续前进","openQuestionBefore":"名单能否送到以及几个人回来","newInformation":"名单已经送到，但山下只回来两个人","questionMovement":"任务结果与人员代价同时获得回答","openQuestionAfter":"已完全兑现"}
+    ],
+    "endingResolution": {"status":"complete","evidenceQuote":"只看见两个人回来","answeredNow":"名单已经送到，并交代了最终回来的人数","remainingForNext":null}
+  },
+  "sourceNarrativeFingerprint": {
+    "sourceLength": 126,
+    "sourceLengthTreatment": "soft_benchmark_only",
+    "sourceBenchmarkRange": {
+      "min": 101,
+      "max": 151
+    },
+    "openingSceneSentenceLimit": 1,
+    "minimumActionBeatCount": 3,
+    "maxNewProperNounsPerSentence": 1,
+    "maxConsecutiveExpositionSentences": 1,
+    "maxWrittenRegisterMarkers": 0,
+    "referenceTraits": [
+      "动作开场",
+      "短句推进"
+    ]
+  },
+  "psychologyBudget": {
+    "sourcePsychologyCount": 1,
+    "targetRange": {
+      "min": 1,
+      "max": 2
+    },
+    "turningPointSentenceIndexes": [
+      3,
+      4
+    ],
+    "subjectSensitivity": "medium",
+    "evidenceStrength": "mixed",
+    "rationale": "源稿有一处心理，正文在退路被截断处允许克制推断"
+  },
+  "storyability": {
+    "trackingCenterType": "person",
+    "trackingCenterId": "lead",
+    "trackingCenterLabel": "送名单的人",
+    "evidenceQuotes": [
+      "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。"
+    ],
+    "progressionEvidence": [
+      "灯一灭，他没有后退，反而带着两个人摸进风雪里。",
+      "可他们刚到半山腰，身后的退路就被炮火截断。"
+    ],
+    "payoffEvidence": [
+      "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。"
+    ],
+    "status": "PASS"
+  },
+  "storyDepthPlan": {
+    "status": "PASS",
+    "storyEngine": "task_under_pressure",
+    "fixedGlobalFormulaApplied": false,
+    "derivationBasis": {
+      "targetFormat": "single",
+      "currentStoryMaterialIds": ["fact-signal", "fact-choice-forward", "fact-list-delivered"],
+      "referenceMechanisms": ["动作开场", "连续受阻", "结果带代价"]
+    },
+    "requiresImmediateTask": true,
+    "requiresSourcedChoice": true,
+    "requiredObstacleCount": 3,
+    "requiredStateChangeCount": 2,
+    "requiredCarrierCount": 2,
+    "requiredProgressionBeatCount": 3,
+    "requiredDevelopmentTypes": ["action_progression"],
+    "rationale": "当前材料本身就是限时送出名单的连续行动，因此用三次真实阻力和结果变化追踪任务，而不是把这组数量套给其他故事。"
+  },
+  "storyDepthRecord": {
+    "lead": {"evidenceQuotes":["所有人都以为他会立刻撤退"]},
+    "immediateTask": {"evidenceQuotes":["把那份名单送了出去"]},
+    "escalatingObstacles": [
+      {"stage":1,"sentenceIndex":1,"evidenceQuotes":["信号灯突然灭了"]},
+      {"stage":2,"sentenceIndex":3,"evidenceQuotes":["退路就被炮火截断"]},
+      {"stage":3,"sentenceIndex":5,"evidenceQuotes":["天亮前"]}
+    ],
+    "choiceOrDisposition": {"factId":"fact-choice-forward","sourced":true,"evidenceQuotes":["他没有后退，反而带着两个人摸进风雪里"]},
+    "stateChanges": [
+      {"before":"信号灯还亮","after":"信号灯熄灭","evidenceQuotes":["信号灯突然灭了"]},
+      {"before":"名单尚未送出","after":"名单已经送出","evidenceQuotes":["终于把那份名单送了出去"]}
+    ],
+    "concreteCarriers": [
+      {"type":"scene","evidenceQuotes":["风雪里"]},
+      {"type":"object","evidenceQuotes":["那份名单"]}
+    ],
+    "adaptiveDevelopments": [{"id":"development-action","type":"action_progression","evidenceQuotes":["他没有后退，反而带着两个人摸进风雪里"]}],
+    "endingPayoff": {"trackingQuestion":"名单能不能送到，最后几个人回来？","resolution":"名单送到，但只有两个人回来。","evidenceQuotes":["只看见两个人回来"]}
+  },
+  "materialLengthRecord": {
+    "status": "PASS",
+    "sourceLengthTreatment": "soft_benchmark_only",
+    "paragraphSupportRecords": [
+      {
+        "paragraphIndex": 1,
+        "paragraphText": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。灯一灭，他没有后退，反而带着两个人摸进风雪里。可他们刚到半山腰，身后的退路就被炮火截断。那一刻他可能已经明白，继续向前意味着什么。天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+        "supportType": "state_change",
+        "developmentId": "development-list-delivered-with-cost",
+        "primaryMaterialId": "beat-3",
+        "linkedFactOrBeatIds": ["beat-3"],
+        "newInformationClaim": "信号灯熄灭和退路被截断后，他仍把名单送到，但回来的人少了一个。",
+        "evidenceQuote": "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+        "explanationOnly": false,
+        "duplicateDevelopment": false,
+        "structureCommentary": false
+      }
+    ],
+    "repetitionAudit": {
+      "status": "PASS",
+      "duplicateDevelopmentPairs": [],
+      "explanationOnlyParagraphIndexes": [],
+      "structureCommentaryParagraphIndexes": []
+    }
+  },
+  "abstractionGroundingRecord": {
+    "status": "PASS",
+    "sentenceRecords": []
+  },
+  "hookContinuationRecord": {
+    "status": "PASS",
+    "selectedHookText": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。",
+    "hookSentenceCount": 1,
+    "trackingPromise": "信号灯熄灭后，他能否继续把名单送出去",
+    "continuationMode": "current_action",
+    "sourceAdaptiveRationale": "当前故事最有材料支撑的是灯灭后人物仍继续前进，所以用行动自然承接，不套固定背景开场。",
+    "fixedOpeningFormulaApplied": false,
+    "firstMeaningfulUnit": {
+      "sentenceIndexes": [2],
+      "text": "灯一灭，他没有后退，反而带着两个人摸进风雪里。",
+      "evidenceQuotes": ["他没有后退", "带着两个人摸进风雪里"],
+      "newInformationClaim": "信号灯熄灭后，他没有撤退，而是继续进山",
+      "promiseAdvance": "把灯灭的异常推进成人物继续送名单的选择",
+      "linkedFactOrBeatIds": ["fact-choice-forward", "beat-1"],
+      "addsNewInformation": true,
+      "continuesSamePromise": true,
+      "repeatsHookOnly": false,
+      "restartsGenericOverview": false
+    },
+    "backgroundUse": {"used": false}
+  },
+  "entityLedger": [
+    {
+      "id": "pass",
+      "canonical": "山口",
+      "aliases": [],
+      "type": "place"
+    }
+  ],
+  "sentenceAnalysis": [
+    {
+      "sentenceIndex": 1,
+      "text": "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。",
+      "type": "scene",
+      "trackingCenterAdvanced": true,
+      "properNouns": [
+        "山口"
+      ],
+      "writtenRegisterMarkers": []
+    },
+    {
+      "sentenceIndex": 2,
+      "text": "灯一灭，他没有后退，反而带着两个人摸进风雪里。",
+      "type": "action",
+      "trackingCenterAdvanced": true,
+      "properNouns": [],
+      "writtenRegisterMarkers": []
+    },
+    {
+      "sentenceIndex": 3,
+      "text": "可他们刚到半山腰，身后的退路就被炮火截断。",
+      "type": "action",
+      "trackingCenterAdvanced": true,
+      "properNouns": [],
+      "writtenRegisterMarkers": []
+    },
+    {
+      "sentenceIndex": 4,
+      "text": "那一刻他可能已经明白，继续向前意味着什么。",
+      "type": "transition",
+      "trackingCenterAdvanced": true,
+      "properNouns": [],
+      "writtenRegisterMarkers": []
+    },
+    {
+      "sentenceIndex": 5,
+      "text": "天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。",
+      "type": "action",
+      "trackingCenterAdvanced": true,
+      "properNouns": [],
+      "writtenRegisterMarkers": []
+    }
+  ],
+  "factToSceneRecords": [
+    {
+      "factId": "fact-signal",
+      "evidenceMode": "explicit_fact",
+      "basisFactIds": ["fact-signal"],
+      "factualBasis": "信号灯熄灭是已核实事实",
+      "sceneEvidenceQuotes": [
+        "所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。"
+      ],
+      "allowedReconstruction": "只呈现灯灭和人物反应",
+      "forbiddenInferencePresent": false
+    }
+  ],
+  "storyProgressionBeats": [
+    {
+      "id": "beat-1",
+      "carrierType": "person",
+      "carrierId": "lead",
+      "developmentType": "action_progression",
+      "sentenceIndexes": [
+        2
+      ],
+      "evidenceQuotes": ["摸进风雪里"],
+      "advancesMainline": true,
+      "development": "信号灯熄灭后仍进山",
+      "newStateOrUnderstanding": "送名单的人已经进入山路",
+      "mainlineContribution": "把异常推进为继续送名单的行动",
+      "action": "摸进风雪",
+      "obstacle": "信号灯熄灭",
+      "visibleResult": "进入山路"
+    },
+    {
+      "id": "beat-2",
+      "carrierType": "situation",
+      "carrierId": "cut-road",
+      "developmentType": "action_progression",
+      "sentenceIndexes": [
+        3
+      ],
+      "evidenceQuotes": ["退路就被炮火截断"],
+      "advancesMainline": true,
+      "development": "退路在半山腰被截断",
+      "newStateOrUnderstanding": "人物已无法原路返回",
+      "mainlineContribution": "提高送出名单的实际代价",
+      "action": "抵达半山腰",
+      "obstacle": "退路被截断",
+      "visibleResult": "只能继续向前"
+    },
+    {
+      "id": "beat-3",
+      "carrierType": "result",
+      "carrierId": "list-delivered",
+      "developmentType": "action_progression",
+      "sentenceIndexes": [
+        5
+      ],
+      "evidenceQuotes": ["终于把那份名单送了出去"],
+      "advancesMainline": true,
+      "development": "名单送到但少一人回来",
+      "newStateOrUnderstanding": "任务完成并显出人员代价",
+      "mainlineContribution": "兑现名单能否送到以及几人回来",
+      "action": "送出名单",
+      "obstacle": "天亮前的时限",
+      "visibleResult": "名单送到但少一人回来"
+    }
+  ],
+  "mainlineRetell": {
+    "sentenceIndexes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "beatIds": ["beat-1", "beat-2", "beat-3"],
+    "status": "PASS"
+  },
+  "psychologyInferences": [
+    {
+      "sentenceIndex": 4,
+      "text": "那一刻他可能已经明白，继续向前意味着什么。",
+      "kind": "bounded_inference",
+      "hedge": "可能",
+      "factualBasis": "信号灯熄灭、退路被炮火截断后仍继续前进",
+      "situationalBasis": "退路已断且必须继续送名单",
+      "narrativeFunction": "呈现代价临近",
+      "removableWithoutFactChange": true,
+      "changesCausality": false,
+      "directQuote": false,
+      "politicalMotive": false
+    }
+  ],
+  "characterPortrayalBudget": {
+    "targetRange": {"min": 1, "max": 2},
+    "rationale": "当前短篇在退路被截断后的转折处需要一处克制心理反应"
+  },
+  "characterPortrayals": [
+    {
+      "sentenceIndex": 4,
+      "text": "那一刻他可能已经明白，继续向前意味着什么。",
+      "kind": "bounded_psychology",
+      "evidenceLevel": "situational_inference",
+      "factualBasis": "信号灯熄灭、退路被炮火截断后仍继续前进",
+      "situationalBasis": "退路已断且必须继续送名单",
+      "narrativeFunction": "呈现继续前进的代价",
+      "introducesNewFact": false,
+      "changesCausality": false,
+      "quotedAsExactWords": false,
+      "requiresHedge": true
+    }
+  ],
+  "styleFlags": {
+    "epicTrailerStyle": false,
+    "adjectivePiling": false
+  },
+  "oralReadthroughRevision": 7,
+  "recordRevisionManifest": {"dimensions":7,"sentenceContinuityPlan":7,"sentenceContinuityRecords":7,"paragraphProgressionRecords":7,"emotionalProgressionRecord":7,"retentionProgressionRecord":7,"storyability":7,"storyDepthPlan":7,"sentenceAnalysis":7,"factToSceneRecords":7,"storyProgressionBeats":7,"mainlineRetell":7,"psychologyInferences":7,"characterPortrayals":7,"materialLengthRecord":7,"abstractionGroundingRecord":7,"hookContinuationRecord":7,"listeningClarityRecords":7,"storyDeliveryRecords":7,"part1MaterialRealizationMap":7,"storyVoicePlan":7,"storyVoiceRealizationRecords":7,"bookConversionRealizationRecord":7,"endingClosureRecord":7},
+  "oralReadthroughRecords": [
+    {"sentenceIndex":1,"draftText":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。","riskFlags":[],"finalText":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。","rewriteApplied":false},
+    {"sentenceIndex":2,"draftText":"灯一灭，他没有后退，反而带着两个人摸进风雪里。","riskFlags":[],"finalText":"灯一灭，他没有后退，反而带着两个人摸进风雪里。","rewriteApplied":false},
+    {"sentenceIndex":3,"draftText":"可他们刚到半山腰，身后的退路就被炮火截断。","riskFlags":[],"finalText":"可他们刚到半山腰，身后的退路就被炮火截断。","rewriteApplied":false},
+    {"sentenceIndex":4,"draftText":"那一刻他可能已经明白，继续向前意味着什么。","riskFlags":[],"finalText":"那一刻他可能已经明白，继续向前意味着什么。","rewriteApplied":false},
+    {"sentenceIndex":5,"draftText":"天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","riskFlags":[],"finalText":"天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","rewriteApplied":false}
+  ],
+  "listeningClarityRecords": [
+    {"sentenceIndex":1,"text":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。","oralUnits":[{"text":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。","listenerAnchor":"lead","anchorEvidenceQuote":"他会立刻撤退","primaryInformation":"众人预期撤退时信号灯突然熄灭","newInformationEvidenceQuote":"信号灯突然灭了"}],"referentRecords":[{"start":6,"end":7,"surface":"他","type":"person","resolvedTo":"lead","resolutionLabel":"送名单的人","basisQuote":"他会立刻撤退"}],"listenerLoadRecord":{"newEntityIds":["pass"],"timeMarkers":[],"relationshipChanges":[],"subjectSwitch":false,"bridgeEvidenceQuotes":[]}},
+    {"sentenceIndex":2,"text":"灯一灭，他没有后退，反而带着两个人摸进风雪里。","oralUnits":[{"text":"灯一灭，他没有后退，反而带着两个人摸进风雪里。","listenerAnchor":"lead","anchorEvidenceQuote":"他没有后退","primaryInformation":"信号灯熄灭后人物仍带人进山","newInformationEvidenceQuote":"摸进风雪里"}],"referentRecords":[{"start":4,"end":5,"surface":"他","type":"person","resolvedTo":"lead","resolutionLabel":"送名单的人","basisQuote":"他没有后退"}],"listenerLoadRecord":{"newEntityIds":[],"timeMarkers":[],"relationshipChanges":[],"subjectSwitch":false,"bridgeEvidenceQuotes":[]}},
+    {"sentenceIndex":3,"text":"可他们刚到半山腰，身后的退路就被炮火截断。","oralUnits":[{"text":"可他们刚到半山腰，身后的退路就被炮火截断。","listenerAnchor":"lead-group","anchorEvidenceQuote":"他们刚到半山腰","primaryInformation":"三人抵达半山腰时退路被截断","newInformationEvidenceQuote":"退路就被炮火截断"}],"referentRecords":[{"start":1,"end":3,"surface":"他们","type":"group","resolvedTo":"lead-group","resolutionLabel":"送名单的三个人","basisQuote":"带着两个人摸进风雪里"}],"listenerLoadRecord":{"newEntityIds":[],"timeMarkers":[],"relationshipChanges":[],"subjectSwitch":false,"bridgeEvidenceQuotes":[]}},
+    {"sentenceIndex":4,"text":"那一刻他可能已经明白，继续向前意味着什么。","oralUnits":[{"text":"那一刻他可能已经明白，继续向前意味着什么。","listenerAnchor":"lead","anchorEvidenceQuote":"他可能已经明白","primaryInformation":"退路被截后人物意识到继续前进的代价","newInformationEvidenceQuote":"继续向前意味着什么"}],"referentRecords":[{"start":0,"end":3,"surface":"那一刻","type":"time","resolvedTo":"after-road-cut","resolutionLabel":"退路被截断后的时刻","basisQuote":"那一刻他可能已经明白"},{"start":3,"end":4,"surface":"他","type":"person","resolvedTo":"lead","resolutionLabel":"送名单的人","basisQuote":"他可能已经明白"}],"listenerLoadRecord":{"newEntityIds":[],"timeMarkers":["那一刻"],"relationshipChanges":[],"subjectSwitch":false,"bridgeEvidenceQuotes":[]}},
+    {"sentenceIndex":5,"text":"天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","oralUnits":[{"text":"天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","listenerAnchor":"lead","anchorEvidenceQuote":"他终于把那份名单送了出去","primaryInformation":"名单送到但山下只回来两个人","newInformationEvidenceQuote":"只看见两个人回来"}],"referentRecords":[{"start":4,"end":5,"surface":"他","type":"person","resolvedTo":"lead","resolutionLabel":"送名单的人","basisQuote":"他终于把那份名单送了出去"}],"listenerLoadRecord":{"newEntityIds":[],"timeMarkers":["天亮前"],"relationshipChanges":[],"subjectSwitch":false,"bridgeEvidenceQuotes":[]}}
+  ],
+  "storyDeliveryRecords": [
+    {"sentenceIndex":1,"text":"所有人都以为他会立刻撤退，可山口最后一盏信号灯突然灭了。","role":"in_moment_progression","evidenceSentenceIndexes":[1],"storyProgressionBeatIds":["beat-1"],"trackingAnchor":{"label":"送名单的人","evidenceQuote":"他"},"trigger":{"description":"众人预期他会撤退时信号灯熄灭","evidenceQuote":"信号灯突然灭了"},"experiencedChange":{"before":"众人以为他会撤退","beforeEvidenceQuote":"会立刻撤退","after":"原有预期被灯灭打断","afterEvidenceQuote":"信号灯突然灭了"},"landedState":{"description":"送名单的人面对失去信号的新处境","evidenceQuote":"最后一盏信号灯突然灭了"}},
+    {"sentenceIndex":2,"text":"灯一灭，他没有后退，反而带着两个人摸进风雪里。","role":"in_moment_progression","evidenceSentenceIndexes":[1,2],"storyProgressionBeatIds":["beat-1"],"trackingAnchor":{"label":"送名单的人","evidenceQuote":"他没有后退"},"trigger":{"description":"上一刻信号灯已经熄灭","evidenceQuote":"信号灯突然灭了"},"experiencedChange":{"before":"任务可能因灯灭中止","beforeEvidenceQuote":"灯一灭","after":"人物选择继续进山","afterEvidenceQuote":"没有后退"},"landedState":{"description":"三个人已经进入风雪中的山路","evidenceQuote":"带着两个人摸进风雪里"}},
+    {"sentenceIndex":3,"text":"可他们刚到半山腰，身后的退路就被炮火截断。","role":"in_moment_progression","evidenceSentenceIndexes":[2,3],"storyProgressionBeatIds":["beat-2"],"trackingAnchor":{"label":"送名单的三个人","evidenceQuote":"他们刚到半山腰"},"trigger":{"description":"三人抵达半山腰","evidenceQuote":"刚到半山腰"},"experiencedChange":{"before":"三人仍能沿原路行动","beforeEvidenceQuote":"摸进风雪里","after":"返回路线被炮火切断","afterEvidenceQuote":"退路就被炮火截断"},"landedState":{"description":"三人不能原路返回","evidenceQuote":"身后的退路就被炮火截断"}},
+    {"sentenceIndex":4,"text":"那一刻他可能已经明白，继续向前意味着什么。","role":"transition","evidenceSentenceIndexes":[3,4],"fromBeatId":"beat-2","toBeatId":"beat-3","connection":{"description":"从退路被截转入人物继续前进前的认识","evidenceQuotes":["退路就被炮火截断","继续向前意味着什么"]}},
+    {"sentenceIndex":5,"text":"天亮前，他终于把那份名单送了出去，可等在山下的人只看见两个人回来。","role":"in_moment_progression","evidenceSentenceIndexes":[4,5],"storyProgressionBeatIds":["beat-3"],"trackingAnchor":{"label":"送名单的人","evidenceQuote":"他终于把那份名单送了出去"},"trigger":{"description":"人物在天亮前继续完成任务","evidenceQuote":"天亮前"},"experiencedChange":{"before":"名单仍未送到","beforeEvidenceQuote":"继续向前意味着什么","after":"名单已经送到","afterEvidenceQuote":"把那份名单送了出去"},"landedState":{"description":"任务完成但只回来两个人","evidenceQuote":"只看见两个人回来"}}
+  ],
+  "endingClosureRecord": {
+    "status":"PASS","episodePosition":"single","closureStatus":"complete",
+    "hookTrackingPromise":"信号灯熄灭后，他能否继续把名单送出去","finalStoryProgressionBeatId":"beat-3",
+    "answer":{"description":"名单已经在天亮前送到","sentenceIndex":5,"evidenceQuote":"把那份名单送了出去","promiseTerms":["名单"]},
+    "consequence":{"type":"visible_result","description":"任务完成但只回来两个人","sentenceIndex":5,"evidenceQuote":"只看见两个人回来"},
+    "bookReturnEvidenceQuote":null,
+    "finalImage":{"type":"visible_result","evidenceQuote":"只看见两个人回来"},
+    "remainingQuestion":null
+  },
+  "oralEnding": {"sentenceIndex":5,"type":"visible_result","evidenceQuote":"只看见两个人回来"}
+}

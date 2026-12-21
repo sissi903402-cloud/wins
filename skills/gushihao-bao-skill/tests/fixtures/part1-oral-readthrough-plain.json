@@ -1,0 +1,16 @@
+{
+  "copyRevision": 7,
+  "oralReadthroughRevision": 7,
+  "recordRevisionManifest": {"dimensions":7,"sentenceLinks":7,"paragraphProgressionRecords":7,"emotionalProgressionRecord":7,"retentionProgressionRecord":7,"storyability":7,"sentenceAnalysis":7,"factToSceneRecords":7,"storyProgressionBeats":7,"mainlineRetell":7,"psychologyInferences":7},
+  "level": "B",
+  "copy": "老周摸到江边，才发现一条船也没有。后面的人已经追上来，他只好先把绳子拴在腰上。天亮时，最后一个人也踩着绳子过了江。",
+  "sentences": ["老周摸到江边，才发现一条船也没有。","后面的人已经追上来，他只好先把绳子拴在腰上。","天亮时，最后一个人也踩着绳子过了江。"],
+  "paragraphs": ["老周摸到江边，才发现一条船也没有。后面的人已经追上来，他只好先把绳子拴在腰上。天亮时，最后一个人也踩着绳子过了江。"],
+  "draftCopy": "老周摸到江边，才发现一条船也没有。后面的人已经追上来，他只好先把绳子拴在腰上。天亮时，最后一个人也踩着绳子过了江。",
+  "oralReadthroughRecords": [
+    {"sentenceIndex":1,"draftText":"老周摸到江边，才发现一条船也没有。","riskFlags":[],"finalText":"老周摸到江边，才发现一条船也没有。","rewriteApplied":false,"plainSpeech":true,"middleOlderClarity":true,"relationshipClear":"N/A","timelineClear":"N/A"},
+    {"sentenceIndex":2,"draftText":"后面的人已经追上来，他只好先把绳子拴在腰上。","riskFlags":[],"finalText":"后面的人已经追上来，他只好先把绳子拴在腰上。","rewriteApplied":false,"plainSpeech":true,"middleOlderClarity":true,"relationshipClear":true,"timelineClear":true},
+    {"sentenceIndex":3,"draftText":"天亮时，最后一个人也踩着绳子过了江。","riskFlags":[],"finalText":"天亮时，最后一个人也踩着绳子过了江。","rewriteApplied":false,"plainSpeech":true,"middleOlderClarity":true,"relationshipClear":"N/A","timelineClear":true}
+  ],
+  "oralEnding":{"sentenceIndex":3,"type":"visible_result","evidenceQuote":"最后一个人也踩着绳子过了江"}
+}

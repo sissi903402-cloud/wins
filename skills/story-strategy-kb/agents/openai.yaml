@@ -1,0 +1,4 @@
+interface:
+  display_name: "故事号爆款策划"
+  short_description: "八库管理爆款技巧、案例与系列，确认后沉淀"
+  default_prompt: "使用 $story-strategy-kb，先展示八类知识库及正式记录；我选择前六库方向后，再提供3套创作策略。"

@@ -1,0 +1,33 @@
+project_id: 待填写
+shot_count: unknown
+aspect_ratio: unknown
+confirmed_by_user: false
+intensity: unknown
+base_medium: unknown
+main_style_id: unknown
+palette: []
+lighting: unknown
+texture: unknown
+composition: unknown
+auxiliary_styles:
+- style_id: unknown
+  mode: same_image_or_segment
+  contribution: unknown
+  emphasis: 0.3
+segment_plan: []
+characters:
+- character_id: A
+  reference_files: []
+  stable_features: []
+  age_stages: []
+  costume_by_scene: {}
+scenes:
+- scene_id: S01
+  era: unknown
+  location: unknown
+  light_direction: unknown
+  action_direction: unknown
+  props: []
+allow_symbolic_single_shot: false
+negative_rules: []
+user_overrides: []

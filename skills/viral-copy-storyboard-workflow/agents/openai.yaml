@@ -1,0 +1,7 @@
+interface:
+  display_name: "来财"
+  short_description: "协调五阶段创作，并对口播、分镜、提示词、发布文案与封面做四平台合规复审"
+  default_prompt: "调用 $viral-copy-storyboard-workflow（来财），开始带完整合规审核报告的五阶段爆款文案发布流程。"
+
+policy:
+  allow_implicit_invocation: true

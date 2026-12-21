@@ -1,0 +1,13 @@
+interface:
+  display_name: xinxi skill
+  short_description: 整合制作产品卖点需要的真实关键信息并输出精炼信息包
+  default_prompt: 使用 $xinxi-skill 帮我提取产品信息：整合我上传的全部产品资料，输出一份可直接供广告卖点制作使用的关键信息包。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

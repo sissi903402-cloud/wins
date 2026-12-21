@@ -1,0 +1,19 @@
+{
+  "id": "PSY-0016",
+  "category": "psychology",
+  "title": "损失厌恶与避坑止损",
+  "mechanism": "将抽象收益问题改写为可核验的损失、风险或机会成本，帮助受众识别需要优先停止的错误行为。",
+  "steps": ["识别真实损失或风险", "说明计算口径和时间范围", "区分已发生损失与潜在风险", "给出低风险止损动作"],
+  "applicable_contexts": ["消费误区", "创业避坑", "理财风险教育", "机会成本解释"],
+  "failure_conditions": ["夸大损失制造恐慌", "把假设损失说成确定事实", "用恐惧诱导高风险投资"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "损失厌恶", "避坑", "止损"],
+  "status": "pending",
+  "notes": "来源中关于损失敏感度为收益2.5倍的数字未给出处，不作为本卡事实。",
+  "formula": "风险行为 → 可核验损失 → 长期影响 → 最小止损动作",
+  "related_existing_cards": ["PSY-0004"],
+  "psychology_variants": ["04 避坑心理", "22 损失厌恶心理", "43 稀缺紧迫感心理", "71 损失放大心理", "96 损失厌恶心理"]
+}

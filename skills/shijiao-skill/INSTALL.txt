@@ -1,0 +1,17 @@
+Creative Perspective Director - Codex Source Package
+
+This is a standard ZIP source archive, not an installer.
+
+Usage:
+1. Extract this ZIP with Windows Explorer, 7-Zip, WinRAR, or macOS Archive Utility.
+2. Keep all files in the same folder.
+3. Put the whole folder into your Codex project/workspace.
+4. Read README.md first. SKILL.md is the main skill definition.
+
+Files:
+- SKILL.md
+- README.md
+- perspective_library.md
+- quality_checklist.md
+- examples.md
+- INSTALL.txt

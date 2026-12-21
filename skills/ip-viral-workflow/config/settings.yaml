@@ -1,0 +1,37 @@
+dependencies:
+  book_knowledge:
+    name: "book-knowledge"
+    sibling_path_from_skill_root: "../book-knowledge"
+  viral_strategy:
+    name: "wealth-viral-strategy"
+    sibling_path_from_skill_root: "../wealth-viral-strategy"
+  continuity_review:
+    name: "dontbesilent"
+    sibling_path_from_skill_root: "../dontbesilent"
+  natural_polisher:
+    store_name: "breakout-skill-store"
+    store_sibling_path_from_skill_root: "../breakout-skill-store"
+    controlled_skill_name: "natural-text-polisher"
+  packaging:
+    name: "video-packaging"
+    sibling_path_from_skill_root: "../video-packaging"
+transcription:
+  python_command: "python3"
+  model: "small"
+  language: "zh"
+ip_profile:
+  runtime_state_relative_to_codex_home: "ip-viral-workflow/settings.yaml"
+  filename: "个人IP档案.md"
+  template: "assets/ip-profile-template.md"
+interaction:
+  require_project_dir_each_task: true
+  topic_candidates_from_reference: 3
+  topic_candidates_from_topic: 4
+  style_candidates: 3
+  hook_candidates: 10
+  continuity_review_calls_per_version: 1
+outputs:
+  voiceover_filename: "最终口播.txt"
+  packaging_filename: "平台发布内容.txt"
+  comparison_script: "scripts/compare-copy.js"
+  comparison_filename: "爆款对照报告.md"

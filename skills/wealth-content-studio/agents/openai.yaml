@@ -1,0 +1,6 @@
+interface:
+  display_name: "财富认知内容创作"
+  short_description: "爆款深度研究、双库融合选题、确认后创作口播"
+  default_prompt: "使用 $wealth-content-studio 分析我提供的财富认知爆款参考文案，先交付双库研究与10个选题。"
+policy:
+  allow_implicit_invocation: true

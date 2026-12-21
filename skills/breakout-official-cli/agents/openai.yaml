@@ -1,0 +1,7 @@
+interface:
+  display_name: "破局官网 CLI"
+  short_description: "访问破局官网账号、主题、行动、组局、Skill、AI 之心和勋章"
+  default_prompt: "Use $breakout-official-cli to query my 破局官网 account and recent activity, then summarize it."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,18 @@
+{
+  "id": "TECH-0022",
+  "category": "techniques",
+  "title": "行动收尾与追更闭环",
+  "mechanism": "在结尾回收核心观点，并提供一个低门槛行动、真实问题或相关下期预告，使内容形成可执行闭环。",
+  "steps": ["一句话回收核心", "给出最小可行动作", "说明使用条件", "按需要加入开放问题或相关预告"],
+  "applicable_contexts": ["方法型内容", "系列内容", "评论互动", "收藏型干货"],
+  "failure_conditions": ["行动指令承诺收益", "下期预告替代本期答案", "强迫点赞关注", "问题与主题无关"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "结尾", "行动清单", "追更"],
+  "status": "pending",
+  "formula": "核心回顾 → 最小行动 → 使用边界 → 问题/预告",
+  "technique_variants": ["DD07 行动指令收尾", "DD17 行动清单", "MI09 加行动清单", "MI17 下期预告式结尾", "CA13 开放式问题结尾", "EX16 行动指令收尾", "EX18 预告下一条内容", "EX19 金句回顾收尾", "MX19 落地行动收尾"],
+  "supplemental_observations": ["落地行动收尾：从听懂变成能执行"]
+}

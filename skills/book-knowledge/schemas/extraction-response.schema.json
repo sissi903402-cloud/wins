@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["status", "cards", "chapter_synthesis", "warnings"],
+  "properties": {
+    "status": {"const": "ok"},
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "book_id", "chapter_id", "type", "claim", "quote",
+          "quote_start", "quote_end", "reasoning", "limitations",
+          "audience_problem", "creative_angles", "tags", "confidence",
+          "evidence_kind", "content_origin", "verification_status",
+          "common_assumption", "surprising_claim"
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "book_id": {"type": "string"},
+          "chapter_id": {"type": "string"},
+          "type": {"enum": ["claim", "case", "counterintuitive", "method", "problem"]},
+          "claim": {"type": "string"},
+          "quote": {"type": "string", "maxLength": 120},
+          "quote_start": {"type": "integer", "minimum": 0},
+          "quote_end": {"type": "integer", "minimum": 0},
+          "reasoning": {"type": "string"},
+          "limitations": {"type": "string"},
+          "audience_problem": {"type": "string"},
+          "creative_angles": {"type": "array", "items": {"type": "string"}},
+          "tags": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "confidence": {"enum": ["low", "medium", "high"]},
+          "evidence_kind": {"enum": ["author_claim", "third_party_quote", "empirical_fact", "anecdote", "model_inference"]},
+          "content_origin": {"enum": ["author_view", "book_reported_fact", "ai_inference"]},
+          "verification_status": {"const": "pending"},
+          "common_assumption": {"type": "string"},
+          "surprising_claim": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "chapter_synthesis": {
+      "type": "object",
+      "required": ["thesis", "argument_chain", "conflicts", "unresolved_questions"],
+      "properties": {
+        "thesis": {"type": "string"},
+        "argument_chain": {"type": "array", "items": {"type": "string"}},
+        "conflicts": {"type": "array", "items": {"type": "string"}},
+        "unresolved_questions": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

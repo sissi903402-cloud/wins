@@ -1,0 +1,6 @@
+interface:
+  display_name: "baokuan skill"
+  short_description: "拆解参考视频爆款机制并生成可执行新脚本"
+  default_prompt: "Use $baokuan-skill to analyze reference videos and transfer their creative mechanisms into a new shoot-ready video script."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+{
+  "id": "TECH-0020",
+  "category": "techniques",
+  "title": "论证深化与证据边界",
+  "mechanism": "用正反案例、可核验数据、来源引用和适用边界把观点从吸引注意推进到可信解释。",
+  "steps": ["区分事实观点与建议", "选择能直接支持观点的证据", "加入反例或边界条件", "标注来源并说明不能推出什么"],
+  "applicable_contexts": ["财经观点论证", "行业分析", "读书解读", "方法教学"],
+  "failure_conditions": ["编造数据或观察样本", "虚构内幕", "伪造名人原话", "刻意留错误诱导纠正"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "论证", "证据", "边界"],
+  "status": "pending",
+  "notes": "来源中的故意留漏洞不采纳；改为主动呈现真实争议和不确定性。",
+  "formula": "观点 → 证据 → 反例/边界 → 来源 → 有限结论",
+  "related_existing_cards": ["TECH-0003", "TECH-0005", "TECH-0006", "TECH-0010"],
+  "technique_variants": ["MI06 加反面教材", "MI07 加数据佐证", "MI10 加避坑提醒", "CA08 用经核验数字代替模糊形容", "CA09 用具体定义替代抽象词", "CA15 不采纳故意留漏洞改用真实争议", "EX11 金句密集输出", "EX12 正反对比论证", "EX14 拆解可核验行业套路", "EX15 引用权威来源", "MX02 经典书籍跨界解读", "MX09 案例佐证法", "MX10 风险提示补充"]
+}

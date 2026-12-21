@@ -1,0 +1,45 @@
+{
+  "id": "HOOK-0004",
+  "category": "hooks",
+  "title": "错误直觉开场",
+  "mechanism": "提出常见判断再给出条件限制。用于解释观众关注点与内容展开方式，需结合具体事实和目标受众判断，不能保证传播效果。",
+  "steps": [
+    "明确正文能回答的具体问题",
+    "用该机制写一句不夸大的开头",
+    "检查前5秒与后续解释是否紧密衔接"
+  ],
+  "applicable_contexts": [
+    "国内财富认知短视频",
+    "经济学科普",
+    "商业故事",
+    "书籍观点解读"
+  ],
+  "failure_conditions": [
+    "不能标题党或夸大风险",
+    "不能只制造悬念却不解释"
+  ],
+  "source_ids": [
+    "SEED-EDITORIAL-2026-10",
+    "REPORT-DOUYIN-2026-CONTEXT"
+  ],
+  "source_domain": "跨领域内容创作方法论",
+  "target_domains": [
+    "财富认知",
+    "商业思维",
+    "经济知识",
+    "消费行为",
+    "金融素养"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "hooks",
+    "财富优先",
+    "预置基础方法论",
+    "未经实测验证"
+  ],
+  "status": "approved",
+  "notes": "基于编辑性归纳与公开行业趋势的候选机制；行业报告支持财经知识内容需求趋势，不直接证明本卡机制为爆款。未取得具体作品的表现数据。",
+  "seed_type": "editorial_methodology",
+  "approval_basis": "user_requested_preloaded_baseline",
+  "approved_at": "2026-10-29T00:00:00+00:00"
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "财富爆"
+  short_description: "财富双库研究、选题口播与五阶段发布素材流程"
+  default_prompt: "使用 $wealth-viral-workflow（财富爆）研究我提供的财富爆款参考文案，先确认项目路径，再只展示核心关键词和一句话主题。"
+
+policy:
+  allow_implicit_invocation: true

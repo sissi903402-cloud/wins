@@ -1,0 +1,21 @@
+{
+  "id": "CARD001",
+  "book_id": "BOOK001",
+  "chapter_id": "CH001",
+  "type": "claim",
+  "claim": "示例观点（不是任何真实书籍的摘录）",
+  "quote": "用于演示的原文片段",
+  "quote_start": 0,
+  "quote_end": 10,
+  "reasoning": "仅演示格式",
+  "limitations": "请替换为真实出处",
+  "audience_problem": "",
+  "creative_angles": [],
+  "tags": [
+    "示例"
+  ],
+  "confidence": "low",
+  "evidence_kind": "author_claim",
+  "content_origin": "author_view",
+  "verification_status": "pending"
+}

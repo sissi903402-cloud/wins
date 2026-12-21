@@ -1,0 +1,7 @@
+interface:
+  display_name: "故事号爆skill"
+  short_description: "先拆爆款因子，再完成故事复刻、分镜、提示词、发布内容和封面"
+  default_prompt: "调用 $gushihao-bao-skill（故事号爆skill），先分析单篇或上中下三集参考文案的爆款因子，再进入故事复刻专用五阶段流程。"
+
+policy:
+  allow_implicit_invocation: true

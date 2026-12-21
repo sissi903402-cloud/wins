@@ -1,0 +1,6 @@
+interface:
+  display_name: "视频包装层"
+  short_description: "为完整口播生成抖音、小红书和视频号包装素材"
+  default_prompt: "Use $video-packaging to package this finished voiceover for three Chinese short-video platforms."
+policy:
+  allow_implicit_invocation: true

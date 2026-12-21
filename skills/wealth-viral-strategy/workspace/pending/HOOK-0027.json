@@ -1,0 +1,48 @@
+{
+  "id": "HOOK-0027",
+  "category": "hooks",
+  "title": "身份自测式",
+  "mechanism": "让观众依据自身阶段、知识或收入结构进行对照，以低门槛问题促成继续观看和互动。",
+  "steps": [
+    "根据目标受众和正文内容选择本方向",
+    "套用公式生成第一版Hook",
+    "核验人物、数字、收益和因果主张",
+    "确认正文能兑现Hook承诺并补充必要边界"
+  ],
+  "applicable_contexts": [
+    "财富认知短视频",
+    "商业思维内容",
+    "生意经内容",
+    "简约图文开场"
+  ],
+  "failure_conditions": [
+    "分层标准模糊或带有羞辱性",
+    "自测结果冒充专业诊断",
+    "为了互动设置虚假答案"
+  ],
+  "source_ids": [
+    "SRC-20261029-WEALTH-HOOK-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "Hook方向",
+    "身份自测式",
+    "前三秒",
+    "待数据核验"
+  ],
+  "status": "pending",
+  "notes": "具体Hook来自用户分批提供的编号素材。高完播、高收藏、高互动等效果描述未获完整数据来源，不作为效果保证。",
+  "formula": "身份标签 + 分层或自测 + 提问",
+  "example_hooks": [
+    "财富自由的5个阶段，你在第几层？",
+    "小生意赚钱的7个底层逻辑，你知道几个？",
+    "开小店的老板，你的收入结构健康吗？"
+  ]
+}

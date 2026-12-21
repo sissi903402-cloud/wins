@@ -1,0 +1,7 @@
+interface:
+  display_name: "Koubo Skill"
+  short_description: "生成带货、账号人设、情绪共鸣等短视频口播文案"
+  default_prompt: "Use $koubo-skill to generate short-video spoken scripts for product sales, account persona, or emotional resonance."
+
+policy:
+  allow_implicit_invocation: true

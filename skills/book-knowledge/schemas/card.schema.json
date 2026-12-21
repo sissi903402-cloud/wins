@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "book_id",
+    "chapter_id",
+    "type",
+    "claim",
+    "quote",
+    "quote_start",
+    "quote_end",
+    "content_origin",
+    "verification_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "book_id": {
+      "type": "string"
+    },
+    "chapter_id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "claim",
+        "case",
+        "counterintuitive",
+        "method",
+        "problem"
+      ]
+    },
+    "claim": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "quote_start": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "quote_end": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reasoning": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "audience_problem": {
+      "type": "string"
+    },
+    "creative_angles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "evidence_kind": {
+      "enum": [
+        "author_claim",
+        "third_party_quote",
+        "empirical_fact",
+        "anecdote",
+        "model_inference"
+      ]
+    },
+    "content_origin": {
+      "enum": [
+        "author_view",
+        "book_reported_fact",
+        "ai_inference"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "pending",
+        "source_matched",
+        "needs_review",
+        "unsupported"
+      ]
+    },
+    "common_assumption": {
+      "type": "string"
+    },
+    "surprising_claim": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

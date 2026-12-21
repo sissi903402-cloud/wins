@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "revision": 0,
+  "libraries": [
+    "爆款案例研究",
+    "可迁移爆款因子",
+    "图书商品转化机制",
+    "平台与数据反馈"
+  ],
+  "case_studies": [],
+  "factors": [],
+  "conversion_mechanisms": [],
+  "performance_feedback": [],
+  "proposals": {},
+  "history": [],
+  "index": {
+    "records": {},
+    "titles": {}
+  }
+}

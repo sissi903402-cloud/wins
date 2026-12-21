@@ -1,0 +1,15 @@
+{
+  "copyRevision": 7,
+  "oralReadthroughRevision": 7,
+  "recordRevisionManifest": {"dimensions":7,"sentenceLinks":7,"paragraphProgressionRecords":7,"emotionalProgressionRecord":7,"retentionProgressionRecord":7,"storyability":7,"sentenceAnalysis":7,"factToSceneRecords":7,"storyProgressionBeats":7,"mainlineRetell":7,"psychologyInferences":7},
+  "level": "B",
+  "copy": "他们出发、转战、会合、失利、再出发。这件事体现了团结一致的伟大精神。",
+  "sentences": ["他们出发、转战、会合、失利、再出发。","这件事体现了团结一致的伟大精神。"],
+  "paragraphs": ["他们出发、转战、会合、失利、再出发。这件事体现了团结一致的伟大精神。"],
+  "draftCopy": "他们出发、转战、会合、失利、再出发。这件事体现了团结一致的伟大精神。",
+  "oralReadthroughRecords": [
+    {"sentenceIndex":1,"draftText":"他们出发、转战、会合、失利、再出发。","riskFlags":["parallelism"],"finalText":"他们出发、转战、会合、失利、再出发。","rewriteApplied":false,"plainSpeech":false,"middleOlderClarity":false,"relationshipClear":"N/A","timelineClear":"N/A"},
+    {"sentenceIndex":2,"draftText":"这件事体现了团结一致的伟大精神。","riskFlags":["summary_tone"],"finalText":"这件事体现了团结一致的伟大精神。","rewriteApplied":false,"plainSpeech":false,"middleOlderClarity":true,"relationshipClear":"N/A","timelineClear":"N/A"}
+  ],
+  "oralEnding":{"sentenceIndex":2,"type":"evaluation","evidenceQuote":"体现了团结一致的伟大精神"}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "TECH-0014",
+  "category": "techniques",
+  "title": "系列化与内容体系",
+  "mechanism": "把零散选题组织成稳定栏目、知识层级和前后关联，使受众能理解账号长期提供什么。",
+  "steps": ["搭建认知层方法层工具层", "为关键词建立系列", "设置栏目顺序和前后呼应", "按可持续产能安排更新节奏"],
+  "applicable_contexts": ["内容规划", "读书拆解系列", "知识型账号"],
+  "failure_conditions": ["为了追更故意不兑现本期内容", "更新频率超过产能", "栏目名不同但内容重复"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "系列化", "知识体系", "更新节奏"],
+  "status": "pending",
+  "formula": "知识地图 → 关键词系列 → 单期承诺 → 前后关联 → 稳定节奏",
+  "related_existing_cards": ["TECH-0008"],
+  "technique_variants": ["AG02 用关键词做系列", "AG06 做追更型内容", "AG07 固定更新频率", "AG16 建立知识体系", "LC04 建立知识体系", "LC06 做专栏式内容", "LC07 前呼后应形成矩阵", "LC09 固定更新节奏"]
+}

@@ -1,0 +1,47 @@
+min_shots: 10
+target_chars_per_shot: [35, 60]
+visual_defaults:
+  default_aspect_ratio: "9:16"
+  selection_required: true
+  allow_auto_select: false
+  styles:
+    - id: "black-and-white-historical-documentary"
+      name: "黑白历史纪实"
+      core_language: "黑白纪实摄影、历史档案照片质感、高反差明暗、克制胶片颗粒、轻微磨损与暗角，强调事件现场感"
+      suitable_for: "严肃史实、英烈人物、革命经历、历史现场"
+      prohibitions: "彩色影视剧照感、现代影棚写真、过度磨皮、无史料依据的华丽布景"
+    - id: "woodcut-charcoal-narrative"
+      name: "黑白木刻版画与炭笔叙事插画"
+      core_language: "粗粝木刻刀痕、炭笔排线与擦抹阴影、黑白高反差、纤维纸张质感、有力量的手工痕迹"
+      suitable_for: "革命人物、战争经历、英烈故事、潜伏与艰难抉择"
+      prohibitions: "彩色画面、现代漫画感、卡通感、干净矢量线条、静态人物摆拍、口号式宣传海报"
+    - id: "limited-color-printmaking-narrative"
+      name: "版画淡彩混合插画"
+      core_language: "版画粗线与印刷肌理、暗红、土黄、黑灰与退色军绿的限定色板、分层手工套印感"
+      suitable_for: "革命人物、时代群像、重大转折、行动与抉择"
+      prohibitions: "高饱和商业海报、口号构图、现代漫画、大面积艳红、与年代不符的现代印刷质感"
+    - id: "period-lianhuanhua-line-art"
+      name: "年代连环画线描插画"
+      core_language: "传统连环画墨线、清晰轮廓、细密排线、克制灰度渲染、旧印刷纸张肌理、动作与空间关系清楚"
+      suitable_for: "人物生平、连续事件、普通英雄、人文思政与中老年受众"
+      prohibitions: "分格漫画页、对话气泡、日漫脸、夸张动态线、现代网漫上色、无叙事信息的线稿"
+dependency:
+  name: "storyboard-visual-director"
+  sibling_path_from_skill_root: '../storyboard-visual-director'
+compliance:
+  name: "cn-content-compliance"
+  mode: "review_and_rewrite"
+  max_rounds: 2
+  platforms: ["douyin", "wechat_channels", "xiaohongshu"]
+part1_logic_continuity:
+  name: "dontbesilent"
+  required: true
+  max_rounds: 3
+  bind_to_copy_revision: true
+interaction:
+  mode: "core_human_gates_with_autopilot"
+  visible_compliance: "summary_card"
+  strict_baseline_when_douyin_selected: true
+  require_stage_start_confirmation: false
+  require_stage_completion_confirmation: false
+  allow_cross_stage_autopilot: true

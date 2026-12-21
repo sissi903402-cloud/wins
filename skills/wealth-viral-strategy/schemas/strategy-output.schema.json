@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": [
+    "task",
+    "strategies"
+  ],
+  "properties": {
+    "task": {
+      "type": "string"
+    },
+    "strategies": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "fact_checks_needed": {
+      "type": "array"
+    }
+  }
+}

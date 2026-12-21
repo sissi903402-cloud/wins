@@ -1,0 +1,19 @@
+{
+  "id": "PSY-0020",
+  "category": "psychology",
+  "title": "可信线索与权威背书",
+  "mechanism": "通过透明来源、适当权威或真实接触经验降低不确定性，同时明确证据范围和利益关系。",
+  "steps": ["判断是否确实需要外部背书", "核验人物、机构、数据和原始出处", "说明引用能支持到什么程度", "补充限制和不确定性"],
+  "applicable_contexts": ["财经数据解读", "书籍观点引用", "行业案例", "专业科普"],
+  "failure_conditions": ["杜撰朋友或内部人", "借名人名义传播伪金句", "用权威替代论证", "隐藏利益关系"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "可信度", "权威引用", "来源核验"],
+  "status": "pending",
+  "notes": "所谓秘密通道只能作为真实接触背景，不能暗示内幕交易、未公开信息或虚构专业关系。",
+  "formula": "可核验来源 → 支持范围 → 解释过程 → 限制说明",
+  "related_existing_cards": ["PSY-0012"],
+  "psychology_variants": ["19 权威背书心理", "69 权威引用心理", "95 秘密通道心理"]
+}

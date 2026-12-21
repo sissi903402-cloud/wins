@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "request_id": "voiceover-demo",
+  "input_revision": "demo-v1",
+  "scope": "candidate_generation",
+  "original_status": "PASS",
+  "status": "PASS",
+  "original_platform_results": [
+    {
+      "platform": "xiaohongshu",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "douyin",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "wechat_channels",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "kuaishou",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    }
+  ],
+  "platform_results": [
+    {
+      "platform": "xiaohongshu",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "douyin",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "wechat_channels",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    },
+    {
+      "platform": "kuaishou",
+      "risk": "R0",
+      "status": "PASS",
+      "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+    }
+  ],
+  "findings": [],
+  "candidates": [
+    {
+      "id": "original",
+      "units": [
+        {
+          "id": "voice-01",
+          "fields": {
+            "text": "累的时候，先坐下来喝口水，再决定下一步。"
+          }
+        }
+      ],
+      "patches": [],
+      "review": {
+        "status": "PASS",
+        "platform_results": [
+          {
+            "platform": "xiaohongshu",
+            "risk": "R0",
+            "status": "PASS",
+            "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+          },
+          {
+            "platform": "douyin",
+            "risk": "R0",
+            "status": "PASS",
+            "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+          },
+          {
+            "platform": "wechat_channels",
+            "risk": "R0",
+            "status": "PASS",
+            "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+          },
+          {
+            "platform": "kuaishou",
+            "risk": "R0",
+            "status": "PASS",
+            "reason": "当前普通生活建议未发现明显风险；平台细则未完成实时核验。"
+          }
+        ],
+        "remaining_finding_ids": [],
+        "conditions": [],
+        "meaning_changes": []
+      }
+    }
+  ],
+  "selected_candidate_id": "original",
+  "modified_content": [
+    {
+      "id": "voice-01",
+      "fields": {
+        "text": "累的时候，先坐下来喝口水，再决定下一步。"
+      }
+    }
+  ],
+  "sources": [],
+  "evidence_mode": "offline",
+  "assumptions": [
+    "仅审查提供的口播，不含商品或导流。"
+  ],
+  "limitations": [
+    "此为离线协议示例，不代表平台实际审核结果。"
+  ],
+  "next_action": "主Agent可将当前口播送入配音；最终素材另审。"
+}

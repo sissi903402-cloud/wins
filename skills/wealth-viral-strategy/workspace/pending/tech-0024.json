@@ -1,0 +1,17 @@
+{
+  "id": "TECH-0024",
+  "category": "techniques",
+  "title": "构图光线与画面减负",
+  "mechanism": "通过稳定机位、清晰光线、有限元素和一致色调降低视觉干扰，让注意力回到人物与知识点。",
+  "steps": ["确认平台画幅和安全区", "设置稳定机位与眼神高度", "使用正面或侧前方光", "控制元素数量和色彩", "预览不同设备"],
+  "applicable_contexts": ["真人口播", "书房拍摄", "板书讲解"],
+  "failure_conditions": ["构图规则机械套用", "背景留白影响字幕安全区", "过度美化削弱内容真实性"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "构图", "光线", "画面"],
+  "status": "pending",
+  "formula": "平台画幅 → 稳定机位 → 清晰光线 → 元素减负 → 设备预览",
+  "technique_variants": ["DT06 人物视线平视或略向下", "DT07 背景适度留白", "DT08 画面稳定", "DT09 正面或侧前方光", "DT10 色彩统一", "PR19 同画面元素控制", "MX15 固定机位加中心构图"]
+}

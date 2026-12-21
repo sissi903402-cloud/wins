@@ -1,0 +1,13 @@
+interface:
+  display_name: 四平台平衡型合规审核
+  short_description: 审核四平台文案与分镜，精准修改风险内容并向其他技能回传结构化结果
+  default_prompt: 使用 $cn-content-compliance 审核以下内容，保留创作意图并返回结构化结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

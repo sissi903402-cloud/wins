@@ -1,0 +1,42 @@
+[
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C02",
+    "target_card_id": "6-5-------2016----e36434b4c2c53c7579-dd84fb4620:CH007:C03",
+    "relation": "supports",
+    "rationale": "《纳瓦尔宝典》把财富界定为脱离即时劳动仍能产生收入的资产；《富爸爸》把个人事业重心放在能产生收入的资产项，两者共享资产所有权与非工资现金流这一机制。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C03",
+    "target_card_id": "6-5-------2016----e36434b4c2c53c7579-dd84fb4620:CH007:C05",
+    "relation": "qualifies",
+    "rationale": "《纳瓦尔宝典》用绝对措辞强调出租时间不能致富；《富爸爸》并不要求所有人辞职创业，而主张保留工作并同步建立资产，补充了从劳动收入过渡到资产收入的现实路径。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "_-90-------2016----cj5----7adaa6428e-78f5b8be8c:CH006:C02",
+    "target_card_id": "6-5-------2016----e36434b4c2c53c7579-dd84fb4620:CH007:C06",
+    "relation": "supports",
+    "rationale": "《小岛经济学》的延迟消费为生产性投资腾出资源；《富爸爸》的先构筑资产、后买奢侈品把同一先后顺序应用到个人财务。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "CH003-C01",
+    "target_card_id": "6-5-------2016----e36434b4c2c53c7579-dd84fb4620:CH007:C04",
+    "relation": "qualifies",
+    "rationale": "《富爸爸》认为兴趣、理解和规则知识能降低特定投资风险；《金钱心理学》强调结果仍受个人努力之外的运气与风险影响，因此能力圈只能降低、不能消除不确定性。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "CH003-C06",
+    "target_card_id": "_-90-------2016----cj5----7adaa6428e-78f5b8be8c:CH006:C02",
+    "relation": "qualifies",
+    "rationale": "《小岛经济学》强调为未来收益承担当期损失；《金钱心理学》补充财务计划必须留有容错空间，使一次投资失败不会终结长期参与。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  }
+]

@@ -1,0 +1,10 @@
+name: wealth-viral-strategy
+version: 1.0.0
+primary_domain: wealth
+allowed_source_domains: [wealth, economics, business, finance_education, history, emotion, science, career, other]
+platforms: [douyin, wechat_channels, xiaohongshu, kuaishou, other]
+require_approval: true
+auto_publish: false
+generate_full_script_by_default: false
+storage: local_json
+retrieval: lexical_v1

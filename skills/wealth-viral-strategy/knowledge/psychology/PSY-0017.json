@@ -1,0 +1,58 @@
+{
+  "id": "PSY-0017",
+  "category": "psychology",
+  "title": "信息缺口与渐进揭秘",
+  "mechanism": "先建立明确且值得回答的问题，再分层兑现新信息，使受众持续获得进展而不是被空悬念拖延。",
+  "steps": [
+    "提出与受众相关的核心问题",
+    "承诺可兑现的答案范围",
+    "按层级逐步释放新信息",
+    "在本条内容内完成主要兑现"
+  ],
+  "applicable_contexts": [
+    "财富真相拆解",
+    "概念揭秘",
+    "系列内容",
+    "悬念型口播"
+  ],
+  "failure_conditions": [
+    "用虚假内幕制造稀缺",
+    "故意拖延但没有新增信息",
+    "强行留到下期导致本期不完整"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "传播心理方向",
+    "信息缺口",
+    "渐进披露",
+    "悬念"
+  ],
+  "status": "approved",
+  "notes": "秘密感只能来自真实的信息差或新解释，不能捏造内部消息或假装内容即将删除。",
+  "formula": "明确问题 → 第一层答案 → 新问题 → 核心答案 → 完整兑现",
+  "related_existing_cards": [
+    "PSY-0003",
+    "PSY-0011"
+  ],
+  "psychology_variants": [
+    "08 揭秘心理",
+    "17 稀缺感心理",
+    "21 渐进披露心理",
+    "50 悬念收尾心理",
+    "58 秘密分享心理",
+    "59 阶梯式揭秘心理",
+    "73 稀缺感心理",
+    "75 渐进披露心理",
+    "98 悬念式提问心理"
+  ],
+  "approved_at": "2026-10-29T16:29:57.764005+00:00"
+}

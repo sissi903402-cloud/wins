@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "kind",
+    "content"
+  ],
+  "properties": {
+    "kind": {
+      "enum": [
+        "copy",
+        "topic",
+        "hook",
+        "structure",
+        "method",
+        "metrics"
+      ]
+    },
+    "content": {
+      "type": "string"
+    },
+    "source_domain": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    }
+  }
+}

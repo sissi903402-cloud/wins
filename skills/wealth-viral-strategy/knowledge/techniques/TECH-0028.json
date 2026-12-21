@@ -1,0 +1,56 @@
+{
+  "id": "TECH-0028",
+  "category": "techniques",
+  "title": "真实故事与个人经验",
+  "mechanism": "用可确认的个人经历、错误和成长过程承载观点，在故事之后明确哪些是个体经验、哪些可迁移。",
+  "steps": [
+    "选择与主题直接相关的真实经历",
+    "描述具体选择和后果",
+    "说明当时认知和后续变化",
+    "提炼有限结论",
+    "保护他人隐私"
+  ],
+  "applicable_contexts": [
+    "个人IP",
+    "创业复盘",
+    "读书成长",
+    "粉丝故事"
+  ],
+  "failure_conditions": [
+    "虚构经历或收入变化",
+    "未经同意使用他人故事",
+    "把个案包装成普遍规律",
+    "过度自嘲损害可信度"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "个人故事",
+    "真实经验",
+    "IP"
+  ],
+  "status": "approved",
+  "formula": "真实经历 → 选择与后果 → 认知变化 → 有限结论 → 隐私保护",
+  "technique_variants": [
+    "AG10 用故事建立情感连接",
+    "DD08 第一人称表达",
+    "DD09 主动承认误区",
+    "MI08 加真实个人经历",
+    "CA10 第一人称代替第三人称",
+    "CA14 用真实故事代替说教",
+    "LC03 持续输出个人故事",
+    "LC05 主动暴露不完美",
+    "PR17 用我视角讲故事",
+    "MX18 对话演绎法"
+  ],
+  "approved_at": "2026-10-30T07:36:20.968358+00:00"
+}

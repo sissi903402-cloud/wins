@@ -1,0 +1,25 @@
+project_id: 待填写
+shot_count: unknown
+aspect_ratio: unknown
+content_type: unknown
+era: unknown
+location: unknown
+realism_target: unknown
+emotion:
+- unknown
+narrative_function: unknown
+abstraction_target: unknown
+character_importance: unknown
+historical_accuracy: unknown
+cinematic_intensity: unknown
+user_constraints: []
+known_facts: []
+unknown_details: []
+shots:
+- shot_id: 1
+  title: 保留原标题
+  voiceover: 原文逐字保留；无则留空
+  era: unknown
+  scene_id: S01
+  action: unknown
+  symbolic: false

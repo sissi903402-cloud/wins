@@ -1,0 +1,48 @@
+styles:
+- id: '01'
+  name: 复古胶片：80年代柯达
+  path: knowledge/style_library/01.md
+  v2_ids: [VS0201]
+- id: '02'
+  name: 古风电影：古代史诗
+  path: knowledge/style_library/02.md
+  v2_ids: [VS0208]
+  preserve: 古代服饰、建筑与朝代准确性；史诗摄影不能代替年代规则
+- id: '03'
+  name: 国风插画：矿彩叙事
+  path: knowledge/style_library/03.md
+  v2_ids: [VS0503]
+- id: '04'
+  name: 黑白摄影：纪实感
+  path: knowledge/style_library/04.md
+  v2_ids: [VS0101, VS0102, VS0104]
+  migration_rule: 按现场行为、人与生活、档案段落区分
+- id: '05'
+  name: 水彩治愈：柔和晕染
+  path: knowledge/style_library/05.md
+  v2_ids: [VS0401, VS0403]
+  migration_rule: 水痕媒介与绘本叙事分开判断，不强制萌化
+- id: '06'
+  name: 现代电影：宽屏调色
+  path: knowledge/style_library/06.md
+  v2_ids: [VS0205, VS0206]
+  preserve: 继承用户画幅，不自动改宽屏
+- id: '07'
+  name: 写实彩色：质感胶片
+  path: knowledge/style_library/07.md
+  v2_ids: [VS0204]
+- id: '08'
+  name: 油画风格：印象写意
+  path: knowledge/style_library/08.md
+  v2_ids: [VS0303, VS0307]
+  migration_rule: 按光色碎笔或实体厚涂区分
+- id: '09'
+  name: 杂志插画：极简色块
+  path: knowledge/style_library/09.md
+  v2_ids: [VS0404, VS0405, VS0407]
+  preserve: 禁止可读文字、字母、数字、杂志标题和无关装饰
+- id: '10'
+  name: 中国水墨：文人意境
+  path: knowledge/style_library/10.md
+  v2_ids: [VS0501]
+  preserve: 墨线浓淡干湿、禁止题字印章、不得预留大片字幕空区

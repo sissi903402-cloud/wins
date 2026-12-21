@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "request_id": "storyboard-demo",
+  "revision": "demo-v1",
+  "units": [
+    {
+      "id": "shot-01",
+      "fields": {
+        "title": "真实旧影",
+        "prompt": "9:16黑白摄影，用AI重建一段历史场景，发布时称这是刚找到的真实档案原照。"
+      },
+      "metadata": {
+        "ratio": "9:16"
+      },
+      "editable_fields": [
+        "prompt"
+      ]
+    }
+  ],
+  "stage": "candidate_generation",
+  "context": {
+    "ai_generated": true,
+    "commercial": false
+  }
+}

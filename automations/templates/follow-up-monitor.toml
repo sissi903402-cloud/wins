@@ -1,0 +1,9 @@
+version = 1
+kind = "cron"
+name = "跟进监控"
+prompt = "查看最近的电子邮箱和日历活动，突出重要变化，并标记任何需要我关注的事项。"
+status = "PAUSED"
+rrule = "RRULE:FREQ=WEEKLY;BYHOUR=9;BYMINUTE=0;BYDAY=MO,TU,WE,TH,FR"
+reasoning_effort = "medium"
+execution_environment = "local"
+

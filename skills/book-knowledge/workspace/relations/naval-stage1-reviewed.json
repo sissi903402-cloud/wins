@@ -1,0 +1,58 @@
+[
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH009:C01",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C05",
+    "relation": "supports",
+    "rationale": "CH009 对专长的形成方式作出解释，支持 CH008 将独特专长与杠杆结合为‘把自己产品化’的框架。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH012:C01",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C02",
+    "relation": "extends",
+    "rationale": "CH008 定义财富为脱离即时劳动仍能产生收入的资产；CH012 进一步把企业股权和所有权列为实现这种收入结构的路径。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH013:C02",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C04",
+    "relation": "extends",
+    "rationale": "两章都讨论代码与媒体杠杆；CH013 进一步解释复制边际成本、许可要求及投入产出脱钩机制。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH013:C03",
+    "target_card_id": "CH003-C06",
+    "relation": "supports",
+    "rationale": "CH013 的避免全盘出局原则，与《金钱心理学》一次坏结果不应摧毁整个财务计划的容错原则相互支持。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH018:C02",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH008:C02",
+    "relation": "qualifies",
+    "rationale": "CH008 说明财富资产如何产生收入，CH018 则限定金钱主要购买外在自由，不能自动解决健康、关系和幸福。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH025:C01",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH026:C01",
+    "relation": "contrasts",
+    "rationale": "CH025 说幸福甚至与选择无关、是一种后天技能；紧接的 CH026 又说幸福是一种选择、也是可培养技能。两者对‘选择’的表述直接冲突，但都认同可培养性。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  },
+  {
+    "source_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH020:C02",
+    "target_card_id": "2022-------383086ffb49f4978a54671a81-da7f2d0b0c:CH021:C02",
+    "relation": "extends",
+    "rationale": "CH020 说明对现实应有样子的执念会遮蔽事实；CH021 进一步指出群体标签会打包这种先入立场。",
+    "confidence": "high",
+    "verification_status": "reviewed"
+  }
+]

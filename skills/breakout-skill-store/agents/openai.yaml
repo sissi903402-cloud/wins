@@ -1,0 +1,4 @@
+interface:
+  display_name: "破局 Skill 商城"
+  short_description: "全局安装、管理和安全使用破局商城中的受控 Skill"
+  default_prompt: "Use $breakout-skill-store to install or use a controlled Skill from 破局 Skill 商城."

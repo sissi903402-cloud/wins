@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "started_at": "2026-10-31T11:08:53",
+  "finished_at": "2026-10-31T11:10:27",
+  "completed_this_run": 2,
+  "recovered_existing": 0,
+  "new_cards_this_run": 3,
+  "chapters_complete": 314,
+  "remaining": 0,
+  "failed_total": 0,
+  "stop_reason": "max_chapters_reached"
+}

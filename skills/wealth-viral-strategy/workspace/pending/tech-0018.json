@@ -1,0 +1,19 @@
+{
+  "id": "TECH-0018",
+  "category": "techniques",
+  "title": "选题标题与封面承诺",
+  "mechanism": "用具体问题、反差、数字或清晰利益建立点击预期，并确保正文完整兑现标题和封面承诺。",
+  "steps": ["确认受众真实问题", "选择最准确的冲突或具体化方式", "压缩为单一封面承诺", "逐项核对正文兑现"],
+  "applicable_contexts": ["选题设计", "标题优化", "封面文案", "热点转化"],
+  "failure_conditions": ["标题党不兑现", "用无来源比例制造可信度", "虚构权威身份", "把争议当事实"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "选题", "标题", "封面"],
+  "status": "pending",
+  "notes": "只跟与定位相关且能补充长期价值的行业时效话题，不追无关娱乐热点。",
+  "formula": "受众问题 → 单一冲突/价值 → 封面承诺 → 正文兑现",
+  "related_existing_cards": ["TECH-0009"],
+  "technique_variants": ["AG13 问题式标题", "AG14 相关行业热点", "CA01 反鸡汤选题", "CA02 反努力选题", "CA03 反知识选题", "CA04 反身份选题", "CA05 反共识选题", "EX01 数字加身份组合", "EX02 反常识反问句", "EX03 金句前置封面", "EX04 对比式标题", "EX05 不要式警示标题", "MX01 反常识切入法", "MX03 身份场景反差选题", "MX04 问题前置型标题", "MX05 数字具象化选题"]
+}

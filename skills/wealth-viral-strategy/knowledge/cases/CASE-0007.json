@@ -1,0 +1,45 @@
+{
+  "id": "CASE-0007",
+  "category": "cases",
+  "title": "小狗钱钱书籍改编策划示范",
+  "mechanism": "以目标储蓄与现实执行为叙事主线。用于解释观众关注点与内容展开方式，需结合具体事实和目标受众判断，不能保证传播效果。",
+  "steps": [
+    "选择一个明确的生活或书籍切口",
+    "组合一项钩子与一种结构并说明证据需求",
+    "记录后续实际数据以验证策划假设"
+  ],
+  "applicable_contexts": [
+    "国内财富认知短视频",
+    "经济学科普",
+    "商业故事",
+    "书籍观点解读"
+  ],
+  "failure_conditions": [
+    "这是模拟策划案例并非真实爆款",
+    "无真实播放点赞完播数据不得标为验证成功"
+  ],
+  "source_ids": [
+    "SEED-EDITORIAL-2026-10",
+    "REPORT-DOUYIN-2026-CONTEXT"
+  ],
+  "source_domain": "跨领域内容创作方法论",
+  "target_domains": [
+    "财富认知",
+    "商业思维",
+    "经济知识",
+    "消费行为",
+    "金融素养"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "cases",
+    "财富优先",
+    "预置基础方法论",
+    "未经实测验证"
+  ],
+  "status": "approved",
+  "notes": "基于编辑性归纳与公开行业趋势的候选机制；行业报告支持财经知识内容需求趋势，不直接证明本卡机制为爆款。未取得具体作品的表现数据。",
+  "seed_type": "editorial_methodology",
+  "approval_basis": "user_requested_preloaded_baseline",
+  "approved_at": "2026-10-29T00:00:00+00:00"
+}

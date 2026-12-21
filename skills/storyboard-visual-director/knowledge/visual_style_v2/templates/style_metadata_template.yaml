@@ -1,0 +1,44 @@
+style_id: VS0101
+name: 黑白银盐纪实摄影
+category: 01_摄影纪实
+kind: base_style
+score_scale: 0-10 创作启发式；非实测
+realism: 10
+cinematic: 5
+historical: 9
+warmth: 2
+abstraction: 1
+emotional_intensity: 5
+best_for:
+- 历史人物
+- 科研劳动
+- 国家建设
+- 战争记忆
+avoid_for:
+- 童话
+- 萌系
+- 梦境
+- 未来科幻
+preferred_era:
+- 按分镜设定；媒介年代不等于故事年代
+emotion: 以真实行动和时代空间为中心的黑白纪实重建
+compatible_styles:
+- 电影静帧
+- 写实彩色质感胶片
+mixing_limit: 0.3
+hard_exclusions:
+- 冒充真实史料
+- 未经允许修改旁白
+- 未经允许改变角色五官
+retrieval_keywords:
+- 历史人物
+- 科研劳动
+- 国家建设
+- 战争记忆
+- 黑白银盐纪实摄影
+conflict_keywords:
+- 童话
+- 萌系
+- 梦境
+- 未来科幻
+fixed_opening: 黑白银盐纪实摄影，以真实行动和时代空间为中心的黑白纪实重建。

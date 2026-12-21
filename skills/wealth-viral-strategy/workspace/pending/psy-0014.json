@@ -1,0 +1,19 @@
+{
+  "id": "PSY-0014",
+  "category": "psychology",
+  "title": "身份锚定与群体归属",
+  "mechanism": "用具体身份、人生阶段或群体处境提高自我相关性，再让受众判断自己处于哪一类或哪一层。",
+  "steps": ["选定真实且具体的目标身份", "描述该群体共同处境", "提供自测或分层标准", "给出不羞辱受众的改善路径"],
+  "applicable_contexts": ["普通人财富认知", "年龄阶段内容", "职场与创业人群", "自测互动内容"],
+  "failure_conditions": ["用年龄或收入制造羞辱", "把群体标签写成刻板印象", "自测标准没有依据"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "career", "business"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "身份锚定", "群体归属", "自测"],
+  "status": "pending",
+  "notes": "与PSY-0002自我相关性和PSY-0008身份认同相关；本卡增加群体定位、自测和成长出口。",
+  "formula": "具体身份 → 共同处境 → 自我判断 → 改善路径",
+  "related_existing_cards": ["PSY-0002", "PSY-0008"],
+  "psychology_variants": ["02 身份锚定心理", "06 年龄焦虑心理", "13 自我验证心理", "16 身份认同心理", "44 身份标签反向心理", "72 身份认同心理", "92 群体焦虑心理", "97 身份测试心理"]
+}

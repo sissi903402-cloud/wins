@@ -1,0 +1,18 @@
+{
+  "id": "TECH-0021",
+  "category": "techniques",
+  "title": "模块结构与单点聚焦",
+  "mechanism": "围绕一个核心问题选择总分、递进、时间线或清单结构，并控制信息数量使每段承担明确功能。",
+  "steps": ["确定唯一核心观点", "选择匹配的主结构", "分配每段功能和时长", "删除重复与无关信息", "结尾回收主问题"],
+  "applicable_contexts": ["知识口播", "清单内容", "故事加道理", "问答内容"],
+  "failure_conditions": ["一条塞入过多观点", "结构复杂但逻辑不连贯", "把核心价值故意藏到中段", "时长公式机械套用"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "模块化", "内容结构", "聚焦"],
+  "status": "pending",
+  "formula": "核心问题 → 主结构 → 模块功能 → 信息取舍 → 闭环",
+  "related_existing_cards": ["TECH-0004"],
+  "technique_variants": ["DD19 干货清单结构", "CA11 先答案再原因再方法", "CA12 核心内容位置按承诺设计", "EX13 时间线叙事", "MX06 总分总闭环结构", "MX07 三层递进逻辑", "MX08 模块化拆解法", "PR20 每条视频一个核心观点"]
+}

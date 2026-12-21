@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "local://short-video-baokuan-factor-local/viral-factor-transfer-brief.schema.json",
+  "title": "Viral Factor Transfer Brief v2",
+  "type": "object",
+  "required": ["sourceRevision", "briefRevision", "analysisVersion", "sourcePerformance", "dimensions", "factors", "bookConversionAnalysis", "bookConversionFactors", "creativeRealizationMatrix"],
+  "properties": {
+    "sourceRevision": {"type": "string", "minLength": 1},
+    "briefRevision": {"type": "string", "minLength": 1},
+    "analysisVersion": {"type": "string", "minLength": 1},
+    "sourcePerformance": {
+      "type": "object",
+      "required": ["status", "evidence"],
+      "properties": {
+        "status": {"enum": ["confirmed_hit", "performance_unknown"]},
+        "evidence": {"type": "string", "minLength": 1}
+      }
+    },
+    "dimensions": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"$ref": "#/$defs/dimension"}},
+    "factors": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/contentFactor"}},
+    "bookConversionAnalysis": {
+      "type": "object",
+      "required": ["applicability", "analysis", "sourceEvidence", "noPriceContent", "migrationSteps", "acceptanceEvidence", "coveredSubpoints", "subpointRecords"],
+      "properties": {
+        "applicability": {"enum": ["present", "absent"]},
+        "analysis": {"type": "string", "minLength": 1},
+        "sourceEvidence": {"type": "string", "minLength": 1},
+        "noPriceContent": {"const": true},
+        "migrationSteps": {"$ref": "#/$defs/nonEmptyStrings"},
+        "acceptanceEvidence": {"type": "string", "minLength": 1},
+        "coveredSubpoints": {"$ref": "#/$defs/nonEmptyStrings"},
+        "subpointRecords": {"type": "array", "minItems": 12, "items": {"$ref": "#/$defs/subpointRecord"}}
+      }
+    },
+    "bookConversionFactors": {"type": "array", "items": {"$ref": "#/$defs/bookFactor"}},
+    "creativeRealizationMatrix": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["factorId", "acceptanceEvidence"]}},
+    "seriesMechanism": {"type": "object"}
+  },
+  "$defs": {
+    "nonEmptyStrings": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "anchor": {
+      "type": "object",
+      "required": ["episodeId", "paragraphId", "evidence"],
+      "properties": {"episodeId": {"type": "string", "minLength": 1}, "paragraphId": {"type": "string", "minLength": 1}, "evidence": {"type": "string", "minLength": 1}}
+    },
+    "subpointRecord": {
+      "type": "object",
+      "required": ["subpointId", "sourceAnchors", "audienceResponse", "dataContribution", "invariantMechanism", "applicabilityConditions", "implementationSteps", "forbiddenCopy", "factorIds", "downstreamPlacements", "acceptanceEvidence"],
+      "properties": {
+        "subpointId": {"type": "string", "minLength": 1},
+        "sourceAnchors": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/anchor"}},
+        "audienceResponse": {"type": "string", "minLength": 1},
+        "dataContribution": {"type": "string", "minLength": 1},
+        "invariantMechanism": {"type": "string", "minLength": 1},
+        "applicabilityConditions": {"type": "string", "minLength": 1},
+        "implementationSteps": {"$ref": "#/$defs/nonEmptyStrings"},
+        "forbiddenCopy": {"type": "string", "minLength": 1},
+        "factorIds": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "downstreamPlacements": {"$ref": "#/$defs/nonEmptyStrings"},
+        "acceptanceEvidence": {"type": "string", "minLength": 1}
+      }
+    },
+    "dimension": {
+      "type": "object",
+      "required": ["id", "analysis", "modelAssessment", "transferGuidance", "coveredSubpoints", "subpointRecords"],
+      "properties": {
+        "id": {"enum": ["overall_viral_characteristics", "topic_and_content_value", "three_second_hook", "structure_and_pacing", "language_and_resonance"]},
+        "analysis": {"type": "string", "minLength": 1},
+        "modelAssessment": {"type": "string", "minLength": 1},
+        "transferGuidance": {"type": "string", "minLength": 1},
+        "coveredSubpoints": {"$ref": "#/$defs/nonEmptyStrings"},
+        "subpointRecords": {"type": "array", "minItems": 5, "items": {"$ref": "#/$defs/subpointRecord"}}
+      }
+    },
+    "factorBase": {
+      "type": "object",
+      "required": ["factorId", "subpointIds", "sourceEvidence", "audienceResponse", "dataContribution", "invariantMechanism", "applicabilityConditions", "implementationSteps", "requiredPlacements", "acceptanceEvidence", "forbiddenCopy", "transferLevel"],
+      "properties": {
+        "factorId": {"type": "string", "minLength": 1}, "subpointIds": {"$ref": "#/$defs/nonEmptyStrings"},
+        "sourceEvidence": {"type": "string", "minLength": 1}, "audienceResponse": {"type": "string", "minLength": 1},
+        "dataContribution": {"type": "string", "minLength": 1}, "invariantMechanism": {"type": "string", "minLength": 1},
+        "applicabilityConditions": {"type": "string", "minLength": 1}, "implementationSteps": {"$ref": "#/$defs/nonEmptyStrings"},
+        "requiredPlacements": {"$ref": "#/$defs/nonEmptyStrings"}, "acceptanceEvidence": {"type": "string", "minLength": 1},
+        "forbiddenCopy": {"type": "string", "minLength": 1}, "transferLevel": {"enum": ["core_required", "conditional", "supporting_optional"]}
+      }
+    },
+    "contentFactor": {
+      "allOf": [{"$ref": "#/$defs/factorBase"}, {"type": "object", "required": ["dimensionId", "model", "effectHypothesis", "targetTransfer"]}]
+    },
+    "bookFactor": {
+      "allOf": [{"$ref": "#/$defs/factorBase"}, {"type": "object", "required": ["sourceAnchors"], "properties": {"sourceAnchors": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/anchor"}}}}]
+    }
+  }
+}

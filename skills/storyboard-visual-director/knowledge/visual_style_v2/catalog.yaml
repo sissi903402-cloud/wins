@@ -1,0 +1,2034 @@
+version: '2.0'
+count: 50
+styles:
+- style_id: VS0101
+  name: 黑白银盐纪实摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 10
+  cinematic: 5
+  historical: 9
+  warmth: 2
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 历史人物
+  - 科研劳动
+  - 国家建设
+  - 战争记忆
+  avoid_for:
+  - 童话
+  - 萌系
+  - 梦境
+  - 未来科幻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以真实行动和时代空间为中心的黑白纪实重建
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 历史人物
+  - 科研劳动
+  - 国家建设
+  - 战争记忆
+  - 黑白银盐纪实摄影
+  conflict_keywords:
+  - 童话
+  - 萌系
+  - 梦境
+  - 未来科幻
+  fixed_opening: 黑白银盐纪实摄影，以真实行动和时代空间为中心的黑白纪实重建。
+  path: styles/01_摄影纪实/黑白银盐纪实摄影.md
+- style_id: VS0102
+  name: 人文纪实摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 5
+  historical: 8
+  warmth: 4
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 普通人生活
+  - 家庭
+  - 劳动
+  - 社会故事
+  avoid_for:
+  - 时尚广告
+  - 纯抽象
+  - 炫技科幻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 从人的具体日常与尊严观察生活
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 普通人生活
+  - 家庭
+  - 劳动
+  - 社会故事
+  - 人文纪实摄影
+  conflict_keywords:
+  - 时尚广告
+  - 纯抽象
+  - 炫技科幻
+  fixed_opening: 人文纪实摄影，从人的具体日常与尊严观察生活。
+  path: styles/01_摄影纪实/人文纪实摄影.md
+- style_id: VS0103
+  name: 新闻纪实摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 3
+  historical: 8
+  warmth: 3
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 事件现场
+  - 国家建设
+  - 公共活动
+  - 劳动纪实
+  avoid_for:
+  - 寓言
+  - 梦境
+  - 纯装饰
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以事件发生时的动作和现场关系为重点
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 事件现场
+  - 国家建设
+  - 公共活动
+  - 劳动纪实
+  - 新闻纪实摄影
+  conflict_keywords:
+  - 寓言
+  - 梦境
+  - 纯装饰
+  fixed_opening: 新闻纪实摄影，以事件发生时的动作和现场关系为重点。
+  path: styles/01_摄影纪实/新闻纪实摄影.md
+- style_id: VS0104
+  name: 历史档案摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 2
+  historical: 10
+  warmth: 4
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 历史人物
+  - 档案段落
+  - 年代回忆
+  avoid_for:
+  - 未来工程
+  - 幻想
+  - 甜美绘本
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 模拟档案照片的克制成像，不冒充真实史料
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 历史人物
+  - 档案段落
+  - 年代回忆
+  - 历史档案摄影
+  conflict_keywords:
+  - 未来工程
+  - 幻想
+  - 甜美绘本
+  fixed_opening: 历史档案摄影，模拟档案照片的克制成像，不冒充真实史料。
+  path: styles/01_摄影纪实/历史档案摄影.md
+- style_id: VS0105
+  name: 黑白电影摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 8
+  warmth: 4
+  abstraction: 1
+  emotional_intensity: 7
+  best_for:
+  - 情感冲突
+  - 人物传记
+  - 夜间独处
+  avoid_for:
+  - 轻快儿童绘本
+  - 彩色产品辨识
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以黑白调性和空间光影组织戏剧关系
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 情感冲突
+  - 人物传记
+  - 夜间独处
+  - 黑白电影摄影
+  conflict_keywords:
+  - 轻快儿童绘本
+  - 彩色产品辨识
+  fixed_opening: 黑白电影摄影，以黑白调性和空间光影组织戏剧关系。
+  path: styles/01_摄影纪实/黑白电影摄影.md
+- style_id: VS0106
+  name: 街头纪实摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 5
+  historical: 8
+  warmth: 4
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 城市生活
+  - 孤独
+  - 离别
+  - 普通人
+  avoid_for:
+  - 严肃档案复原
+  - 宫廷写实
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 从城市流动中的瞬间关系捕捉故事
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 城市生活
+  - 孤独
+  - 离别
+  - 普通人
+  - 街头纪实摄影
+  conflict_keywords:
+  - 严肃档案复原
+  - 宫廷写实
+  fixed_opening: 街头纪实摄影，从城市流动中的瞬间关系捕捉故事。
+  path: styles/01_摄影纪实/街头纪实摄影.md
+- style_id: VS0107
+  name: 家庭快照摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 5
+  historical: 6
+  warmth: 9
+  abstraction: 1
+  emotional_intensity: 3
+  best_for:
+  - 亲情
+  - 童年
+  - 家庭回忆
+  avoid_for:
+  - 国家工程高潮
+  - 恐怖
+  - 广告棚拍
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 保留亲近视角与非完美瞬间的日常影像
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 亲情
+  - 童年
+  - 家庭回忆
+  - 家庭快照摄影
+  conflict_keywords:
+  - 国家工程高潮
+  - 恐怖
+  - 广告棚拍
+  fixed_opening: 家庭快照摄影，保留亲近视角与非完美瞬间的日常影像。
+  path: styles/01_摄影纪实/家庭快照摄影.md
+- style_id: VS0108
+  name: 自然主义摄影
+  category: 01_摄影纪实
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 5
+  historical: 4
+  warmth: 6
+  abstraction: 1
+  emotional_intensity: 5
+  best_for:
+  - 日常生活
+  - 疗愈
+  - 乡村
+  - 人物成长
+  avoid_for:
+  - 强象征
+  - 梦境
+  - 极端戏剧光
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 让光、天气和人物行为遵循生活观察
+  compatible_styles:
+  - 电影静帧
+  - 写实彩色质感胶片
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 日常生活
+  - 疗愈
+  - 乡村
+  - 人物成长
+  - 自然主义摄影
+  conflict_keywords:
+  - 强象征
+  - 梦境
+  - 极端戏剧光
+  fixed_opening: 自然主义摄影，让光、天气和人物行为遵循生活观察。
+  path: styles/01_摄影纪实/自然主义摄影.md
+- style_id: VS0201
+  name: 80年代柯达负片
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 8
+  warmth: 8
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 1980年代生活
+  - 家庭回忆
+  - 人物成长
+  avoid_for:
+  - 未来科幻
+  - 冷硬工业展示
+  preferred_era:
+  - 1980年代生活优先；其他年代须校正道具与服装
+  emotion: 借用暖肤色与柔和高光的负片语汇表现年代生活
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 1980年代生活
+  - 家庭回忆
+  - 人物成长
+  - 80年代柯达负片
+  conflict_keywords:
+  - 未来科幻
+  - 冷硬工业展示
+  fixed_opening: 80年代柯达负片，借用暖肤色与柔和高光的负片语汇表现年代生活。
+  path: styles/02_电影胶片/80年代柯达负片.md
+- style_id: VS0202
+  name: 90年代富士胶片
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 8
+  warmth: 6
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 1990年代回忆
+  - 青春生活
+  - 家人
+  avoid_for:
+  - 战争苦难
+  - 沉重档案
+  - 严肃冷科幻
+  preferred_era:
+  - 1990年代生活优先；其他年代须校正道具与服装
+  emotion: 以清凉阴影和生活色彩表现轻快年代记忆
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 1990年代回忆
+  - 青春生活
+  - 家人
+  - 90年代富士胶片
+  conflict_keywords:
+  - 战争苦难
+  - 沉重档案
+  - 严肃冷科幻
+  fixed_opening: 90年代富士胶片，以清凉阴影和生活色彩表现轻快年代记忆。
+  path: styles/02_电影胶片/90年代富士胶片.md
+- style_id: VS0203
+  name: 复古暖黄胶片
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 6
+  warmth: 9
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 家庭
+  - 亲情
+  - 归乡
+  - 回忆
+  avoid_for:
+  - 冷静技术说明
+  - 未来科幻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以克制暖色承载家庭和旧日温情
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 家庭
+  - 亲情
+  - 归乡
+  - 回忆
+  - 复古暖黄胶片
+  conflict_keywords:
+  - 冷静技术说明
+  - 未来科幻
+  fixed_opening: 复古暖黄胶片，以克制暖色承载家庭和旧日温情。
+  path: styles/02_电影胶片/复古暖黄胶片.md
+- style_id: VS0204
+  name: 写实彩色质感胶片
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 6
+  warmth: 6
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 人物传记
+  - 科研
+  - 日常
+  - 历史重建
+  avoid_for:
+  - 平面抽象
+  - 儿童卡通
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以可信色彩和胶片层次组织传记叙事
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 人物传记
+  - 科研
+  - 日常
+  - 历史重建
+  - 写实彩色质感胶片
+  conflict_keywords:
+  - 平面抽象
+  - 儿童卡通
+  fixed_opening: 写实彩色质感胶片，以可信色彩和胶片层次组织传记叙事。
+  path: styles/02_电影胶片/写实彩色质感胶片.md
+- style_id: VS0205
+  name: 现代电影摄影
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 3
+  warmth: 6
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 现代成长
+  - 国家工程
+  - 情感
+  - 成就
+  avoid_for:
+  - 纯古画表现
+  - 档案照片仿真
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 用空间、动机光与受控色彩强化当前叙事
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 现代成长
+  - 国家工程
+  - 情感
+  - 成就
+  - 现代电影摄影
+  conflict_keywords:
+  - 纯古画表现
+  - 档案照片仿真
+  fixed_opening: 现代电影摄影，用空间、动机光与受控色彩强化当前叙事。
+  path: styles/02_电影胶片/现代电影摄影.md
+- style_id: VS0206
+  name: 电影静帧
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 6
+  warmth: 6
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 人物传记
+  - 情绪故事
+  - 连贯短片
+  avoid_for:
+  - 单纯纹样
+  - 无故事产品平铺
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 像连续剧情中暂停的一帧，保留动作前后关系
+  compatible_styles:
+  - 人文纪实摄影
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 人物传记
+  - 情绪故事
+  - 连贯短片
+  - 电影静帧
+  conflict_keywords:
+  - 单纯纹样
+  - 无故事产品平铺
+  fixed_opening: 电影静帧，像连续剧情中暂停的一帧，保留动作前后关系。
+  path: styles/02_电影胶片/电影静帧.md
+- style_id: VS0207
+  name: 东方电影美学
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 6
+  warmth: 6
+  abstraction: 2
+  emotional_intensity: 6
+  best_for:
+  - 家庭
+  - 离别
+  - 成长
+  - 人生回望
+  avoid_for:
+  - 快节奏炫技
+  - 可爱童话
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以时间感、克制动作和生活空间关系营造情绪
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 家庭
+  - 离别
+  - 成长
+  - 人生回望
+  - 东方电影美学
+  conflict_keywords:
+  - 快节奏炫技
+  - 可爱童话
+  fixed_opening: 东方电影美学，以时间感、克制动作和生活空间关系营造情绪。
+  path: styles/02_电影胶片/东方电影美学.md
+- style_id: VS0208
+  name: 史诗电影摄影
+  category: 02_电影胶片
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 9
+  historical: 6
+  warmth: 4
+  abstraction: 2
+  emotional_intensity: 9
+  best_for:
+  - 国家工程
+  - 远行
+  - 重大建设
+  - 集体劳动
+  avoid_for:
+  - 私密亲情
+  - 轻柔绘本
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 通过尺度、层次和群体行动表现宏观事件
+  compatible_styles:
+  - 人文纪实摄影
+  - 电影静帧
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 国家工程
+  - 远行
+  - 重大建设
+  - 集体劳动
+  - 史诗电影摄影
+  conflict_keywords:
+  - 私密亲情
+  - 轻柔绘本
+  fixed_opening: 史诗电影摄影，通过尺度、层次和群体行动表现宏观事件。
+  path: styles/02_电影胶片/史诗电影摄影.md
+- style_id: VS0301
+  name: 蛋彩绘画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 5
+  emotional_intensity: 6
+  best_for:
+  - 静物
+  - 人物
+  - 读书
+  - 安静生活
+  avoid_for:
+  - 新闻照片
+  - 激烈动作
+  - 发光梦境
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以细密线笔和薄层不透明色表现清晰而沉静的形体
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 静物
+  - 人物
+  - 读书
+  - 安静生活
+  - 蛋彩绘画
+  conflict_keywords:
+  - 新闻照片
+  - 激烈动作
+  - 发光梦境
+  fixed_opening: 蛋彩绘画，以细密线笔和薄层不透明色表现清晰而沉静的形体。
+  path: styles/03_绘画艺术/蛋彩绘画.md
+- style_id: VS0302
+  name: 古典油画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 7
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 3
+  emotional_intensity: 6
+  best_for:
+  - 人物肖像
+  - 历史寓言
+  - 庄重情感
+  avoid_for:
+  - 新闻证据
+  - 产品真实色展示
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以体积塑造与层次罩染组织庄重叙事
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 人物肖像
+  - 历史寓言
+  - 庄重情感
+  - 古典油画
+  conflict_keywords:
+  - 新闻证据
+  - 产品真实色展示
+  fixed_opening: 古典油画，以体积塑造与层次罩染组织庄重叙事。
+  path: styles/03_绘画艺术/古典油画.md
+- style_id: VS0303
+  name: 印象派油画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 5
+  emotional_intensity: 6
+  best_for:
+  - 日常
+  - 自然
+  - 成长
+  - 温柔回忆
+  avoid_for:
+  - 高精度人物比对
+  - 历史档案
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以光色关系与断续笔触表现瞬间生活
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 日常
+  - 自然
+  - 成长
+  - 温柔回忆
+  - 印象派油画
+  conflict_keywords:
+  - 高精度人物比对
+  - 历史档案
+  fixed_opening: 印象派油画，以光色关系与断续笔触表现瞬间生活。
+  path: styles/03_绘画艺术/印象派油画.md
+- style_id: VS0304
+  name: 表现主义绘画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 3
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 8
+  emotional_intensity: 9
+  best_for:
+  - 内心冲突
+  - 焦虑
+  - 失落
+  - 情绪寓言
+  avoid_for:
+  - 人物外貌严格一致
+  - 史实证据
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 让色彩、线条与形变承载强烈主观情绪
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 内心冲突
+  - 焦虑
+  - 失落
+  - 情绪寓言
+  - 表现主义绘画
+  conflict_keywords:
+  - 人物外貌严格一致
+  - 史实证据
+  fixed_opening: 表现主义绘画，让色彩、线条与形变承载强烈主观情绪。
+  path: styles/03_绘画艺术/表现主义绘画.md
+- style_id: VS0305
+  name: 粉彩绘画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 3
+  historical: 5
+  warmth: 8
+  abstraction: 5
+  emotional_intensity: 3
+  best_for:
+  - 疗愈
+  - 家庭
+  - 温柔肖像
+  avoid_for:
+  - 宏大战争
+  - 锐利工业质感
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以柔和粉末色层塑造安静触感
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 疗愈
+  - 家庭
+  - 温柔肖像
+  - 粉彩绘画
+  conflict_keywords:
+  - 宏大战争
+  - 锐利工业质感
+  fixed_opening: 粉彩绘画，以柔和粉末色层塑造安静触感。
+  path: styles/03_绘画艺术/粉彩绘画.md
+- style_id: VS0306
+  name: 古典素描
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 7
+  cinematic: 3
+  historical: 5
+  warmth: 3
+  abstraction: 3
+  emotional_intensity: 6
+  best_for:
+  - 肖像
+  - 劳动
+  - 坚持
+  - 书与手
+  avoid_for:
+  - 彩色情绪设计
+  - 梦幻景观
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以线、调子和体积研究人物与物件
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 肖像
+  - 劳动
+  - 坚持
+  - 书与手
+  - 古典素描
+  conflict_keywords:
+  - 彩色情绪设计
+  - 梦幻景观
+  fixed_opening: 古典素描，以线、调子和体积研究人物与物件。
+  path: styles/03_绘画艺术/古典素描.md
+- style_id: VS0307
+  name: 厚涂绘画
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 5
+  emotional_intensity: 6
+  best_for:
+  - 坚韧
+  - 劳动
+  - 情绪力量
+  - 自然
+  avoid_for:
+  - 精细档案
+  - 严格五官比对
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以可见色块和堆积笔触形成强物质感
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 坚韧
+  - 劳动
+  - 情绪力量
+  - 自然
+  - 厚涂绘画
+  conflict_keywords:
+  - 精细档案
+  - 严格五官比对
+  fixed_opening: 厚涂绘画，以可见色块和堆积笔触形成强物质感。
+  path: styles/03_绘画艺术/厚涂绘画.md
+- style_id: VS0308
+  name: 壁画质感
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 5
+  emotional_intensity: 6
+  best_for:
+  - 集体劳动
+  - 历史寓言
+  - 文化记忆
+  avoid_for:
+  - 真实史料
+  - 私密写实肖像
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以平面叙事与墙体肌理表达集体记忆
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 集体劳动
+  - 历史寓言
+  - 文化记忆
+  - 壁画质感
+  conflict_keywords:
+  - 真实史料
+  - 私密写实肖像
+  fixed_opening: 壁画质感，以平面叙事与墙体肌理表达集体记忆。
+  path: styles/03_绘画艺术/壁画质感.md
+- style_id: VS0401
+  name: 莫兰迪水彩
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 3
+  warmth: 7
+  abstraction: 5
+  emotional_intensity: 4
+  best_for:
+  - 疗愈
+  - 读书成长
+  - 亲情
+  - 安静生活
+  avoid_for:
+  - 新闻证据
+  - 硬朗工业高潮
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以低饱和水色和纸面留白表现柔和情绪
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 疗愈
+  - 读书成长
+  - 亲情
+  - 安静生活
+  - 莫兰迪水彩
+  conflict_keywords:
+  - 新闻证据
+  - 硬朗工业高潮
+  fixed_opening: 莫兰迪水彩，以低饱和水色和纸面留白表现柔和情绪。
+  path: styles/04_插画手绘/莫兰迪水彩.md
+- style_id: VS0402
+  name: 莫兰迪彩铅
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 3
+  warmth: 7
+  abstraction: 5
+  emotional_intensity: 4
+  best_for:
+  - 读书
+  - 成长
+  - 日常疗愈
+  - 陪伴
+  avoid_for:
+  - 史诗爆发
+  - 写实新闻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 用纸齿与细线叠色呈现温和生活细节
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 读书
+  - 成长
+  - 日常疗愈
+  - 陪伴
+  - 莫兰迪彩铅
+  conflict_keywords:
+  - 史诗爆发
+  - 写实新闻
+  fixed_opening: 莫兰迪彩铅，用纸齿与细线叠色呈现温和生活细节。
+  path: styles/04_插画手绘/莫兰迪彩铅.md
+- style_id: VS0403
+  name: 治愈绘本
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 2
+  cinematic: 3
+  historical: 3
+  warmth: 9
+  abstraction: 5
+  emotional_intensity: 4
+  best_for:
+  - 温柔寓言
+  - 陪伴
+  - 日常
+  - 非人情绪
+  avoid_for:
+  - 严肃史料
+  - 真实外貌复原
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以简化造型和连续视觉符号讲可亲近的故事
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 温柔寓言
+  - 陪伴
+  - 日常
+  - 非人情绪
+  - 治愈绘本
+  conflict_keywords:
+  - 严肃史料
+  - 真实外貌复原
+  fixed_opening: 治愈绘本，以简化造型和连续视觉符号讲可亲近的故事。
+  path: styles/04_插画手绘/治愈绘本.md
+- style_id: VS0404
+  name: 复古杂志插画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 3
+  warmth: 7
+  abstraction: 5
+  emotional_intensity: 4
+  best_for:
+  - 生活智慧
+  - 回忆
+  - 书籍观点
+  avoid_for:
+  - 精准人脸
+  - 史料现场
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以简化印刷色与时代版面语汇组织画面
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 生活智慧
+  - 回忆
+  - 书籍观点
+  - 复古杂志插画
+  conflict_keywords:
+  - 精准人脸
+  - 史料现场
+  fixed_opening: 复古杂志插画，以简化印刷色与时代版面语汇组织画面。
+  path: styles/04_插画手绘/复古杂志插画.md
+- style_id: VS0405
+  name: 编辑插画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 3
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 4
+  best_for:
+  - 读书观点
+  - 财富认知
+  - 关系
+  - 哲思
+  avoid_for:
+  - 具体历史事实复原
+  - 细节肖像
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 用明确视觉隐喻阐释一个观点
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 读书观点
+  - 财富认知
+  - 关系
+  - 哲思
+  - 编辑插画
+  conflict_keywords:
+  - 具体历史事实复原
+  - 细节肖像
+  fixed_opening: 编辑插画，用明确视觉隐喻阐释一个观点。
+  path: styles/04_插画手绘/编辑插画.md
+- style_id: VS0406
+  name: 木刻版画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 6
+  warmth: 3
+  abstraction: 5
+  emotional_intensity: 8
+  best_for:
+  - 劳动
+  - 坚韧
+  - 历史寓言
+  - 集体故事
+  avoid_for:
+  - 甜美肖像
+  - 摄影写实
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 通过刻痕与黑白块面形成有力叙事
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 劳动
+  - 坚韧
+  - 历史寓言
+  - 集体故事
+  - 木刻版画
+  conflict_keywords:
+  - 甜美肖像
+  - 摄影写实
+  fixed_opening: 木刻版画，通过刻痕与黑白块面形成有力叙事。
+  path: styles/04_插画手绘/木刻版画.md
+- style_id: VS0407
+  name: 丝网版画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 3
+  warmth: 7
+  abstraction: 7
+  emotional_intensity: 4
+  best_for:
+  - 态度表达
+  - 成长观点
+  - 简洁故事
+  avoid_for:
+  - 复杂真实事件
+  - 精密设备
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以分色叠印和鲜明轮廓呈现简洁叙事
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 态度表达
+  - 成长观点
+  - 简洁故事
+  - 丝网版画
+  conflict_keywords:
+  - 复杂真实事件
+  - 精密设备
+  fixed_opening: 丝网版画，以分色叠印和鲜明轮廓呈现简洁叙事。
+  path: styles/04_插画手绘/丝网版画.md
+- style_id: VS0408
+  name: Risograph孔版印刷
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 2
+  cinematic: 3
+  historical: 3
+  warmth: 7
+  abstraction: 7
+  emotional_intensity: 4
+  best_for:
+  - 日常观点
+  - 读书
+  - 轻快疗愈
+  avoid_for:
+  - 庄重史料
+  - 真实肖像
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 用有限油墨、网点与轻套印差表现亲切手工感
+  compatible_styles:
+  - 东方留白美学
+  - 编辑插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 日常观点
+  - 读书
+  - 轻快疗愈
+  - Risograph孔版印刷
+  conflict_keywords:
+  - 庄重史料
+  - 真实肖像
+  fixed_opening: Risograph孔版印刷，用有限油墨、网点与轻套印差表现亲切手工感。
+  path: styles/04_插画手绘/Risograph孔版印刷.md
+- style_id: VS0501
+  name: 中国水墨
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 6
+  emotional_intensity: 4
+  best_for:
+  - 哲思
+  - 读书
+  - 山水
+  - 克制情绪
+  avoid_for:
+  - 真实档案证据
+  - 精密设备说明
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以墨线墨块和浓淡干湿表达文人意境
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 哲思
+  - 读书
+  - 山水
+  - 克制情绪
+  - 中国水墨
+  conflict_keywords:
+  - 真实档案证据
+  - 精密设备说明
+  fixed_opening: 中国水墨，以墨线墨块和浓淡干湿表达文人意境。
+  path: styles/05_东方视觉/中国水墨.md
+- style_id: VS0502
+  name: 工笔淡彩
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 6
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 3
+  emotional_intensity: 4
+  best_for:
+  - 安静肖像
+  - 家庭
+  - 自然
+  - 传统生活
+  avoid_for:
+  - 快速事件纪实
+  - 强变形情绪
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以细致勾线与透明淡色表现安静细节
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 安静肖像
+  - 家庭
+  - 自然
+  - 传统生活
+  - 工笔淡彩
+  conflict_keywords:
+  - 快速事件纪实
+  - 强变形情绪
+  fixed_opening: 工笔淡彩，以细致勾线与透明淡色表现安静细节。
+  path: styles/05_东方视觉/工笔淡彩.md
+- style_id: VS0503
+  name: 国风矿彩
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 6
+  emotional_intensity: 4
+  best_for:
+  - 精神象征
+  - 历史寓言
+  - 国风故事
+  avoid_for:
+  - 史料照片
+  - 精密技术复原
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以矿物色层、线条和装饰性空间讲述叙事
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 精神象征
+  - 历史寓言
+  - 国风故事
+  - 国风矿彩
+  conflict_keywords:
+  - 史料照片
+  - 精密技术复原
+  fixed_opening: 国风矿彩，以矿物色层、线条和装饰性空间讲述叙事。
+  path: styles/05_东方视觉/国风矿彩.md
+- style_id: VS0504
+  name: 敦煌壁画
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 6
+  emotional_intensity: 4
+  best_for:
+  - 文化主题
+  - 精神寓言
+  - 历史艺术化
+  avoid_for:
+  - 现代科研事实复原
+  - 新闻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 借用壁面矿物色与线描节奏进行明确标注的艺术化表达
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 文化主题
+  - 精神寓言
+  - 历史艺术化
+  - 敦煌壁画
+  conflict_keywords:
+  - 现代科研事实复原
+  - 新闻
+  fixed_opening: 敦煌壁画，借用壁面矿物色与线描节奏进行明确标注的艺术化表达。
+  path: styles/05_东方视觉/敦煌壁画.md
+- style_id: VS0505
+  name: 宋画美学
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 6
+  emotional_intensity: 4
+  best_for:
+  - 静观
+  - 人生感悟
+  - 自然
+  - 读书
+  avoid_for:
+  - 工程宏观实录
+  - 激烈冲突
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 借用细察自然、清雅色调与含蓄空间表达静观
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 静观
+  - 人生感悟
+  - 自然
+  - 读书
+  - 宋画美学
+  conflict_keywords:
+  - 工程宏观实录
+  - 激烈冲突
+  fixed_opening: 宋画美学，借用细察自然、清雅色调与含蓄空间表达静观。
+  path: styles/05_东方视觉/宋画美学.md
+- style_id: VS0506
+  name: 新中式插画
+  category: 05_东方视觉
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 6
+  emotional_intensity: 4
+  best_for:
+  - 现代读书
+  - 生活智慧
+  - 文化主题
+  avoid_for:
+  - 档案照片
+  - 严格写实肖像
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以当代图形结构重新组织东方元素
+  compatible_styles:
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 现代读书
+  - 生活智慧
+  - 文化主题
+  - 新中式插画
+  conflict_keywords:
+  - 档案照片
+  - 严格写实肖像
+  fixed_opening: 新中式插画，以当代图形结构重新组织东方元素。
+  path: styles/05_东方视觉/新中式插画.md
+- style_id: VS0507
+  name: 东方留白美学
+  category: 05_东方视觉
+  kind: spatial_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 4
+  cinematic: 3
+  historical: 5
+  warmth: 5
+  abstraction: 7
+  emotional_intensity: 4
+  best_for:
+  - 疗愈
+  - 离别
+  - 哲思
+  - 读书
+  avoid_for:
+  - 信息密集事件
+  - 精密动作说明
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以空处、少量主体和空间关系表达克制
+  compatible_styles: []
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 疗愈
+  - 离别
+  - 哲思
+  - 读书
+  - 东方留白美学
+  conflict_keywords:
+  - 信息密集事件
+  - 精密动作说明
+  fixed_opening: 东方留白美学，以空处、少量主体和空间关系表达克制。
+  path: styles/05_东方视觉/东方留白美学.md
+- style_id: VS0601
+  name: 诗意现实主义
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 9
+  cinematic: 6
+  historical: 2
+  warmth: 6
+  abstraction: 3
+  emotional_intensity: 6
+  best_for:
+  - 成长
+  - 离别
+  - 人生
+  - 疗愈
+  avoid_for:
+  - 严谨事件说明
+  - 强幻想
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 保留可信现实，只通过时刻与细节增加诗意
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 成长
+  - 离别
+  - 人生
+  - 疗愈
+  - 诗意现实主义
+  conflict_keywords:
+  - 严谨事件说明
+  - 强幻想
+  fixed_opening: 诗意现实主义，保留可信现实，只通过时刻与细节增加诗意。
+  path: styles/06_概念叙事/诗意现实主义.md
+- style_id: VS0602
+  name: 魔幻现实主义
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 7
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 6
+  emotional_intensity: 6
+  best_for:
+  - 记忆
+  - 人生寓言
+  - 情感
+  - 精神象征
+  avoid_for:
+  - 历史事实复原
+  - 真实新闻
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 现实生活中出现一个被平静接受的不可能元素
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 记忆
+  - 人生寓言
+  - 情感
+  - 精神象征
+  - 魔幻现实主义
+  conflict_keywords:
+  - 历史事实复原
+  - 真实新闻
+  fixed_opening: 魔幻现实主义，现实生活中出现一个被平静接受的不可能元素。
+  path: styles/06_概念叙事/魔幻现实主义.md
+- style_id: VS0603
+  name: 超现实主义
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 3
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 10
+  emotional_intensity: 6
+  best_for:
+  - 梦境
+  - 潜意识
+  - 哲思
+  - 抽象情绪
+  avoid_for:
+  - 史实
+  - 产品证据
+  - 精确设备
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 通过不可能空间与尺度关系表达潜意识
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 梦境
+  - 潜意识
+  - 哲思
+  - 抽象情绪
+  - 超现实主义
+  conflict_keywords:
+  - 史实
+  - 产品证据
+  - 精确设备
+  fixed_opening: 超现实主义，通过不可能空间与尺度关系表达潜意识。
+  path: styles/06_概念叙事/超现实主义.md
+- style_id: VS0604
+  name: 象征主义
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 6
+  best_for:
+  - 精神成长
+  - 关系
+  - 命运
+  - 读书感悟
+  avoid_for:
+  - 事件史料
+  - 明确操作说明
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以可解释的意象关系表现精神与情绪
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 精神成长
+  - 关系
+  - 命运
+  - 读书感悟
+  - 象征主义
+  conflict_keywords:
+  - 事件史料
+  - 明确操作说明
+  fixed_opening: 象征主义，以可解释的意象关系表现精神与情绪。
+  path: styles/06_概念叙事/象征主义.md
+- style_id: VS0605
+  name: 极简概念摄影
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 8
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 6
+  best_for:
+  - 选择
+  - 安全感
+  - 放下
+  - 财富认知
+  avoid_for:
+  - 历史人物生平
+  - 复杂事件
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 用极少真实物件与空间关系表达一个观点
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 选择
+  - 安全感
+  - 放下
+  - 财富认知
+  - 极简概念摄影
+  conflict_keywords:
+  - 历史人物生平
+  - 复杂事件
+  fixed_opening: 极简概念摄影，用极少真实物件与空间关系表达一个观点。
+  path: styles/06_概念叙事/极简概念摄影.md
+- style_id: VS0606
+  name: 梦境电影
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 6
+  best_for:
+  - 梦境
+  - 想念
+  - 内心
+  - 记忆
+  avoid_for:
+  - 史实场景
+  - 精准产品
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 以连贯电影空间呈现柔和非现实经验
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 梦境
+  - 想念
+  - 内心
+  - 记忆
+  - 梦境电影
+  conflict_keywords:
+  - 史实场景
+  - 精准产品
+  fixed_opening: 梦境电影，以连贯电影空间呈现柔和非现实经验。
+  path: styles/06_概念叙事/梦境电影.md
+- style_id: VS0607
+  name: 记忆碎片视觉
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 6
+  historical: 2
+  warmth: 6
+  abstraction: 7
+  emotional_intensity: 6
+  best_for:
+  - 回忆
+  - 告别
+  - 家庭
+  - 人生回望
+  avoid_for:
+  - 事实现场复原
+  - 动作细节说明
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 通过有限叠影、遮挡和物件线索表现不完整回忆
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 回忆
+  - 告别
+  - 家庭
+  - 人生回望
+  - 记忆碎片视觉
+  conflict_keywords:
+  - 事实现场复原
+  - 动作细节说明
+  fixed_opening: 记忆碎片视觉，通过有限叠影、遮挡和物件线索表现不完整回忆。
+  path: styles/06_概念叙事/记忆碎片视觉.md
+- style_id: VS0608
+  name: 哲思意象视觉
+  category: 06_概念叙事
+  kind: narrative_overlay
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 6
+  historical: 2
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 6
+  best_for:
+  - 读书成长
+  - 人生选择
+  - 自我接纳
+  avoid_for:
+  - 历史事实复原
+  - 精确技术讲解
+  preferred_era:
+  - 按分镜设定；媒介年代不等于故事年代
+  emotion: 把抽象观点转成能读懂的空间与行动
+  compatible_styles:
+  - 电影静帧
+  - 东方留白美学
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 冒充真实史料
+  - 未经允许修改旁白
+  - 未经允许改变角色五官
+  retrieval_keywords:
+  - 读书成长
+  - 人生选择
+  - 自我接纳
+  - 哲思意象视觉
+  conflict_keywords:
+  - 历史事实复原
+  - 精确技术讲解
+  fixed_opening: 哲思意象视觉，把抽象观点转成能读懂的空间与行动。
+  path: styles/06_概念叙事/哲思意象视觉.md
+- style_id: VS0309
+  name: 灰调厚涂经济寓言
+  category: 03_绘画艺术
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 5
+  cinematic: 8
+  historical: 4
+  warmth: 2
+  abstraction: 8
+  emotional_intensity: 8
+  best_for:
+  - 财富分配
+  - 投资风险
+  - 群体心理
+  - 经济周期与机会代价
+  avoid_for:
+  - 轻快消费分享
+  - 精细数据图表
+  - 温柔日常疗愈
+  preferred_era:
+  - 现代经济寓言；故事年代仍按分镜设定
+  emotion: 以灰调厚涂、克制金色与电影化尺度关系表现人与财富系统之间的关系
+  compatible_styles:
+  - 表现主义绘画
+  - 象征主义
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 黑金成功学海报
+  - 炫富与收益承诺
+  - 冒充真实经济数据或新闻现场
+  - 每幅重复深坑、孤独男人和金币
+  retrieval_keywords:
+  - 财富分配
+  - 投资风险
+  - 经济寓言
+  - 灰调厚涂
+  - 群体心理
+  conflict_keywords:
+  - 轻快治愈
+  - 精密信息图
+  - 奢华广告
+  fixed_opening: 灰调厚涂经济寓言，以灰黑、米白、旧棕和克制金色，通过电影化空间尺度表现人与财富系统之间的关系。
+  path: styles/03_绘画艺术/灰调厚涂经济寓言.md
+- style_id: VS0409
+  name: 财富黑板隐喻漫画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 3
+  cinematic: 2
+  historical: 2
+  warmth: 4
+  abstraction: 8
+  emotional_intensity: 6
+  best_for:
+  - 财富误区
+  - 消费与储蓄
+  - 负债与时间成本
+  - 职场与收入认知
+  avoid_for:
+  - 历史事实复原
+  - 精细肖像
+  - 无法压缩的复杂数据
+  preferred_era:
+  - 现代观点表达；故事年代仍按分镜设定
+  emotion: 用黑板粉笔漫画、单一财富隐喻与少量关键口播文字快速解释一个认知
+  compatible_styles:
+  - 编辑插画
+  - 丝网版画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 复刻参考图构图
+  - 把完整口播写入画面
+  - 添加旁白没有的事实或数字
+  - 混入播放按钮、字幕条、进度条、REC、品牌名或账号包装
+  retrieval_keywords:
+  - 财富认知
+  - 黑板漫画
+  - 粉笔字
+  - 关键口播文字
+  - 消费储蓄负债
+  conflict_keywords:
+  - 无字画面
+  - 写实历史复原
+  - 长篇数据报告
+  fixed_opening: 财富黑板隐喻漫画，以黑灰粉笔板、白色粉笔线稿、少量橙黄或粉笔红、单一财富隐喻与少量关键口播文字解释本镜认知。
+  path: styles/04_插画手绘/财富黑板隐喻漫画.md
+- style_id: VS0410
+  name: 复古手绘财富寓言漫画
+  category: 04_插画手绘
+  kind: base_style
+  score_scale: 0-10 创作启发式；非实测
+  realism: 3
+  cinematic: 2
+  historical: 4
+  warmth: 7
+  abstraction: 7
+  emotional_intensity: 6
+  best_for:
+  - 财富认知
+  - 消费与储蓄
+  - 收入与生活成本
+  - 通俗生活智慧
+  avoid_for:
+  - 精密数据图表
+  - 写实历史复原
+  - 无法压缩的长篇文字
+  preferred_era:
+  - 复古手绘媒介；故事年代仍按分镜设定
+  emotion: 用米白旧纸、粗黑手绘轮廓、Q版大眼人物、低饱和平涂和准确的手写关键词讲清财富与生活认知
+  compatible_styles:
+  - 编辑插画
+  - 复古杂志插画
+  mixing_limit: 0.3
+  hard_exclusions:
+  - 复刻参考图构图
+  - 把完整口播写入画面
+  - 跨镜借词或添加旁白没有的事实
+  - 将文字作为后期电脑字体贴片
+  - 混入播放按钮、字幕条、进度条、REC、品牌名或账号包装
+  retrieval_keywords:
+  - 复古手绘漫画
+  - 财富寓言
+  - Q版大眼人物
+  - 米白旧纸
+  - 粗黑手写中文
+  - 文案关键词与画面对应
+  conflict_keywords:
+  - 无字画面
+  - 精密数据报告
+  - 写实肖像
+  fixed_opening: 复古手绘财富寓言漫画，以米白旧纸、粗黑手绘轮廓、Q版大眼人物、低饱和平涂和与画面行动对应的手写中文关键词讲清本镜认知。
+  path: styles/04_插画手绘/复古手绘财富寓言漫画.md

@@ -1,0 +1,12 @@
+{
+  "sourceCopy": "陈树湘带领红三十四师在湘江战役中承担后卫任务，部队被截断后继续突围。",
+  "sourceStoryAnchor": {
+    "anchorType": "person_event",
+    "personLabels": ["陈树湘"],
+    "eventLabel": "湘江战役",
+    "groupLabel": "",
+    "anchorEvidenceQuotes": ["陈树湘", "湘江战役"],
+    "primaryActionLine": "承担后卫任务、被截断、继续突围",
+    "boundary": "A组同时保留陈树湘与湘江战役"
+  }
+}

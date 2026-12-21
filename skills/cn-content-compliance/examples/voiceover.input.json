@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "request_id": "voiceover-demo",
+  "revision": "demo-v1",
+  "units": [
+    {
+      "id": "voice-01",
+      "fields": {
+        "text": "累的时候，先坐下来喝口水，再决定下一步。"
+      }
+    }
+  ],
+  "stage": "candidate_generation",
+  "context": {
+    "ai_generated": false,
+    "commercial": false
+  }
+}

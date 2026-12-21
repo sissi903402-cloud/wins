@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI分镜视觉导演"
+  short_description: "用50种视觉风格先推荐方向，再生成统一连续的中文分镜图提示词"
+  default_prompt: "使用 $storyboard-visual-director 分析我的分镜，推荐三个视觉方向，确认后产出图片提示词。"

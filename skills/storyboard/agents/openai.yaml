@@ -1,0 +1,7 @@
+interface:
+  display_name: "Storyboard"
+  short_description: "AI视频导演分镜与镜头提示词工作流"
+  default_prompt: "Use $storyboard to turn a story, outline, character setting, or visual reference into a cinematic AI video storyboard."
+
+policy:
+  allow_implicit_invocation: true

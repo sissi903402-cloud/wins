@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "request_id": "image-prompt-demo",
+  "revision": "demo-v1",
+  "units": [
+    {
+      "id": "shot-17",
+      "fields": {
+        "title": "小院里的依靠",
+        "prompt": "9:16竖屏，黑白银盐摄影，历史场景艺术重建，母亲为孩子整理棉被，窗侧光。禁止可读文字、Logo、水印。"
+      },
+      "metadata": {
+        "ratio": "9:16",
+        "style": "黑白银盐"
+      },
+      "editable_fields": [
+        "prompt"
+      ]
+    }
+  ],
+  "stage": "candidate_generation",
+  "context": {
+    "ai_generated": true,
+    "commercial": false
+  }
+}

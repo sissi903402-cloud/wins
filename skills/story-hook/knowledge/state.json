@@ -1,0 +1,1112 @@
+{
+  "schema_version": 1,
+  "revision": 30,
+  "entries": [
+    {
+      "id": "SH-001",
+      "name": "异常细节证物",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "从照片、墓碑、动作或现场中一个不合常理的小细节切入，让细节成为通往人物故事的证据。",
+      "formula": "普通载体＋异常细节＋这个细节为何存在",
+      "entry_method": "先让观众看见人物留下的痕迹，再进入痕迹形成时的处境。",
+      "delayed_information": "异常细节的成因。",
+      "tracking_question": "这个细节背后发生了什么？",
+      "applicable_conditions": [
+        "有可核实的照片、墓碑、伤痕、动作或遗迹"
+      ],
+      "inapplicable_conditions": [
+        "细节来源不明",
+        "只能依靠虚构补全"
+      ],
+      "variable_slots": [
+        "载体",
+        "异常细节",
+        "发现者",
+        "时间跨度"
+      ],
+      "fulfillment_requirements": [
+        "尽快解释细节与人物经历的关系"
+      ],
+      "risk_notes": [
+        "不要把普通细节硬说成秘密",
+        "照片细节需确认真伪"
+      ],
+      "source_summary": "合并墓碑弹孔、照片角落、照片缺席者、递烟后退等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；相关人物事实未外部核验",
+      "created_at": "2026-10-28T15:41:25.204537Z",
+      "updated_at": "2026-10-28T15:41:25.204537Z"
+    },
+    {
+      "id": "SH-002",
+      "name": "封存信息载体",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "让遗物、衣物、档案或照片携带一段暂未公开的信息。",
+      "formula": "发现旧物＋发现隐藏内容＋只透露内容的形式或影响",
+      "entry_method": "由人物遗留物倒推其当年经历。",
+      "delayed_information": "纸条、数字、夹层文字或照片背面的具体内容。",
+      "tracking_question": "里面到底写了什么？",
+      "applicable_conditions": [
+        "确有遗物、档案、家书、纸条等史料"
+      ],
+      "inapplicable_conditions": [
+        "物件无法证实",
+        "隐藏内容无法证实"
+      ],
+      "variable_slots": [
+        "物件",
+        "藏匿位置",
+        "内容形式",
+        "发现时间",
+        "发现者反应"
+      ],
+      "fulfillment_requirements": [
+        "公开隐藏内容",
+        "说明内容与人物命运的联系"
+      ],
+      "risk_notes": [
+        "不能编造遗言或数字含义",
+        "不能编造群体情绪反应"
+      ],
+      "source_summary": "合并血棉袄夹层、遗物数字、旧档案纸条等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；物件与内容未外部核验",
+      "created_at": "2026-10-28T15:41:25.267523Z",
+      "updated_at": "2026-10-28T15:41:25.267523Z"
+    },
+    {
+      "id": "SH-003",
+      "name": "身边旧物溯源",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用观众可能见过的普通旧物，把遥远历史拉回现实生活。",
+      "formula": "你可能见过这种物品＋先别丢或别小看＋它可能连接某段人物经历",
+      "entry_method": "先从观众身边进入，再追溯物品原主人的历史。",
+      "delayed_information": "物品为何被保存以及经历过什么。",
+      "tracking_question": "这个普通物件为什么值得留下？",
+      "applicable_conditions": [
+        "物品确有时代特征",
+        "物品与人物或事件的关系可核实"
+      ],
+      "inapplicable_conditions": [
+        "只能凭外形推断主人身份"
+      ],
+      "variable_slots": [
+        "物品",
+        "使用者",
+        "时代",
+        "保存痕迹"
+      ],
+      "fulfillment_requirements": [
+        "交代物品来源",
+        "交代物品与人物的关系"
+      ],
+      "risk_notes": [
+        "对主人身份的概率判断必须有鉴定依据"
+      ],
+      "source_summary": "合并旧军用水壶、老行军锅等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；物品出处未外部核验",
+      "created_at": "2026-10-28T15:41:25.319206Z",
+      "updated_at": "2026-10-28T15:41:25.319206Z"
+    },
+    {
+      "id": "SH-004",
+      "name": "精准时间极境",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用准确时间把观众钉在历史现场，再叠加极端环境或紧迫状态。",
+      "formula": "具体年月日或时刻＋极端环境＋人物已坚持多久＋即将发生的变化",
+      "entry_method": "直接进入人物最难熬的历史时刻。",
+      "delayed_information": "人物为何必须坚持以及最终结果。",
+      "tracking_question": "他还能不能撑下去？",
+      "applicable_conditions": [
+        "时间地点有可靠依据",
+        "环境数据和持续时长有可靠依据"
+      ],
+      "inapplicable_conditions": [
+        "时间只能大致确定却被写成精确日期"
+      ],
+      "variable_slots": [
+        "时间",
+        "天气",
+        "地点",
+        "持续时长",
+        "任务"
+      ],
+      "fulfillment_requirements": [
+        "说明任务目标",
+        "说明限制条件",
+        "交代最终结果"
+      ],
+      "risk_notes": [
+        "精确数字必须复核",
+        "避免堆砌未经核实的数据"
+      ],
+      "source_summary": "合并雪夜潜伏、长津湖具体日期、雪坑潜伏等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；历史时间与环境数据未外部核验",
+      "created_at": "2026-10-28T15:41:25.398765Z",
+      "updated_at": "2026-10-28T15:41:25.398765Z"
+    },
+    {
+      "id": "SH-005",
+      "name": "数字落差追问",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用两个相差巨大的数字制造人物或群体命运的缺口。",
+      "formula": "最初数量或年龄＋后来数量或时间＋差额去了哪里或为何如此",
+      "entry_method": "先展示命运结果的数字差距，再回到变化发生的过程。",
+      "delayed_information": "数字变化的具体原因。",
+      "tracking_question": "中间到底发生了什么？",
+      "applicable_conditions": [
+        "人数年龄年限等数据有明确口径",
+        "变化过程有材料支撑"
+      ],
+      "inapplicable_conditions": [
+        "前后数字口径不一致",
+        "数字为了冲击力被夸大"
+      ],
+      "variable_slots": [
+        "人数",
+        "年龄",
+        "年限",
+        "距离",
+        "前后状态"
+      ],
+      "fulfillment_requirements": [
+        "解释数字口径",
+        "交代关键节点",
+        "说明真实去向或原因"
+      ],
+      "risk_notes": [
+        "避免把伤亡数字作为纯猎奇刺激"
+      ],
+      "source_summary": "合并十万到八千、18岁与66年、母亲送五个孩子等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；相关数字未外部核验",
+      "created_at": "2026-10-28T15:41:25.463823Z",
+      "updated_at": "2026-10-28T15:41:25.463823Z"
+    },
+    {
+      "id": "SH-006",
+      "name": "身份能力反差",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "让人物本来的身份、能力或地位与其行动形成强烈矛盾。",
+      "formula": "他明明是某种人＋却做了最不像这种人的事",
+      "entry_method": "先建立观众对人物的预期，再用行动击穿预期。",
+      "delayed_information": "人物做出反常行动的真实原因。",
+      "tracking_question": "他为什么违背自己的身份或能力？",
+      "applicable_conditions": [
+        "人物身份可核实",
+        "反常选择和发生场合可核实"
+      ],
+      "inapplicable_conditions": [
+        "行为本来正常却被夸张成反差"
+      ],
+      "variable_slots": [
+        "身份",
+        "能力",
+        "地位",
+        "反常行为",
+        "关键场合"
+      ],
+      "fulfillment_requirements": [
+        "说明人物动机",
+        "说明局势限制",
+        "交代行为后果"
+      ],
+      "risk_notes": [
+        "不能替人物虚构动机"
+      ],
+      "source_summary": "合并主席借钱、神枪手故意打偏、主动放弃安稳等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；人物行为与动机未外部核验",
+      "created_at": "2026-10-28T15:41:25.516459Z",
+      "updated_at": "2026-10-28T15:41:25.516459Z"
+    },
+    {
+      "id": "SH-007",
+      "name": "社会身份错位",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "把两个按常理不应产生特殊关系的社会身份放在一起。",
+      "formula": "普通或弱势身份＋最高规格待遇或意外关系＋为何会这样",
+      "entry_method": "先呈现人物后来得到的特殊对待，再追溯其过去。",
+      "delayed_information": "人物真正的贡献或关系来源。",
+      "tracking_question": "这个普通人究竟做过什么？",
+      "applicable_conditions": [
+        "特殊安葬称谓礼遇或关系有可靠记录"
+      ],
+      "inapplicable_conditions": [
+        "关系属于误传",
+        "只靠身份标签制造尊卑感"
+      ],
+      "variable_slots": [
+        "人物身份",
+        "礼遇",
+        "称谓",
+        "参与者",
+        "场合"
+      ],
+      "fulfillment_requirements": [
+        "交代礼遇的制度背景",
+        "说明人物真实贡献"
+      ],
+      "risk_notes": [
+        "避免使用无法证明的绝对化参与人数或身份表述"
+      ],
+      "source_summary": "合并农村老太葬入八宝山、普通老人被称奶奶等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；身份关系与礼遇未外部核验",
+      "created_at": "2026-10-28T15:41:25.584036Z",
+      "updated_at": "2026-10-28T15:41:25.584036Z"
+    },
+    {
+      "id": "SH-008",
+      "name": "反常行为追因",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先展示一个违反生存本能、常识或利益的动作，再隐藏原因。",
+      "formula": "所有人都在做A＋他偏偏做B＋为什么",
+      "entry_method": "从人物正在做的反常动作切入危机现场。",
+      "delayed_information": "动作背后的理由。",
+      "tracking_question": "他为什么偏要这么做？",
+      "applicable_conditions": [
+        "确有反常动作",
+        "行为原因足够重要且可核实"
+      ],
+      "inapplicable_conditions": [
+        "行为与解释关联薄弱"
+      ],
+      "variable_slots": [
+        "行为",
+        "常规选择",
+        "人物目标",
+        "代价"
+      ],
+      "fulfillment_requirements": [
+        "尽快交代原因",
+        "说明人物付出的代价"
+      ],
+      "risk_notes": [
+        "不要把复杂历史选择简化成煽情谜语"
+      ],
+      "source_summary": "合并不吃土豆、埋军功章、写错名字、抱石头、戴手套等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；行为与原因未外部核验",
+      "created_at": "2026-10-28T15:41:25.637562Z",
+      "updated_at": "2026-10-28T15:41:25.637562Z"
+    },
+    {
+      "id": "SH-009",
+      "name": "铁规破例",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先声明一条不能违反的规则，再展示人物或集体主动破例。",
+      "formula": "这里有条铁规＋但这一次所有人都破了例＋对象是谁",
+      "entry_method": "从规则构成的压力进入人物面临的特殊局势。",
+      "delayed_information": "为什么破例以及谁承担风险。",
+      "tracking_question": "什么理由足以让所有人打破规则？",
+      "applicable_conditions": [
+        "规则和例外事件都有明确史料"
+      ],
+      "inapplicable_conditions": [
+        "所谓规则只是创作者概括而非真实规定"
+      ],
+      "variable_slots": [
+        "规则",
+        "破例者",
+        "受益者",
+        "风险",
+        "后果"
+      ],
+      "fulfillment_requirements": [
+        "解释规则来源",
+        "交代破例理由",
+        "说明最终后果"
+      ],
+      "risk_notes": [
+        "军事纪律和俘虏政策等内容必须准确"
+      ],
+      "source_summary": "来源于给俘虏递枪等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；规则与例外真实性未外部核验",
+      "created_at": "2026-10-28T15:41:25.690203Z",
+      "updated_at": "2026-10-28T15:41:25.690203Z"
+    },
+    {
+      "id": "SH-010",
+      "name": "结果前置缺因",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先交代最沉重或最反常的结果，只留下形成结果的原因。",
+      "formula": "人物最终结果＋一个仍未解释的后果或遗留物＋原因是什么",
+      "entry_method": "由结局倒推人物经历。",
+      "delayed_information": "导致结局的关键过程。",
+      "tracking_question": "事情为什么会走到这一步？",
+      "applicable_conditions": [
+        "结局明确",
+        "形成过程有完整材料"
+      ],
+      "inapplicable_conditions": [
+        "只知道结果却没有证据解释原因"
+      ],
+      "variable_slots": [
+        "结局",
+        "年龄",
+        "遗留物",
+        "时间跨度",
+        "后果"
+      ],
+      "fulfillment_requirements": [
+        "建立清晰且可核验的因果链"
+      ],
+      "risk_notes": [
+        "不能把相关性包装成唯一原因"
+      ],
+      "source_summary": "合并19岁牺牲留下家书、归来后不摘手套等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；结局与因果链未外部核验",
+      "created_at": "2026-10-28T15:41:25.742945Z",
+      "updated_at": "2026-10-28T15:41:25.742945Z"
+    },
+    {
+      "id": "SH-011",
+      "name": "最后痕迹",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用人物生命或行动结束前留下的最后一件东西、一句话或一个瞬间制造时间压迫。",
+      "formula": "这是他最后的某物＋多久后发生终局＋其中还留下未完成信息",
+      "entry_method": "从生命终点附近倒回人物最后一次选择。",
+      "delayed_information": "最后痕迹的具体内容和未完成原因。",
+      "tracking_question": "他最后想留下什么？",
+      "applicable_conditions": [
+        "最后照片遗言或未寄信件等有明确出处"
+      ],
+      "inapplicable_conditions": [
+        "无法证明该痕迹确为最后一件"
+      ],
+      "variable_slots": [
+        "照片",
+        "话语",
+        "信件",
+        "间隔时间",
+        "未完成内容"
+      ],
+      "fulfillment_requirements": [
+        "说明来源",
+        "说明时间关系",
+        "解释内容意义"
+      ],
+      "risk_notes": [
+        "临终话语和时间点容易被后人加工"
+      ],
+      "source_summary": "合并最后一张照片、未写完的字、临终禁令等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；最后痕迹与时间点未外部核验",
+      "created_at": "2026-10-28T15:41:25.809333Z",
+      "updated_at": "2026-10-28T15:41:25.809333Z"
+    },
+    {
+      "id": "SH-012",
+      "name": "漫长等待仪式",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "把一个简单动作重复几十年，让时间本身成为悬念。",
+      "formula": "某人在固定地点反复做一件事＋持续多年＋直到某天身份或原因揭开",
+      "entry_method": "先展示人物漫长的等待状态，再回到约定形成的时刻。",
+      "delayed_information": "等待对象、约定内容或仪式由来。",
+      "tracking_question": "他究竟在等谁、守什么？",
+      "applicable_conditions": [
+        "有长期记录或多人证言"
+      ],
+      "inapplicable_conditions": [
+        "时长和行为只来自传说"
+      ],
+      "variable_slots": [
+        "地点",
+        "动作",
+        "物件",
+        "年限",
+        "等待对象"
+      ],
+      "fulfillment_requirements": [
+        "交代等待起点",
+        "说明持续原因",
+        "交代最终结局"
+      ],
+      "risk_notes": [
+        "避免随意添加每天或从未间断等绝对频率"
+      ],
+      "source_summary": "合并车站等38年、槐树下等70年、墓前放烟等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；等待行为与年限未外部核验",
+      "created_at": "2026-10-28T15:41:25.862125Z",
+      "updated_at": "2026-10-28T15:41:25.862125Z"
+    },
+    {
+      "id": "SH-013",
+      "name": "迟到的秘密",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用长期保密和最终公开之间的时间差制造稀缺信息感。",
+      "formula": "某人或一群人隐瞒多年＋直到特定节点才公开＋真相改变了什么",
+      "entry_method": "先从秘密被揭开的时刻进入，再回溯保密原因。",
+      "delayed_information": "秘密内容及保密动机。",
+      "tracking_question": "什么事值得隐瞒这么久？",
+      "applicable_conditions": [
+        "保密行为和公开节点可核实",
+        "讲述者来源可靠"
+      ],
+      "inapplicable_conditions": [
+        "普通沉默被包装成重大秘密"
+      ],
+      "variable_slots": [
+        "保密者",
+        "知情范围",
+        "年限",
+        "公开节点",
+        "影响"
+      ],
+      "fulfillment_requirements": [
+        "解释为何不能早说",
+        "解释现在为何能说",
+        "公开秘密内容"
+      ],
+      "risk_notes": [
+        "首次公开独家或所有人隐瞒等措辞必须有证据"
+      ],
+      "source_summary": "合并全村隐瞒、拒绝采访、隐藏60年等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；保密范围与公开节点未外部核验",
+      "created_at": "2026-10-28T15:41:25.916901Z",
+      "updated_at": "2026-10-28T15:41:25.916901Z"
+    },
+    {
+      "id": "SH-014",
+      "name": "熟悉认知纠偏",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先指出观众熟悉的版本不完整或存在错误，再给出可验证的新材料。",
+      "formula": "你熟悉的版本＋漏掉或说错的关键点＋真实情况是什么",
+      "entry_method": "从大众已有认知切入人物真实经历。",
+      "delayed_information": "具体错在哪里以及证据是什么。",
+      "tracking_question": "我以前知道的版本到底漏掉了什么？",
+      "applicable_conditions": [
+        "有可靠档案研究或一手材料支持纠正"
+      ],
+      "inapplicable_conditions": [
+        "只靠课本没写或网上都是假的制造阴谋感"
+      ],
+      "variable_slots": [
+        "旧认知",
+        "错误点",
+        "新证据",
+        "人物",
+        "影响"
+      ],
+      "fulfillment_requirements": [
+        "给出证据来源",
+        "说明纠正边界"
+      ],
+      "risk_notes": [
+        "一半都是假的或震撼十倍等绝对措辞风险高"
+      ],
+      "source_summary": "合并错误认知纠正、课本后半段、全网版本错误等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；纠正内容未外部核验",
+      "created_at": "2026-10-28T15:41:25.971286Z",
+      "updated_at": "2026-10-28T15:41:25.971286Z"
+    },
+    {
+      "id": "SH-015",
+      "name": "熟悉地点隐藏历史",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "把观众熟悉的公共空间与同一地点被忽略的历史并置。",
+      "formula": "很多人来过这里＋很少有人知道这里曾经发生或留下什么",
+      "entry_method": "从今天的日常地点切回人物当年的现场。",
+      "delayed_information": "地点隐藏的具体事件和人物关系。",
+      "tracking_question": "熟悉地点下面还藏着什么历史？",
+      "applicable_conditions": [
+        "地点与历史事件有明确关联"
+      ],
+      "inapplicable_conditions": [
+        "故事只发生在附近却被说成脚下或原址"
+      ],
+      "variable_slots": [
+        "地点",
+        "当下用途",
+        "历史事件",
+        "人物",
+        "遗迹"
+      ],
+      "fulfillment_requirements": [
+        "说明准确位置",
+        "交代时间",
+        "说明人物在此地的活动"
+      ],
+      "risk_notes": [
+        "地下埋葬人数等说法必须有权威依据"
+      ],
+      "source_summary": "合并熟悉地名隐藏历史、今天街道与昔日战场等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；地点史实未外部核验",
+      "created_at": "2026-10-28T15:41:26.024814Z",
+      "updated_at": "2026-10-28T15:41:26.024814Z"
+    },
+    {
+      "id": "SH-016",
+      "name": "第一人称发现",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用我来到现场、翻到档案或生活在这里的发现过程建立临场感。",
+      "formula": "我在某地发现某条证据＋它把我带向一个人物故事",
+      "entry_method": "先展示讲述者与证据的接触，再转入历史人物处境。",
+      "delayed_information": "证据内容及其与人物的关系。",
+      "tracking_question": "讲述者究竟发现了什么？",
+      "applicable_conditions": [
+        "创作者确实到场查档或拥有当地身份"
+      ],
+      "inapplicable_conditions": [
+        "没有亲历却冒充亲历者"
+      ],
+      "variable_slots": [
+        "讲述者身份",
+        "地点",
+        "档案",
+        "发现物",
+        "当下感受"
+      ],
+      "fulfillment_requirements": [
+        "展示可核查的现场或档案来源"
+      ],
+      "risk_notes": [
+        "不能虚构查档探访或本地身份"
+      ],
+      "source_summary": "合并实地探访、档案发现、本地人讲英雄地名等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；亲历与档案来源未外部核验",
+      "created_at": "2026-10-28T15:41:26.077545Z",
+      "updated_at": "2026-10-28T15:41:26.077545Z"
+    },
+    {
+      "id": "SH-017",
+      "name": "小人物重大抉择",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用普通人的微小身份承接足以改变许多人命运的选择。",
+      "formula": "一个普通人＋面临巨大风险＋仍选择做一件影响深远的事",
+      "entry_method": "先交代普通身份和眼前危险，再进入抉择瞬间。",
+      "delayed_information": "他为何选择、如何完成以及付出什么。",
+      "tracking_question": "一个普通人为何敢做这件事？",
+      "applicable_conditions": [
+        "普通人确实在关键事件中发挥作用"
+      ],
+      "inapplicable_conditions": [
+        "过度夸大个人作用并抹掉集体和历史条件"
+      ],
+      "variable_slots": [
+        "身份",
+        "风险",
+        "救助对象",
+        "选择",
+        "代价"
+      ],
+      "fulfillment_requirements": [
+        "还原选择条件",
+        "说明实际贡献",
+        "交代后续命运"
+      ],
+      "risk_notes": [
+        "避免把复杂行动写成单人英雄神话"
+      ],
+      "source_summary": "合并小货郎救队伍、回到危险山村、母亲送子参军等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；人物贡献与行动细节未外部核验",
+      "created_at": "2026-10-28T15:41:26.129402Z",
+      "updated_at": "2026-10-28T15:41:26.129402Z"
+    },
+    {
+      "id": "SH-018",
+      "name": "体感标尺共情",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先调用观众熟悉的轻微痛感，再与人物承受的极端处境比较。",
+      "formula": "你经历过的小痛感＋人物承受的极端痛苦＋他却做出反本能选择",
+      "entry_method": "从观众身体经验直接进入人物身体处境。",
+      "delayed_information": "人物为何不能动、不能退或必须坚持。",
+      "tracking_question": "人在这种痛苦下为什么还能坚持？",
+      "applicable_conditions": [
+        "人物伤情时长和行为有可靠记录"
+      ],
+      "inapplicable_conditions": [
+        "无法证实痛苦程度",
+        "表达容易造成猎奇消费"
+      ],
+      "variable_slots": [
+        "日常体感",
+        "极端伤害",
+        "持续时间",
+        "任务限制"
+      ],
+      "fulfillment_requirements": [
+        "解释人物目标",
+        "说明不能行动的具体原因"
+      ],
+      "risk_notes": [
+        "避免夸大医学细节",
+        "避免消费人物伤痛"
+      ],
+      "source_summary": "来源于蜡烛烫手与烈火坚持等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；伤情与持续时间未外部核验",
+      "created_at": "2026-10-28T15:41:26.189821Z",
+      "updated_at": "2026-10-28T15:41:26.189821Z"
+    },
+    {
+      "id": "SH-019",
+      "name": "清单核对",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用数量清单邀请观众边看边核对，并把最陌生的一项放在后面。",
+      "formula": "共有N个对象＋你知道几个＋最后一个多数人不知道",
+      "entry_method": "先建立盘点任务，再逐项进入相关人物或事件。",
+      "delayed_information": "最后一项或最反常的一项。",
+      "tracking_question": "我知道几个，最后一个是什么？",
+      "applicable_conditions": [
+        "内容确实适合并列盘点",
+        "各项目口径一致"
+      ],
+      "inapplicable_conditions": [
+        "单一人物故事",
+        "清单项目口径不统一"
+      ],
+      "variable_slots": [
+        "数量",
+        "主题",
+        "排序标准",
+        "未知项"
+      ],
+      "fulfillment_requirements": [
+        "逐项准确交代",
+        "最后一项具有真实信息价值"
+      ],
+      "risk_notes": [
+        "避免随意凑数",
+        "避免无法兑现的最后一个绝对想不到"
+      ],
+      "source_summary": "来源于七个国家你知道几个等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；清单数据未外部核验",
+      "created_at": "2026-10-28T15:41:26.242100Z",
+      "updated_at": "2026-10-28T15:41:26.242100Z"
+    },
+    {
+      "id": "SH-020",
+      "name": "绝境生路",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "直接把人物置于几乎无解的危险局面，让观众追踪其如何选择。",
+      "formula": "敌人或危险已经逼近＋人物缺少关键资源＋身边只有一个有限条件",
+      "entry_method": "从危机最高点进入人物当下。",
+      "delayed_information": "人物的应对办法和能否脱险。",
+      "tracking_question": "这种情况下他怎么活下来或完成任务？",
+      "applicable_conditions": [
+        "危机条件资源限制和后续行动都明确"
+      ],
+      "inapplicable_conditions": [
+        "为了紧张感虚构包围缺枪或孤立状态"
+      ],
+      "variable_slots": [
+        "危险来源",
+        "缺失资源",
+        "唯一帮手",
+        "时间限制"
+      ],
+      "fulfillment_requirements": [
+        "给出合理的行动链",
+        "不能依靠突然出现的巧合解围"
+      ],
+      "risk_notes": [
+        "避免把不确定传闻写成完整惊险情节"
+      ],
+      "source_summary": "来源于被特务堵住且没有武器等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；危机细节未外部核验",
+      "created_at": "2026-10-28T15:41:26.293903Z",
+      "updated_at": "2026-10-28T15:41:26.293903Z"
+    },
+    {
+      "id": "SH-021",
+      "name": "对话答案悬置",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先抛出人物对话中的关键问题和听者反应，暂不公开答案。",
+      "formula": "权威人物提出问题＋主人公当场回答＋现场出现意外反应＋答案是什么",
+      "entry_method": "从关键人物面对面交锋的瞬间进入故事。",
+      "delayed_information": "主人公的具体回答。",
+      "tracking_question": "他到底说了什么？",
+      "applicable_conditions": [
+        "对话有可靠出处",
+        "回答确实具有信息价值"
+      ],
+      "inapplicable_conditions": [
+        "对话来自后人杜撰或无法追溯"
+      ],
+      "variable_slots": [
+        "提问者",
+        "问题",
+        "回答者",
+        "现场反应"
+      ],
+      "fulfillment_requirements": [
+        "尽快公开答案",
+        "解释答案的历史背景"
+      ],
+      "risk_notes": [
+        "当场笑了或所有人沉默等反应必须可证实"
+      ],
+      "source_summary": "来源于谁能证明你是红军等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；对话与现场反应未外部核验",
+      "created_at": "2026-10-28T15:41:26.358567Z",
+      "updated_at": "2026-10-28T15:41:26.358567Z"
+    },
+    {
+      "id": "SH-022",
+      "name": "被压住的证据重现",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "让一件曾被掩埋、覆盖或遗忘的证物跨越多年重新出现。",
+      "formula": "某件证物曾被处理或埋藏＋多年后意外重现＋它指向谁的故事",
+      "entry_method": "从证物重现的当下倒回它第一次出现的历史现场。",
+      "delayed_information": "证物内容、被隐藏原因以及人物结局。",
+      "tracking_question": "它为什么被藏起来，又为什么重新出现？",
+      "applicable_conditions": [
+        "有出土拆建修复或档案发现记录"
+      ],
+      "inapplicable_conditions": [
+        "将自然保存包装成有人故意掩盖"
+      ],
+      "variable_slots": [
+        "证物",
+        "隐藏方式",
+        "时间跨度",
+        "发现契机",
+        "关联人物"
+      ],
+      "fulfillment_requirements": [
+        "说明保存过程",
+        "交代发现经过",
+        "提供人物关联证据链"
+      ],
+      "risk_notes": [
+        "不要无证据暗示阴谋或人为抹除历史"
+      ],
+      "source_summary": "合并墙上文字重现、地下家书重见天日等用户样本；正式库原为空，拟新增。",
+      "evidence_status": "用户提供样本；证物与发现经过未外部核验",
+      "created_at": "2026-10-28T15:41:26.413411Z",
+      "updated_at": "2026-10-28T15:41:26.413411Z"
+    },
+    {
+      "id": "SH-023",
+      "name": "感官触发旧事",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用人物面对某种声音、气味、味道、温度或触感时的异常反应，反向牵出一段旧事。",
+      "formula": "日常感官刺激＋人物持续多年的异常反应＋当年发生过什么",
+      "entry_method": "从人物今天的身体反应，倒回形成反应的历史现场。",
+      "delayed_information": "感官刺激与旧事之间的真实联系。",
+      "tracking_question": "这个普通感觉为什么会影响他一辈子？",
+      "applicable_conditions": [
+        "反应长期存在",
+        "人物、亲属、采访或档案能够证明其来源"
+      ],
+      "inapplicable_conditions": [
+        "只有创作者联想",
+        "无法证明人物确有这种反应"
+      ],
+      "variable_slots": [
+        "温度",
+        "触觉",
+        "声音",
+        "气味",
+        "味道",
+        "光线",
+        "食物"
+      ],
+      "fulfillment_requirements": [
+        "交代反应何时形成",
+        "说明反应对应的事件",
+        "说明反应此后如何延续"
+      ],
+      "risk_notes": [
+        "不能擅自诊断创伤反应",
+        "不能用红眼眶或发抖等虚构动作强行煽情"
+      ],
+      "source_summary": "合并用户投喂的温度、触觉、嗅觉、听觉、味觉等感官反差样本；与体感标尺共情区分后新增。",
+      "evidence_status": "用户提供结构样本；样本中的人物反应与历史事实未外部核验",
+      "created_at": "2026-10-30T11:08:11.918859Z",
+      "updated_at": "2026-10-30T11:08:11.918859Z"
+    },
+    {
+      "id": "SH-024",
+      "name": "微观细节设问",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "把宏大故事收缩成一个可回答的微小问题，让观众追踪具体答案。",
+      "formula": "特定人物或群体＋特殊处境＋一个具体细节问题",
+      "entry_method": "先问动作、物品、职业或生存细节，再由答案进入完整事件。",
+      "delayed_information": "问题的具体答案及其历史意义。",
+      "tracking_question": "答案到底是什么，为什么如此重要？",
+      "applicable_conditions": [
+        "问题有可靠答案",
+        "答案能够自然打开人物故事"
+      ],
+      "inapplicable_conditions": [
+        "提出无法考证的心理问题",
+        "问题答案与人物故事关联薄弱"
+      ],
+      "variable_slots": [
+        "动作",
+        "物品",
+        "地点",
+        "职业",
+        "身份",
+        "口袋物品",
+        "联络方式"
+      ],
+      "fulfillment_requirements": [
+        "尽快给出答案",
+        "交代答案的证据来源",
+        "说明答案与人物命运的关系"
+      ],
+      "risk_notes": [
+        "不能把推测写成答案",
+        "不能只提问却长期不兑现",
+        "人物最后在想什么等心理问题必须有日记或口述依据"
+      ],
+      "source_summary": "合并用户投喂的动作、物品、场景、职业、身份、地点等细节提问样本；与历史人物对话悬置区分后新增。",
+      "evidence_status": "用户提供结构样本；样本问题的答案与相关事实未外部核验",
+      "created_at": "2026-10-30T11:08:11.994947Z",
+      "updated_at": "2026-10-30T11:08:11.994947Z"
+    },
+    {
+      "id": "SH-025",
+      "name": "终身行为印记",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "先展示人物坚持几十年的习惯、动作或物件执念，再追溯它形成的原因。",
+      "formula": "反复行为或贴身物件＋持续多年＋这个习惯从何而来",
+      "entry_method": "从晚年日常切回人物第一次做出该动作的关键时刻。",
+      "delayed_information": "习惯、动作或物件与往事的真实联系。",
+      "tracking_question": "他为什么一辈子都没有放下？",
+      "applicable_conditions": [
+        "长期行为或物件保存有本人、家属、影像或多方证言支持"
+      ],
+      "inapplicable_conditions": [
+        "偶发动作被包装成终身习惯",
+        "持续年限无法确认"
+      ],
+      "variable_slots": [
+        "多摆一副碗筷",
+        "固定停留",
+        "敬礼",
+        "盛饭",
+        "携带物件",
+        "反复书写名字"
+      ],
+      "fulfillment_requirements": [
+        "说明行为起点",
+        "解释重复原因",
+        "交代持续情况及其最终变化"
+      ],
+      "risk_notes": [
+        "慎用每天、从未中断、一辈子等绝对表述"
+      ],
+      "source_summary": "合并用户投喂的编号、名字、习惯、动作、物件执念及重复动作样本；与以等待为核心的漫长等待仪式区分后新增。",
+      "evidence_status": "用户提供结构样本；样本行为、物件及持续时间未外部核验",
+      "created_at": "2026-10-30T11:08:12.053274Z",
+      "updated_at": "2026-10-30T11:08:12.053274Z"
+    },
+    {
+      "id": "SH-026",
+      "name": "亲历口述人性碎片",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用亲历者一句朴素、生活化且打破英雄模板的原话，让人物先成为具体的人。",
+      "formula": "明确口述来源＋一句生活化原话＋原话背后的重大处境",
+      "entry_method": "从小愿望、害怕、食物、遗憾或牵挂进入重大历史事件。",
+      "delayed_information": "人物为何会说这句话，以及它对应哪段经历。",
+      "tracking_question": "这句普通的话背后发生了什么？",
+      "applicable_conditions": [
+        "有录音、录像、采访稿、回忆录或可信转述"
+      ],
+      "inapplicable_conditions": [
+        "为了口语感替人物编造原话",
+        "没有来源却使用第一人称经历"
+      ],
+      "variable_slots": [
+        "愿望",
+        "遗憾",
+        "恐惧",
+        "食物",
+        "亲人",
+        "家乡",
+        "战友",
+        "日常景物"
+      ],
+      "fulfillment_requirements": [
+        "标明口述来源",
+        "交代说话背景",
+        "区分原话与转述"
+      ],
+      "risk_notes": [
+        "不能把文学改写放进引号",
+        "不能伪装成亲历者第一人称"
+      ],
+      "source_summary": "合并用户投喂的口述小愿、口述遗憾、口述日常、朴素反差及第一人称样本；与对话答案悬置和创作者第一人称发现区分后新增。",
+      "evidence_status": "用户提供结构样本；样本引语、转述来源与人物事实未外部核验",
+      "created_at": "2026-10-30T11:08:12.112396Z",
+      "updated_at": "2026-10-30T11:08:12.112396Z"
+    },
+    {
+      "id": "SH-027",
+      "name": "精确微量锚定",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用一个可核验的精确距离、次数、温度、步数或短时长，把人物行动钉在具体尺度上。",
+      "formula": "人物行动＋单个精确数值＋数值对应的限制或代价",
+      "entry_method": "先给出行动尺度，再进入人物如何完成它。",
+      "delayed_information": "人物完成这一数字所代表行动的过程。",
+      "tracking_question": "他是在什么条件下做到的？",
+      "applicable_conditions": [
+        "数字来自战报、日志、测量、档案或可靠口述"
+      ],
+      "inapplicable_conditions": [
+        "步数、秒数等无法记录却被写得异常精确",
+        "数字口径不明"
+      ],
+      "variable_slots": [
+        "步数",
+        "秒数",
+        "米数",
+        "次数",
+        "温度",
+        "物资数量",
+        "饮水量"
+      ],
+      "fulfillment_requirements": [
+        "说明数字来源",
+        "解释统计口径",
+        "说明数字与人物行动的关系"
+      ],
+      "risk_notes": [
+        "精确不等于真实",
+        "伪精确会严重损害可信度"
+      ],
+      "source_summary": "合并用户投喂的步数、时长、距离、次数、温度及数字锚定样本；与精准时间极境和数字落差追问区分后新增。",
+      "evidence_status": "用户提供结构样本；样本数值、统计口径与历史事实未外部核验",
+      "created_at": "2026-10-30T11:08:12.197904Z",
+      "updated_at": "2026-10-30T11:08:12.197904Z"
+    },
+    {
+      "id": "SH-028",
+      "name": "未竟关系缺口",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "用一件本应由两个人共同完成、最终却因一人缺席而永远停下的事，打开人物关系。",
+      "formula": "共同约定或待完成之事＋其中一人永久缺席＋留下来的缺口",
+      "entry_method": "先呈现空位、未赴约定或未完成动作，再回到两人作出约定的时候。",
+      "delayed_information": "缺席如何发生，以及约定为何无法完成。",
+      "tracking_question": "谁没能回来，这件事为何停在这里？",
+      "applicable_conditions": [
+        "约定、关系及缺席结果均有可信来源"
+      ],
+      "inapplicable_conditions": [
+        "只有遗物却没有证据证明存在相关约定"
+      ],
+      "variable_slots": [
+        "合影",
+        "归家",
+        "种树",
+        "看海",
+        "送鞋",
+        "团聚",
+        "说出名字"
+      ],
+      "fulfillment_requirements": [
+        "交代人物关系",
+        "说明约定来源",
+        "交代失约原因及留下者后来的选择"
+      ],
+      "risk_notes": [
+        "不能为了遗憾感虚构承诺",
+        "不能虚构临终话语或人物内疚"
+      ],
+      "source_summary": "合并用户投喂的未合影、未完成承诺、未赴约定、未归之人及未说出口等样本；与最后痕迹和漫长等待仪式区分后新增。",
+      "evidence_status": "用户提供结构样本；样本人物关系、承诺与缺席原因未外部核验",
+      "created_at": "2026-10-30T11:08:12.258160Z",
+      "updated_at": "2026-10-30T11:08:12.258160Z"
+    },
+    {
+      "id": "SH-029",
+      "name": "关键瞬间定格",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "只呈现关键时刻的姿势、动作、物品和环境，暂时不解释前因后果。",
+      "formula": "具体时刻或环境＋人物静态姿势或短动作＋一个无法立即解释的细节",
+      "entry_method": "把观众直接放进故事最有张力的一秒，再向前后展开。",
+      "delayed_information": "人物为何处于这一状态，以及下一刻发生什么。",
+      "tracking_question": "这一幕之前和之后究竟发生了什么？",
+      "applicable_conditions": [
+        "瞬间来自照片、影像、日记、战报或可靠见证"
+      ],
+      "inapplicable_conditions": [
+        "用文学想象补写无人记录的动作、视线和表情"
+      ],
+      "variable_slots": [
+        "姿势",
+        "手势",
+        "凝视",
+        "手中物",
+        "停留时间",
+        "现场声音"
+      ],
+      "fulfillment_requirements": [
+        "交代画面来源",
+        "说明画面的前因后果",
+        "解释关键细节的意义"
+      ],
+      "risk_notes": [
+        "场景越具体越需要证据",
+        "不能把推测写成现场实录"
+      ],
+      "source_summary": "合并用户投喂的场景定格、时间定格、时间碎片及画面留白样本；与精准时间极境和绝境生路区分后新增。",
+      "evidence_status": "用户提供结构样本；样本场景、动作及见证来源未外部核验",
+      "created_at": "2026-10-30T11:08:12.322691Z",
+      "updated_at": "2026-10-30T11:08:12.322691Z"
+    },
+    {
+      "id": "SH-030",
+      "name": "情境反差并置",
+      "status": "active",
+      "revision": 1,
+      "mechanism": "把两种情绪、状态或生活场景直接并排，让人物故事从反差中显现。",
+      "formula": "场景A的常态或热闹＋同一人物在场景B中的相反状态＋反差成因",
+      "entry_method": "先让观众同时看见两种不相容的状态，再追溯人物为何如此。",
+      "delayed_information": "两种状态之间的因果关系。",
+      "tracking_question": "他为什么会在这个时刻表现得完全不同？",
+      "applicable_conditions": [
+        "两个场景或反应都可核实",
+        "两种状态之间确有因果联系"
+      ],
+      "inapplicable_conditions": [
+        "把普通情绪变化夸大成强烈反差"
+      ],
+      "variable_slots": [
+        "节日与孤独",
+        "勇敢与落泪",
+        "热闹与沉默",
+        "平静日常与旧日创伤"
+      ],
+      "fulfillment_requirements": [
+        "解释反差来源",
+        "说明人物经历",
+        "避免只留下煽情画面"
+      ],
+      "risk_notes": [
+        "哭泣、沉默、躲避等动作必须有来源",
+        "不能替人物安排情绪"
+      ],
+      "source_summary": "合并用户投喂的节日反差、场景反差、日常反差及刚硬与柔软对比样本；与身份能力反差和熟悉地点隐藏历史区分后新增。",
+      "evidence_status": "用户提供结构样本；样本场景、人物反应与因果关系未外部核验",
+      "created_at": "2026-10-30T11:08:12.383949Z",
+      "updated_at": "2026-10-30T11:08:12.383949Z"
+    }
+  ]
+}

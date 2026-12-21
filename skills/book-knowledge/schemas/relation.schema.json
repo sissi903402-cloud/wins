@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "required": [
+    "source_card_id",
+    "target_card_id",
+    "relation",
+    "rationale"
+  ],
+  "properties": {
+    "source_card_id": {
+      "type": "string"
+    },
+    "target_card_id": {
+      "type": "string"
+    },
+    "relation": {
+      "enum": [
+        "supports",
+        "contrasts",
+        "qualifies",
+        "extends",
+        "duplicates",
+        "applies_to"
+      ]
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    }
+  }
+}

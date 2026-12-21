@@ -1,0 +1,1841 @@
+{
+  "generated_at": "2026-10-30T07:36:21.093274+00:00",
+  "cards": [
+    {
+      "id": "TOP-0001",
+      "category": "topics",
+      "title": "工资涨了却存不下钱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0001.json"
+    },
+    {
+      "id": "TOP-0002",
+      "category": "topics",
+      "title": "低价商品为什么反而更贵",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0002.json"
+    },
+    {
+      "id": "TOP-0003",
+      "category": "topics",
+      "title": "为什么打折让人多花钱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0003.json"
+    },
+    {
+      "id": "TOP-0004",
+      "category": "topics",
+      "title": "越忙越穷的时间陷阱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0004.json"
+    },
+    {
+      "id": "TOP-0005",
+      "category": "topics",
+      "title": "为什么免费的服务也能赚钱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0005.json"
+    },
+    {
+      "id": "TOP-0006",
+      "category": "topics",
+      "title": "会员制究竟让谁更划算",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0006.json"
+    },
+    {
+      "id": "TOP-0007",
+      "category": "topics",
+      "title": "为什么同样收入生活差距很大",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0007.json"
+    },
+    {
+      "id": "TOP-0008",
+      "category": "topics",
+      "title": "复利为什么被误解",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0008.json"
+    },
+    {
+      "id": "TOP-0009",
+      "category": "topics",
+      "title": "资产和负债为什么常被混淆",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0009.json"
+    },
+    {
+      "id": "TOP-0010",
+      "category": "topics",
+      "title": "为什么冲动消费难戒",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0010.json"
+    },
+    {
+      "id": "TOP-0011",
+      "category": "topics",
+      "title": "为什么开店人多也未必赚钱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0011.json"
+    },
+    {
+      "id": "TOP-0012",
+      "category": "topics",
+      "title": "为什么越省小钱越容易忽略大钱",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0012.json"
+    },
+    {
+      "id": "TOP-0013",
+      "category": "topics",
+      "title": "为什么有些产品越贵越有人买",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0013.json"
+    },
+    {
+      "id": "TOP-0014",
+      "category": "topics",
+      "title": "为什么努力不一定带来高回报",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0014.json"
+    },
+    {
+      "id": "TOP-0015",
+      "category": "topics",
+      "title": "通货膨胀如何影响日常选择",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0015.json"
+    },
+    {
+      "id": "TOP-0016",
+      "category": "topics",
+      "title": "为什么人们害怕错过机会",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0016.json"
+    },
+    {
+      "id": "TOP-0017",
+      "category": "topics",
+      "title": "穷爸爸富爸爸的资产定义值得辨析",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0017.json"
+    },
+    {
+      "id": "TOP-0018",
+      "category": "topics",
+      "title": "小狗钱钱如何讲储蓄习惯",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0018.json"
+    },
+    {
+      "id": "TOP-0019",
+      "category": "topics",
+      "title": "金钱心理学中的行为偏差",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0019.json"
+    },
+    {
+      "id": "TOP-0020",
+      "category": "topics",
+      "title": "为什么赚钱和留住钱是两种能力",
+      "tags": [
+        "topics",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\topics\\TOP-0020.json"
+    },
+    {
+      "id": "TOP-0021",
+      "category": "topics",
+      "title": "认知层级阶梯",
+      "tags": [
+        "选题方向",
+        "认知层级阶梯",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0021.json"
+    },
+    {
+      "id": "TOP-0022",
+      "category": "topics",
+      "title": "反常识金句",
+      "tags": [
+        "选题方向",
+        "反常识金句",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0022.json"
+    },
+    {
+      "id": "TOP-0023",
+      "category": "topics",
+      "title": "经典书籍拆解",
+      "tags": [
+        "选题方向",
+        "经典书籍拆解",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0023.json"
+    },
+    {
+      "id": "TOP-0024",
+      "category": "topics",
+      "title": "避坑反鸡汤",
+      "tags": [
+        "选题方向",
+        "避坑反鸡汤",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0024.json"
+    },
+    {
+      "id": "TOP-0025",
+      "category": "topics",
+      "title": "思维模型工具",
+      "tags": [
+        "选题方向",
+        "思维模型工具",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0025.json"
+    },
+    {
+      "id": "TOP-0026",
+      "category": "topics",
+      "title": "人物与案例拆解",
+      "tags": [
+        "选题方向",
+        "人物与案例拆解",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0026.json"
+    },
+    {
+      "id": "TOP-0027",
+      "category": "topics",
+      "title": "反向提问式",
+      "tags": [
+        "选题方向",
+        "反向提问式",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0027.json"
+    },
+    {
+      "id": "TOP-0028",
+      "category": "topics",
+      "title": "认知误区纠偏",
+      "tags": [
+        "选题方向",
+        "认知误区纠偏",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0028.json"
+    },
+    {
+      "id": "TOP-0029",
+      "category": "topics",
+      "title": "行动清单式",
+      "tags": [
+        "选题方向",
+        "行动清单式",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0029.json"
+    },
+    {
+      "id": "TOP-0030",
+      "category": "topics",
+      "title": "跨学科思维迁移",
+      "tags": [
+        "选题方向",
+        "跨学科思维迁移",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0030.json"
+    },
+    {
+      "id": "TOP-0031",
+      "category": "topics",
+      "title": "财富心理学",
+      "tags": [
+        "选题方向",
+        "财富心理学",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0031.json"
+    },
+    {
+      "id": "TOP-0032",
+      "category": "topics",
+      "title": "时间维度对比",
+      "tags": [
+        "选题方向",
+        "时间维度对比",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0032.json"
+    },
+    {
+      "id": "TOP-0033",
+      "category": "topics",
+      "title": "反内卷财富观",
+      "tags": [
+        "选题方向",
+        "反内卷财富观",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0033.json"
+    },
+    {
+      "id": "TOP-0034",
+      "category": "topics",
+      "title": "行业与职业认知差",
+      "tags": [
+        "选题方向",
+        "行业与职业认知差",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0034.json"
+    },
+    {
+      "id": "TOP-0035",
+      "category": "topics",
+      "title": "财富叙事学",
+      "tags": [
+        "选题方向",
+        "财富叙事学",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0035.json"
+    },
+    {
+      "id": "TOP-0036",
+      "category": "topics",
+      "title": "财富哲学",
+      "tags": [
+        "选题方向",
+        "财富哲学",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0036.json"
+    },
+    {
+      "id": "TOP-0037",
+      "category": "topics",
+      "title": "财富伦理",
+      "tags": [
+        "选题方向",
+        "财富伦理",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0037.json"
+    },
+    {
+      "id": "TOP-0038",
+      "category": "topics",
+      "title": "财富与关系",
+      "tags": [
+        "选题方向",
+        "财富与关系",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0038.json"
+    },
+    {
+      "id": "TOP-0039",
+      "category": "topics",
+      "title": "未来财富趋势",
+      "tags": [
+        "选题方向",
+        "未来财富趋势",
+        "财富认知",
+        "待数据核验"
+      ],
+      "path": "knowledge\\topics\\TOP-0039.json"
+    },
+    {
+      "id": "HOOK-0001",
+      "category": "hooks",
+      "title": "结果反差开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0001.json"
+    },
+    {
+      "id": "HOOK-0002",
+      "category": "hooks",
+      "title": "生活账单开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0002.json"
+    },
+    {
+      "id": "HOOK-0003",
+      "category": "hooks",
+      "title": "反问自测开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0003.json"
+    },
+    {
+      "id": "HOOK-0004",
+      "category": "hooks",
+      "title": "错误直觉开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0004.json"
+    },
+    {
+      "id": "HOOK-0005",
+      "category": "hooks",
+      "title": "商业谜题开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0005.json"
+    },
+    {
+      "id": "HOOK-0006",
+      "category": "hooks",
+      "title": "数字对照开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0006.json"
+    },
+    {
+      "id": "HOOK-0007",
+      "category": "hooks",
+      "title": "书籍观点挑战开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0007.json"
+    },
+    {
+      "id": "HOOK-0008",
+      "category": "hooks",
+      "title": "两种选择对比开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0008.json"
+    },
+    {
+      "id": "HOOK-0009",
+      "category": "hooks",
+      "title": "故事结果倒叙开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0009.json"
+    },
+    {
+      "id": "HOOK-0010",
+      "category": "hooks",
+      "title": "误区纠正开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0010.json"
+    },
+    {
+      "id": "HOOK-0011",
+      "category": "hooks",
+      "title": "观众经历镜像开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0011.json"
+    },
+    {
+      "id": "HOOK-0012",
+      "category": "hooks",
+      "title": "条件反转开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0012.json"
+    },
+    {
+      "id": "HOOK-0013",
+      "category": "hooks",
+      "title": "反直觉定义开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0013.json"
+    },
+    {
+      "id": "HOOK-0014",
+      "category": "hooks",
+      "title": "一件小事看大逻辑",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0014.json"
+    },
+    {
+      "id": "HOOK-0015",
+      "category": "hooks",
+      "title": "悬念分层开场",
+      "tags": [
+        "hooks",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0015.json"
+    },
+    {
+      "id": "HOOK-0016",
+      "category": "hooks",
+      "title": "反常识颠覆式",
+      "tags": [
+        "Hook方向",
+        "反常识颠覆式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0016.json"
+    },
+    {
+      "id": "HOOK-0017",
+      "category": "hooks",
+      "title": "数字清单式",
+      "tags": [
+        "Hook方向",
+        "数字清单式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0017.json"
+    },
+    {
+      "id": "HOOK-0018",
+      "category": "hooks",
+      "title": "痛点提问式",
+      "tags": [
+        "Hook方向",
+        "痛点提问式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0018.json"
+    },
+    {
+      "id": "HOOK-0019",
+      "category": "hooks",
+      "title": "身份场景式",
+      "tags": [
+        "Hook方向",
+        "身份场景式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0019.json"
+    },
+    {
+      "id": "HOOK-0020",
+      "category": "hooks",
+      "title": "悬念故事式",
+      "tags": [
+        "Hook方向",
+        "悬念故事式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0020.json"
+    },
+    {
+      "id": "HOOK-0021",
+      "category": "hooks",
+      "title": "情绪共鸣式",
+      "tags": [
+        "Hook方向",
+        "情绪共鸣式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0021.json"
+    },
+    {
+      "id": "HOOK-0022",
+      "category": "hooks",
+      "title": "行动指令式",
+      "tags": [
+        "Hook方向",
+        "行动指令式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0022.json"
+    },
+    {
+      "id": "HOOK-0023",
+      "category": "hooks",
+      "title": "专业揭秘式",
+      "tags": [
+        "Hook方向",
+        "专业揭秘式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0023.json"
+    },
+    {
+      "id": "HOOK-0024",
+      "category": "hooks",
+      "title": "场景代入式",
+      "tags": [
+        "Hook方向",
+        "场景代入式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0024.json"
+    },
+    {
+      "id": "HOOK-0025",
+      "category": "hooks",
+      "title": "反差对比式",
+      "tags": [
+        "Hook方向",
+        "反差对比式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0025.json"
+    },
+    {
+      "id": "HOOK-0026",
+      "category": "hooks",
+      "title": "双句价值补刀式",
+      "tags": [
+        "Hook方向",
+        "双句价值补刀式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0026.json"
+    },
+    {
+      "id": "HOOK-0027",
+      "category": "hooks",
+      "title": "身份自测式",
+      "tags": [
+        "Hook方向",
+        "身份自测式",
+        "前三秒",
+        "待数据核验"
+      ],
+      "path": "knowledge\\hooks\\HOOK-0027.json"
+    },
+    {
+      "id": "STRUCT-0001",
+      "category": "structures",
+      "title": "现象到机制到边界",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0001.json"
+    },
+    {
+      "id": "STRUCT-0002",
+      "category": "structures",
+      "title": "常识到反例到新认识",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0002.json"
+    },
+    {
+      "id": "STRUCT-0003",
+      "category": "structures",
+      "title": "生活故事到经济原理",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0003.json"
+    },
+    {
+      "id": "STRUCT-0004",
+      "category": "structures",
+      "title": "两种选择平行对照",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0004.json"
+    },
+    {
+      "id": "STRUCT-0005",
+      "category": "structures",
+      "title": "误区逐层纠正",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0005.json"
+    },
+    {
+      "id": "STRUCT-0006",
+      "category": "structures",
+      "title": "商业案例逆向拆解",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0006.json"
+    },
+    {
+      "id": "STRUCT-0007",
+      "category": "structures",
+      "title": "一本书一个观点一个案例",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0007.json"
+    },
+    {
+      "id": "STRUCT-0008",
+      "category": "structures",
+      "title": "问题树三层解释",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0008.json"
+    },
+    {
+      "id": "STRUCT-0009",
+      "category": "structures",
+      "title": "反面教训到可执行原则",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0009.json"
+    },
+    {
+      "id": "STRUCT-0010",
+      "category": "structures",
+      "title": "时间跨度对比",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0010.json"
+    },
+    {
+      "id": "STRUCT-0011",
+      "category": "structures",
+      "title": "先结论后证明再反证",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0011.json"
+    },
+    {
+      "id": "STRUCT-0012",
+      "category": "structures",
+      "title": "从个人账本到宏观经济",
+      "tags": [
+        "structures",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0012.json"
+    },
+    {
+      "id": "STRUCT-0013",
+      "category": "structures",
+      "title": "认知冲突与纠偏",
+      "tags": [
+        "结构方向",
+        "认知冲突与纠偏",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0013.json"
+    },
+    {
+      "id": "STRUCT-0014",
+      "category": "structures",
+      "title": "数字清单与步骤教学",
+      "tags": [
+        "结构方向",
+        "数字清单与步骤教学",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0014.json"
+    },
+    {
+      "id": "STRUCT-0015",
+      "category": "structures",
+      "title": "规律观点深挖",
+      "tags": [
+        "结构方向",
+        "规律观点深挖",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0015.json"
+    },
+    {
+      "id": "STRUCT-0016",
+      "category": "structures",
+      "title": "场景情绪共鸣",
+      "tags": [
+        "结构方向",
+        "场景情绪共鸣",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0016.json"
+    },
+    {
+      "id": "STRUCT-0017",
+      "category": "structures",
+      "title": "对比决策与辩证",
+      "tags": [
+        "结构方向",
+        "对比决策与辩证",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0017.json"
+    },
+    {
+      "id": "STRUCT-0018",
+      "category": "structures",
+      "title": "金句极简传播",
+      "tags": [
+        "结构方向",
+        "金句极简传播",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0018.json"
+    },
+    {
+      "id": "STRUCT-0019",
+      "category": "structures",
+      "title": "读书拆解与知识人设",
+      "tags": [
+        "结构方向",
+        "读书拆解与知识人设",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0019.json"
+    },
+    {
+      "id": "STRUCT-0020",
+      "category": "structures",
+      "title": "痛点悬念与揭秘",
+      "tags": [
+        "结构方向",
+        "痛点悬念与揭秘",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0020.json"
+    },
+    {
+      "id": "STRUCT-0021",
+      "category": "structures",
+      "title": "故事成长与复盘",
+      "tags": [
+        "结构方向",
+        "故事成长与复盘",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0021.json"
+    },
+    {
+      "id": "STRUCT-0022",
+      "category": "structures",
+      "title": "互动问答与来信",
+      "tags": [
+        "结构方向",
+        "互动问答与来信",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0022.json"
+    },
+    {
+      "id": "STRUCT-0023",
+      "category": "structures",
+      "title": "系列记录与陪伴",
+      "tags": [
+        "结构方向",
+        "系列记录与陪伴",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0023.json"
+    },
+    {
+      "id": "STRUCT-0024",
+      "category": "structures",
+      "title": "专业证据与视觉模型",
+      "tags": [
+        "结构方向",
+        "专业证据与视觉模型",
+        "口播框架",
+        "待数据核验"
+      ],
+      "path": "knowledge\\structures\\STRUCT-0024.json"
+    },
+    {
+      "id": "PSY-0001",
+      "category": "psychology",
+      "title": "认知落差",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0001.json"
+    },
+    {
+      "id": "PSY-0002",
+      "category": "psychology",
+      "title": "自我相关性",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0002.json"
+    },
+    {
+      "id": "PSY-0003",
+      "category": "psychology",
+      "title": "信息缺口",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0003.json"
+    },
+    {
+      "id": "PSY-0004",
+      "category": "psychology",
+      "title": "损失厌恶",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0004.json"
+    },
+    {
+      "id": "PSY-0005",
+      "category": "psychology",
+      "title": "社会比较",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0005.json"
+    },
+    {
+      "id": "PSY-0006",
+      "category": "psychology",
+      "title": "具体性效应",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0006.json"
+    },
+    {
+      "id": "PSY-0007",
+      "category": "psychology",
+      "title": "控制感需求",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0007.json"
+    },
+    {
+      "id": "PSY-0008",
+      "category": "psychology",
+      "title": "身份认同",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0008.json"
+    },
+    {
+      "id": "PSY-0009",
+      "category": "psychology",
+      "title": "反事实思考",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0009.json"
+    },
+    {
+      "id": "PSY-0010",
+      "category": "psychology",
+      "title": "认知流畅性",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0010.json"
+    },
+    {
+      "id": "PSY-0011",
+      "category": "psychology",
+      "title": "未完成效应",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0011.json"
+    },
+    {
+      "id": "PSY-0012",
+      "category": "psychology",
+      "title": "可信度线索",
+      "tags": [
+        "psychology",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\psychology\\PSY-0012.json"
+    },
+    {
+      "id": "PSY-0013",
+      "category": "psychology",
+      "title": "认知冲突与纠偏驱动",
+      "tags": [
+        "传播心理方向",
+        "认知冲突",
+        "纠偏",
+        "待数据核验"
+      ],
+      "path": "knowledge\\psychology\\PSY-0013.json"
+    },
+    {
+      "id": "PSY-0014",
+      "category": "psychology",
+      "title": "身份锚定与群体归属",
+      "tags": [
+        "传播心理方向",
+        "身份锚定",
+        "群体归属",
+        "自测"
+      ],
+      "path": "knowledge\\psychology\\PSY-0014.json"
+    },
+    {
+      "id": "PSY-0015",
+      "category": "psychology",
+      "title": "数字具体化与视觉证据",
+      "tags": [
+        "传播心理方向",
+        "具体性",
+        "数字",
+        "可视化"
+      ],
+      "path": "knowledge\\psychology\\PSY-0015.json"
+    },
+    {
+      "id": "PSY-0016",
+      "category": "psychology",
+      "title": "损失厌恶与避坑止损",
+      "tags": [
+        "传播心理方向",
+        "损失厌恶",
+        "避坑",
+        "止损"
+      ],
+      "path": "knowledge\\psychology\\PSY-0016.json"
+    },
+    {
+      "id": "PSY-0017",
+      "category": "psychology",
+      "title": "信息缺口与渐进揭秘",
+      "tags": [
+        "传播心理方向",
+        "信息缺口",
+        "渐进披露",
+        "悬念"
+      ],
+      "path": "knowledge\\psychology\\PSY-0017.json"
+    },
+    {
+      "id": "PSY-0018",
+      "category": "psychology",
+      "title": "结构流畅与分层推进",
+      "tags": [
+        "传播心理方向",
+        "认知流畅",
+        "分层递进",
+        "结构节奏"
+      ],
+      "path": "knowledge\\psychology\\PSY-0018.json"
+    },
+    {
+      "id": "PSY-0019",
+      "category": "psychology",
+      "title": "情绪共鸣与故事代入",
+      "tags": [
+        "传播心理方向",
+        "情绪共鸣",
+        "故事代入",
+        "第一人称"
+      ],
+      "path": "knowledge\\psychology\\PSY-0019.json"
+    },
+    {
+      "id": "PSY-0020",
+      "category": "psychology",
+      "title": "可信线索与权威背书",
+      "tags": [
+        "传播心理方向",
+        "可信度",
+        "权威引用",
+        "来源核验"
+      ],
+      "path": "knowledge\\psychology\\PSY-0020.json"
+    },
+    {
+      "id": "PSY-0021",
+      "category": "psychology",
+      "title": "社会比较与选择参照",
+      "tags": [
+        "传播心理方向",
+        "社会比较",
+        "参照",
+        "选择"
+      ],
+      "path": "knowledge\\psychology\\PSY-0021.json"
+    },
+    {
+      "id": "PSY-0022",
+      "category": "psychology",
+      "title": "行动控制与工具带走",
+      "tags": [
+        "传播心理方向",
+        "控制感",
+        "行动",
+        "工具"
+      ],
+      "path": "knowledge\\psychology\\PSY-0022.json"
+    },
+    {
+      "id": "PSY-0023",
+      "category": "psychology",
+      "title": "社交扩散与身份表达",
+      "tags": [
+        "传播心理方向",
+        "社交货币",
+        "分享",
+        "讨论"
+      ],
+      "path": "knowledge\\psychology\\PSY-0023.json"
+    },
+    {
+      "id": "PSY-0024",
+      "category": "psychology",
+      "title": "表达节奏与记忆强化",
+      "tags": [
+        "传播心理方向",
+        "口语化",
+        "节奏",
+        "记忆"
+      ],
+      "path": "knowledge\\psychology\\PSY-0024.json"
+    },
+    {
+      "id": "TECH-0001",
+      "category": "techniques",
+      "title": "预期与结果反差（演示卡）",
+      "tags": [
+        "反常识",
+        "认知反差",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0001.json"
+    },
+    {
+      "id": "TECH-0002",
+      "category": "techniques",
+      "title": "双账本对照",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0002.json"
+    },
+    {
+      "id": "TECH-0003",
+      "category": "techniques",
+      "title": "变量控制比较",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0003.json"
+    },
+    {
+      "id": "TECH-0004",
+      "category": "techniques",
+      "title": "机制链解释",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0004.json"
+    },
+    {
+      "id": "TECH-0005",
+      "category": "techniques",
+      "title": "边界条件补充",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0005.json"
+    },
+    {
+      "id": "TECH-0006",
+      "category": "techniques",
+      "title": "事实与观点分层",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0006.json"
+    },
+    {
+      "id": "TECH-0007",
+      "category": "techniques",
+      "title": "跨领域叙事迁移",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0007.json"
+    },
+    {
+      "id": "TECH-0008",
+      "category": "techniques",
+      "title": "一本书多角度选题",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0008.json"
+    },
+    {
+      "id": "TECH-0009",
+      "category": "techniques",
+      "title": "标题承诺正文兑现",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0009.json"
+    },
+    {
+      "id": "TECH-0010",
+      "category": "techniques",
+      "title": "三层证据搭建",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0010.json"
+    },
+    {
+      "id": "TECH-0011",
+      "category": "techniques",
+      "title": "反模板化组合",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0011.json"
+    },
+    {
+      "id": "TECH-0012",
+      "category": "techniques",
+      "title": "可视化对比设计",
+      "tags": [
+        "techniques",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\techniques\\TECH-0012.json"
+    },
+    {
+      "id": "TECH-0013",
+      "category": "techniques",
+      "title": "垂直定位与品牌识别",
+      "tags": [
+        "创作技巧方向",
+        "账号定位",
+        "品牌识别",
+        "IP"
+      ],
+      "path": "knowledge\\techniques\\TECH-0013.json"
+    },
+    {
+      "id": "TECH-0014",
+      "category": "techniques",
+      "title": "系列化与内容体系",
+      "tags": [
+        "创作技巧方向",
+        "系列化",
+        "知识体系",
+        "更新节奏"
+      ],
+      "path": "knowledge\\techniques\\TECH-0014.json"
+    },
+    {
+      "id": "TECH-0015",
+      "category": "techniques",
+      "title": "评论互动与社群留存",
+      "tags": [
+        "创作技巧方向",
+        "评论互动",
+        "社群",
+        "粉丝留存"
+      ],
+      "path": "knowledge\\techniques\\TECH-0015.json"
+    },
+    {
+      "id": "TECH-0016",
+      "category": "techniques",
+      "title": "长期创作与观点资产",
+      "tags": [
+        "创作技巧方向",
+        "长期主义",
+        "观点资产",
+        "学习"
+      ],
+      "path": "knowledge\\techniques\\TECH-0016.json"
+    },
+    {
+      "id": "TECH-0017",
+      "category": "techniques",
+      "title": "指标假设与版本测试",
+      "tags": [
+        "创作技巧方向",
+        "数据复盘",
+        "A/B测试",
+        "指标"
+      ],
+      "path": "knowledge\\techniques\\TECH-0017.json"
+    },
+    {
+      "id": "TECH-0018",
+      "category": "techniques",
+      "title": "选题标题与封面承诺",
+      "tags": [
+        "创作技巧方向",
+        "选题",
+        "标题",
+        "封面"
+      ],
+      "path": "knowledge\\techniques\\TECH-0018.json"
+    },
+    {
+      "id": "TECH-0019",
+      "category": "techniques",
+      "title": "首屏信息与开场设计",
+      "tags": [
+        "创作技巧方向",
+        "开场",
+        "首屏",
+        "留人"
+      ],
+      "path": "knowledge\\techniques\\TECH-0019.json"
+    },
+    {
+      "id": "TECH-0020",
+      "category": "techniques",
+      "title": "论证深化与证据边界",
+      "tags": [
+        "创作技巧方向",
+        "论证",
+        "证据",
+        "边界"
+      ],
+      "path": "knowledge\\techniques\\TECH-0020.json"
+    },
+    {
+      "id": "TECH-0021",
+      "category": "techniques",
+      "title": "模块结构与单点聚焦",
+      "tags": [
+        "创作技巧方向",
+        "模块化",
+        "内容结构",
+        "聚焦"
+      ],
+      "path": "knowledge\\techniques\\TECH-0021.json"
+    },
+    {
+      "id": "TECH-0022",
+      "category": "techniques",
+      "title": "行动收尾与追更闭环",
+      "tags": [
+        "创作技巧方向",
+        "结尾",
+        "行动清单",
+        "追更"
+      ],
+      "path": "knowledge\\techniques\\TECH-0022.json"
+    },
+    {
+      "id": "TECH-0023",
+      "category": "techniques",
+      "title": "口播语气与认知负荷",
+      "tags": [
+        "创作技巧方向",
+        "口播",
+        "语气",
+        "术语解释"
+      ],
+      "path": "knowledge\\techniques\\TECH-0023.json"
+    },
+    {
+      "id": "TECH-0024",
+      "category": "techniques",
+      "title": "构图光线与画面减负",
+      "tags": [
+        "创作技巧方向",
+        "构图",
+        "光线",
+        "画面"
+      ],
+      "path": "knowledge\\techniques\\TECH-0024.json"
+    },
+    {
+      "id": "TECH-0025",
+      "category": "techniques",
+      "title": "字幕卡片与知识可视化",
+      "tags": [
+        "创作技巧方向",
+        "字幕",
+        "知识卡",
+        "可视化"
+      ],
+      "path": "knowledge\\techniques\\TECH-0025.json"
+    },
+    {
+      "id": "TECH-0026",
+      "category": "techniques",
+      "title": "剪辑节奏与逻辑转场",
+      "tags": [
+        "创作技巧方向",
+        "剪辑",
+        "节奏",
+        "转场"
+      ],
+      "path": "knowledge\\techniques\\TECH-0026.json"
+    },
+    {
+      "id": "TECH-0027",
+      "category": "techniques",
+      "title": "人声音乐与听觉层级",
+      "tags": [
+        "创作技巧方向",
+        "人声",
+        "BGM",
+        "音效"
+      ],
+      "path": "knowledge\\techniques\\TECH-0027.json"
+    },
+    {
+      "id": "TECH-0028",
+      "category": "techniques",
+      "title": "真实故事与个人经验",
+      "tags": [
+        "创作技巧方向",
+        "个人故事",
+        "真实经验",
+        "IP"
+      ],
+      "path": "knowledge\\techniques\\TECH-0028.json"
+    },
+    {
+      "id": "TECH-0029",
+      "category": "techniques",
+      "title": "需求反馈与内容复用",
+      "tags": [
+        "创作技巧方向",
+        "问题库",
+        "内容复用",
+        "反馈闭环"
+      ],
+      "path": "knowledge\\techniques\\TECH-0029.json"
+    },
+    {
+      "id": "CASE-0001",
+      "category": "cases",
+      "title": "工资上涨却存不下钱策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0001.json"
+    },
+    {
+      "id": "CASE-0002",
+      "category": "cases",
+      "title": "超市折扣越买越多策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0002.json"
+    },
+    {
+      "id": "CASE-0003",
+      "category": "cases",
+      "title": "免费产品如何盈利策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0003.json"
+    },
+    {
+      "id": "CASE-0004",
+      "category": "cases",
+      "title": "外卖配送费为何复杂策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0004.json"
+    },
+    {
+      "id": "CASE-0005",
+      "category": "cases",
+      "title": "为什么会员卡闲置策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0005.json"
+    },
+    {
+      "id": "CASE-0006",
+      "category": "cases",
+      "title": "为什么看起来赚钱的店会倒闭策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0006.json"
+    },
+    {
+      "id": "CASE-0007",
+      "category": "cases",
+      "title": "小狗钱钱书籍改编策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0007.json"
+    },
+    {
+      "id": "CASE-0008",
+      "category": "cases",
+      "title": "金钱心理学书籍改编策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0008.json"
+    },
+    {
+      "id": "CASE-0009",
+      "category": "cases",
+      "title": "历史人物选择迁移财富认知示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0009.json"
+    },
+    {
+      "id": "CASE-0010",
+      "category": "cases",
+      "title": "同一选题三种结构A/B策划示范",
+      "tags": [
+        "cases",
+        "财富优先",
+        "预置基础方法论",
+        "未经实测验证"
+      ],
+      "path": "knowledge\\cases\\CASE-0010.json"
+    }
+  ]
+}

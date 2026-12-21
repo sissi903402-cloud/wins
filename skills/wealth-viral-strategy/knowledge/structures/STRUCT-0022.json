@@ -1,0 +1,51 @@
+{
+  "id": "STRUCT-0022",
+  "category": "structures",
+  "title": "互动问答与来信",
+  "mechanism": "以问题、来信或书信为内容入口，让观众参与判断或获得针对性回应，并形成可持续互动栏目。",
+  "steps": [
+    "根据选题目标和受众选择本方向中的具体结构变体",
+    "按方向公式确定开场、展开、证据、转折和结尾功能",
+    "补充可核验事实、案例或书籍来源",
+    "检查节奏、承诺兑现和适用边界"
+  ],
+  "applicable_contexts": [
+    "财富认知口播",
+    "商业思维内容",
+    "读书成长内容",
+    "系列化短视频"
+  ],
+  "failure_conditions": [
+    "虚构粉丝或来信来源",
+    "把一般建议冒充个性化专业咨询",
+    "只诱导评论而不解决问题"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-STRUCTURE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "结构方向",
+    "互动问答与来信",
+    "口播框架",
+    "待数据核验"
+  ],
+  "status": "approved",
+  "notes": "本卡将多个相近编号结构合并为可复用方向；编号1至90均保留且只归入一个主方向。补充结构与时间轴模板作为来源附件，不用于宣称效果。",
+  "formula": "真实问题/来信 → 共情与澄清 → 分层拆解 → 回答/建议 → 邀请继续互动",
+  "structure_variants": [
+    "25 提问引导·互动型",
+    "40 粉丝提问·互动型",
+    "61 每日一问·系列型",
+    "70 读者来信·互动型",
+    "84 给XX的一封信·书信型"
+  ],
+  "approved_at": "2026-10-29T16:20:08.551235+00:00"
+}

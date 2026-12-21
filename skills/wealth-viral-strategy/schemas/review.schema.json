@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "required": [
+    "card_id",
+    "decision"
+  ],
+  "properties": {
+    "card_id": {
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "approve",
+        "revise",
+        "reject"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

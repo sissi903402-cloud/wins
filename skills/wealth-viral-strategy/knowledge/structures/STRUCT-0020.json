@@ -1,0 +1,52 @@
+{
+  "id": "STRUCT-0020",
+  "category": "structures",
+  "title": "痛点悬念与揭秘",
+  "mechanism": "利用明确痛点、异常结果或信息缺口建立观看动机，并在后续内容中逐层兑现答案和实用价值。",
+  "steps": [
+    "根据选题目标和受众选择本方向中的具体结构变体",
+    "按方向公式确定开场、展开、证据、转折和结尾功能",
+    "补充可核验事实、案例或书籍来源",
+    "检查节奏、承诺兑现和适用边界"
+  ],
+  "applicable_contexts": [
+    "财富认知口播",
+    "商业思维内容",
+    "读书成长内容",
+    "系列化短视频"
+  ],
+  "failure_conditions": [
+    "制造无法兑现的悬念",
+    "虚构内幕或秘密",
+    "用恐慌和极端个案替代证据"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-STRUCTURE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "结构方向",
+    "痛点悬念与揭秘",
+    "口播框架",
+    "待数据核验"
+  ],
+  "status": "approved",
+  "notes": "本卡将多个相近编号结构合并为可复用方向；编号1至90均保留且只归入一个主方向。补充结构与时间轴模板作为来源附件，不用于宣称效果。",
+  "formula": "痛点/异常/秘密 → 信息缺口 → 层层解释 → 答案兑现 → 延伸建议",
+  "structure_variants": [
+    "08 痛点冲击型",
+    "09 悬念解谜型",
+    "12 秘密揭秘型",
+    "34 你必须知道·警示型",
+    "54 这是我见过最XX的·极端型",
+    "65 XX的真相·揭秘型"
+  ],
+  "approved_at": "2026-10-29T16:20:08.418279+00:00"
+}

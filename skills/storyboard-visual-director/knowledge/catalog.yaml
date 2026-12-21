@@ -1,0 +1,13 @@
+version: 2.1.0
+style_index: visual_style_v2/STYLE_INDEX.md
+style_catalog: visual_style_v2/catalog.yaml
+style_root: visual_style_v2/styles
+style_count: 50
+decision_engine: visual_style_v2/style_engine/style_decision_engine.md
+recommendation_families: visual_style_v2/style_engine/recommendation_families.yaml
+legacy_style_index: ../references/style-index.yaml
+legacy_style_library: style_library
+character_library: []
+additional_knowledge: []
+case_library: []
+notes: V2为当前风格决策主库；旧10风格保留为别名和特殊要求层。财富黑板隐喻漫画与复古手绘财富寓言漫画允许由当前分镜旁白提炼、且与可见画面语义对应的少量精确文字，其余风格仍按各自正文决定是否无字。人物档案与成功案例为空，等待用户真实资料；不编造科学家档案或实测效果。

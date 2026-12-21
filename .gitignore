@@ -1,0 +1,56 @@
+.runtime/
+work_*
+work-*
+skills/book-knowledge/workspace/continuous/
+skills/book-knowledge/workspace/books/**/chapters.json
+skills/book-knowledge/workspace/candidates/
+.pytest-tmp*/
+.work/
+.working/
+.superpowers/
+*.db-wal
+*.db-shm
+# Credentials and local state
+.env
+.env.*
+!.env.example
+auth.json
+*.token
+*.key
+*.pem
+
+# Codex and editor runtime state
+.codex/
+.claude/
+.DS_Store
+Thumbs.db
+*.sqlite-wal
+*.sqlite-shm
+
+# Language caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.venv/
+
+# Generated and temporary material
+tmp/
+.tmp/
+dist/
+build/
+*.log
+*.bak
+*.zip
+
+# Book source material is intentionally not versioned
+skills/book-knowledge/workspace/inbox/
+skills/book-knowledge/workspace/quarantine/
+skills/book-knowledge/workspace/staging/
+skills/book-knowledge/workspace/archive/
+skills/book-knowledge/workspace/reports/
+skills/book-knowledge/workspace/tasks/
+skills/book-knowledge/workspace/raw-candidates/
+

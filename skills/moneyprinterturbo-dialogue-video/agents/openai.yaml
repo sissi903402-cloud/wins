@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoneyPrinterTurbo Dialogue Video"
+  short_description: "Dialogue-first MoneyPrinterTurbo video briefing"
+  default_prompt: "Use $moneyprinterturbo-dialogue-video: I will provide short-video copy. Confirm creative details with me before generating."

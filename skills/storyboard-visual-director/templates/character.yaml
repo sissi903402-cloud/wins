@@ -1,0 +1,4 @@
+characters: []
+# 每项字段：id, identity, identity_source, reference_files, fixed_features,
+# age_versions, clothing_by_era, signature_details, unknown_features
+# fixed_features含轮廓、五官、发式、体态、气质；不得凭图推断身份。

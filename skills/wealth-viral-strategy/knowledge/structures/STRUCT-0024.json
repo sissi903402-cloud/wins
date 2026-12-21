@@ -1,0 +1,49 @@
+{
+  "id": "STRUCT-0024",
+  "category": "structures",
+  "title": "专业证据与视觉模型",
+  "mechanism": "使用可核验数据、图表或专业方法提高解释清晰度，重点说明数据口径、变量关系和普通人的应用边界。",
+  "steps": [
+    "根据选题目标和受众选择本方向中的具体结构变体",
+    "按方向公式确定开场、展开、证据、转折和结尾功能",
+    "补充可核验事实、案例或书籍来源",
+    "检查节奏、承诺兑现和适用边界"
+  ],
+  "applicable_contexts": [
+    "财富认知口播",
+    "商业思维内容",
+    "读书成长内容",
+    "系列化短视频"
+  ],
+  "failure_conditions": [
+    "伪造数据、调研或历史回测",
+    "图表缺少来源和口径",
+    "用高手背书替代方法有效性证明"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-STRUCTURE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "结构方向",
+    "专业证据与视觉模型",
+    "口播框架",
+    "待数据核验"
+  ],
+  "status": "approved",
+  "notes": "本卡将多个相近编号结构合并为可复用方向；编号1至90均保留且只归入一个主方向。补充结构与时间轴模板作为来源附件，不用于宣称效果。",
+  "formula": "问题 → 数据/图表/专业方法 → 解释变量 → 案例验证 → 普通人应用",
+  "structure_variants": [
+    "23 数据说话·实证型",
+    "45 一张图看懂·视觉型",
+    "47 高手都在用的·对标型"
+  ],
+  "approved_at": "2026-10-29T16:20:08.685461+00:00"
+}

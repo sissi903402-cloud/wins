@@ -1,0 +1,36 @@
+{
+  "viral-copy-storyboard-workflow": [
+    "cn-content-compliance",
+    "story-strategy-kb",
+    "dontbesilent",
+    "storyboard-visual-director",
+    "short-video-baokuan-factor-local"
+  ],
+  "gushihao-bao-skill": [
+    "cn-content-compliance",
+    "dontbesilent",
+    "storyboard-visual-director",
+    "short-video-baokuan-factor-local"
+  ],
+  "wealth-viral-workflow": [
+    "wealth-content-studio",
+    "cn-content-compliance",
+    "dontbesilent",
+    "storyboard-visual-director",
+    "book-knowledge",
+    "wealth-viral-strategy"
+  ],
+  "ip-viral-workflow": [
+    "book-knowledge",
+    "wealth-viral-strategy",
+    "breakout-skill-store",
+    "dontbesilent",
+    "video-packaging"
+  ],
+  "external_or_builtin": {
+    "natural-text-polisher": "由 breakout-skill-store 受控获取，不在仓库中复制",
+    "documents": "Codex 内置 Documents 能力，简历 Word 阶段需要",
+    "imagegen": "Codex 内置图像生成能力，封面生成阶段需要"
+  }
+}
+

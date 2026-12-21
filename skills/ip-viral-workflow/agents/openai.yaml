@@ -1,0 +1,6 @@
+interface:
+  display_name: "IP爆"
+  short_description: "从单篇爆款、选题或视频生成个人IP口播与三平台包装"
+  default_prompt: "Use $ip-viral-workflow to create one confirmed personal-IP voiceover and publishing package."
+policy:
+  allow_implicit_invocation: false

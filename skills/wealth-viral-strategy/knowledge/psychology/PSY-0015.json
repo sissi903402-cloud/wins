@@ -1,0 +1,59 @@
+{
+  "id": "PSY-0015",
+  "category": "psychology",
+  "title": "数字具体化与视觉证据",
+  "mechanism": "把抽象概念转换成可理解的数字、场景、图表或同步画面，降低理解成本并形成清晰记忆锚点。",
+  "steps": [
+    "确定一个核心数字或场景",
+    "核验数字口径和来源",
+    "转化为对比、时间线或图表",
+    "让口播、字幕与画面保持一致"
+  ],
+  "applicable_contexts": [
+    "财富计算",
+    "生意数据解释",
+    "理财科普",
+    "图文和口播可视化"
+  ],
+  "failure_conditions": [
+    "为显得真实而伪造精确数字",
+    "图表缺少口径或来源",
+    "画面强化了错误因果"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "传播心理方向",
+    "具体性",
+    "数字",
+    "可视化"
+  ],
+  "status": "approved",
+  "notes": "精确数字只能用于真实计算或有来源事实，不能把虚构精度当作可信度。",
+  "formula": "抽象概念 → 核验数字 → 生活场景/图表 → 单一记忆点",
+  "related_existing_cards": [
+    "PSY-0006",
+    "PSY-0010",
+    "PSY-0012"
+  ],
+  "psychology_variants": [
+    "03 数字冲击心理",
+    "09 场景代入心理",
+    "41 数字排序心理",
+    "49 数据可视化心理",
+    "51 数字精准化心理",
+    "54 具体场景锚定心理",
+    "62 数字记忆点心理",
+    "67 视觉重复心理",
+    "99 数据可视化心理"
+  ],
+  "approved_at": "2026-10-29T16:29:57.634897+00:00"
+}

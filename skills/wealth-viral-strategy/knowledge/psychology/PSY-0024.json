@@ -1,0 +1,60 @@
+{
+  "id": "PSY-0024",
+  "category": "psychology",
+  "title": "表达节奏与记忆强化",
+  "mechanism": "通过口语化、重复变体、留白、快慢变化和视听同步控制认知负荷，使核心观点更容易被理解和复述。",
+  "steps": [
+    "确定唯一核心观点和目标情绪",
+    "用自然口语表达",
+    "在开头、中段和结尾做变体重复",
+    "用节奏、字幕和画面同步强化"
+  ],
+  "applicable_contexts": [
+    "短视频口播",
+    "图文字幕",
+    "财经科普",
+    "金句型内容"
+  ],
+  "failure_conditions": [
+    "口语化变成低信息密度废话",
+    "机械重复引起疲劳",
+    "留白导致信息不完整",
+    "视听元素争抢注意力"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "传播心理方向",
+    "口语化",
+    "节奏",
+    "记忆"
+  ],
+  "status": "approved",
+  "notes": "补充观察中的大白话与身边场景原则归入本卡；表达技巧不能替代事实和论证。",
+  "formula": "核心观点 → 自然口语 → 变体重复 → 节奏变化 → 视听强化",
+  "related_existing_cards": [
+    "PSY-0010"
+  ],
+  "psychology_variants": [
+    "66 金句收尾心理",
+    "81 口语化表达心理",
+    "82 重复强调心理",
+    "83 留白心理",
+    "84 节奏快慢交替心理",
+    "85 数字押韵心理",
+    "87 画面同步心理",
+    "90 情绪锚点心理"
+  ],
+  "supplemental_observations": [
+    "口语化表达：用大白话和生活场景降低财经内容距离感"
+  ],
+  "approved_at": "2026-10-29T16:29:58.269483+00:00"
+}

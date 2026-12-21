@@ -1,0 +1,17 @@
+name: Mac migration check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          export CODEX_SKILLS_DIR="$RUNNER_TEMP/test skills"
+          bash scripts/install-macos.sh
+          bash scripts/install-macos.sh
+          python3 scripts/verify.py --installed "$CODEX_SKILLS_DIR"
+          node --test skills/{ip-viral-workflow,wealth-viral-workflow,gushihao-bao-skill,viral-copy-storyboard-workflow/gushihao-downstream}/tests/*.test.js

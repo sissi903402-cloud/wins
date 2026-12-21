@@ -1,0 +1,18 @@
+{
+  "id": "TECH-0017",
+  "category": "techniques",
+  "title": "指标假设与版本测试",
+  "mechanism": "把创作判断写成可观察假设，通过单变量版本测试和连续样本复盘，而不是凭单条结果下结论。",
+  "steps": ["选定一个目标指标", "提出单变量假设", "保持其他条件尽量一致", "记录样本和口径", "按多条趋势决定是否保留"],
+  "applicable_contexts": ["完播率测试", "结尾测试", "内容结构测试", "账号复盘"],
+  "failure_conditions": ["用单条视频证明因果", "同时改变多个变量", "不同流量环境直接横比", "只看比例不看样本量"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "数据复盘", "A/B测试", "指标"],
+  "status": "pending",
+  "notes": "同内容多版本需遵守平台重复内容规则；数据差只提供线索，不能自动证明方向错误。",
+  "formula": "目标指标 → 单变量假设 → 版本测试 → 连续样本 → 决策记录",
+  "technique_variants": ["AG19 定期复盘数据", "DD05 测试不同时长版本", "DD10 测试不同结尾方式", "DD20 测试不同内容结构", "CA18 数据差的视频作为学习样本", "LC17 数据看长期趋势"]
+}

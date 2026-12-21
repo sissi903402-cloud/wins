@@ -1,0 +1,18 @@
+{
+  "id": "TECH-0015",
+  "category": "techniques",
+  "title": "评论互动与社群留存",
+  "mechanism": "从真实问题、代表性评论和低门槛互动中建立双向反馈，让粉丝感到被看见并参与内容发展。",
+  "steps": ["收集真实问题", "选择有代表性的评论回应", "设计开放问题或简单投票", "保护隐私并记录后续需求"],
+  "applicable_contexts": ["评论区运营", "粉丝问答", "选题调研", "社群内容"],
+  "failure_conditions": ["公开粉丝隐私", "伪造评论或问题", "用争议诱导攻击", "用排他感操纵关注"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "career"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "评论互动", "社群", "粉丝留存"],
+  "status": "pending",
+  "notes": "所谓可反驳观点必须是真实立场和诚实边界，不得故意制造错误。",
+  "formula": "真实问题 → 内容回应 → 开放互动 → 认真反馈 → 需求沉淀",
+  "technique_variants": ["AG08 建立粉丝专属内容", "AG09 评论区挑着回", "DD11 开放式问题收尾", "DD12 留出真实可讨论观点", "DD13 数字投票互动", "DD14 争议话题讨论", "DD15 主动回应评论", "MI16 提问式结尾", "MI18 投票式互动", "MI19 点名式互动", "LC11 评论区挑着回", "LC13 建立粉丝专属内容", "LC14 用投票做选题", "LC15 记住老粉名字", "EX17 留开放式问题"]
+}

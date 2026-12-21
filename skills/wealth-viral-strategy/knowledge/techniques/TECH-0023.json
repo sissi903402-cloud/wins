@@ -1,0 +1,60 @@
+{
+  "id": "TECH-0023",
+  "category": "techniques",
+  "title": "口播语气与认知负荷",
+  "mechanism": "用自然口语、关键词重音、停顿和术语解释控制听觉负荷，使表达清楚而不过度表演。",
+  "steps": [
+    "把书面稿改为自然口语",
+    "每句确定一个关键词",
+    "在转折和结论后留停顿",
+    "删除填充词并解释必要术语",
+    "按受众测试语速"
+  ],
+  "applicable_contexts": [
+    "财经口播",
+    "读书分享",
+    "知识讲解"
+  ],
+  "failure_conditions": [
+    "把固定语速当万能标准",
+    "全程重音失去重点",
+    "口语化变成低信息废话",
+    "模仿权威腔调"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "口播",
+    "语气",
+    "术语解释"
+  ],
+  "status": "approved",
+  "notes": "每分钟180至200字仅作为待测试起点，不作为普遍最优速度。",
+  "formula": "自然口语 → 单一重音 → 必要停顿 → 术语翻译 → 受众测试",
+  "technique_variants": [
+    "DT01 每句结尾自然降调",
+    "DT02 用停顿控制节奏",
+    "DT03 删除无意识口头禅",
+    "DT04 重音放关键词",
+    "DT05 语速参数作为测试起点",
+    "PR02 留白停顿法",
+    "PR16 口播不用书面语",
+    "PR18 及时解释专业术语",
+    "MX16 口语化聊天式表达",
+    "MX17 生活化类比法",
+    "MX20 情绪起伏贴合节奏"
+  ],
+  "supplemental_observations": [
+    "对话式表达替代单向说教"
+  ],
+  "approved_at": "2026-10-30T07:36:20.650058+00:00"
+}

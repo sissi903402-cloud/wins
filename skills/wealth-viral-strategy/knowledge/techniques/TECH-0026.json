@@ -1,0 +1,57 @@
+{
+  "id": "TECH-0026",
+  "category": "techniques",
+  "title": "剪辑节奏与逻辑转场",
+  "mechanism": "根据信息密度和逻辑关系安排切换、停留、快慢与转场，避免用固定秒数或花哨特效代替内容节奏。",
+  "steps": [
+    "标记每个新信息和逻辑转折",
+    "按理解难度决定停留时间",
+    "用对比分屏或逻辑符号转场",
+    "删除拖沓结尾",
+    "测试不同长度"
+  ],
+  "applicable_contexts": [
+    "知识短视频剪辑",
+    "对比内容",
+    "清单内容"
+  ],
+  "failure_conditions": [
+    "机械每3秒切画面",
+    "重要信息停留不足",
+    "渐入拖慢首屏",
+    "转场特效抢走注意力"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "剪辑",
+    "节奏",
+    "转场"
+  ],
+  "status": "approved",
+  "notes": "3秒信息点、15秒高潮、观点数乘15秒等仅作为实验参数，不是普遍规律。渐入、硬切和慢放按首屏目标选择。",
+  "formula": "信息节点 → 理解难度 → 停留时间 → 逻辑转场 → 长度测试",
+  "technique_variants": [
+    "DD01 前3秒放核心信息",
+    "DD02 时长按信息量测试",
+    "DD03 定期提供新信息",
+    "DD04 结尾不拖沓",
+    "DT16 渐入作为可测试方案",
+    "DT17 渐出作为可测试方案",
+    "DT18 干净切换优先",
+    "PR01 信息点节奏",
+    "PR03 对比画面",
+    "PR04 关键信息延长停留",
+    "PR05 逻辑转场"
+  ],
+  "approved_at": "2026-10-30T07:36:20.843010+00:00"
+}

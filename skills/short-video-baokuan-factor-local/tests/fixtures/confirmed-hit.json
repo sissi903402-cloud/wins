@@ -1,0 +1,74 @@
+{
+  "sourceRevision": "source-r1",
+  "briefRevision": "brief-r1",
+  "analysisVersion": "local-six-dimension-r1",
+  "sourcePerformance": {
+    "status": "confirmed_hit",
+    "evidence": "用户确认作品取得显著表现。"
+  },
+  "dimensions": [
+    {
+      "id": "overall_viral_characteristics",
+      "analysis": "异常结果先行并由行动推动连续翻转。",
+      "modelAssessment": "作用于停留、留存和情绪回报。",
+      "optimization": "换题材时保留功能顺序并更换全部事实。",
+      "coveredSubpoints": ["core_emotion", "conflict_reversal_surprise", "overall_pacing", "retention_potential", "sharing_interaction"]
+    },
+    {
+      "id": "topic_and_content_value",
+      "analysis": "熟悉坐标中展开少见细节。",
+      "modelAssessment": "知识增量与身份认同共同提供观看理由。",
+      "optimization": "新题材必须有陌生细节和推进证据。",
+      "coveredSubpoints": ["target_audience", "scarcity_viewpoint", "need_satisfaction", "sharing_value", "product_bridge"]
+    },
+    {
+      "id": "three_second_hook",
+      "analysis": "第一句呈现反常结果并留下单一问题。",
+      "modelAssessment": "通过信息缺口争取停滑。",
+      "optimization": "答案在正文前段分层兑现。",
+      "coveredSubpoints": ["first_second_information", "anomaly_conflict_suspense", "audience_question", "answer_delay", "stop_scroll_reason"]
+    },
+    {
+      "id": "structure_and_pacing",
+      "analysis": "每段通过人物动作改变当前状态。",
+      "modelAssessment": "局部答案后立即出现更大阻力。",
+      "optimization": "逐段标记进入状态、动作和离开状态。",
+      "coveredSubpoints": ["arc", "background_timing", "conflict_escalation", "new_information", "section_hooks", "climax_turn_ending", "repetition_pause_function"]
+    },
+    {
+      "id": "language_and_resonance",
+      "analysis": "动作化大白话配合数字和物件尺度。",
+      "modelAssessment": "降低纯听觉理解成本。",
+      "optimization": "用可观察动作承载评价和心理。",
+      "coveredSubpoints": ["oral_clarity_relationship", "breath_rhythm_actions", "numbers_objects_analogy", "proper_nouns_plain_language", "information_release_connections", "keyword_echo_memory", "emotion_action_cinematic", "interaction_conversion_language", "formulaic_expression_function", "middle_aged_listening_cost"]
+    }
+  ],
+  "factors": [
+    {
+      "factorId": "F01",
+      "dimensionId": "overall_viral_characteristics",
+      "model": "异常结果前置",
+      "sourceEvidence": "开头先给出一个违反常识的结果。",
+      "effectHypothesis": "观众会追问原因，主要作用于停滑和前段留存。",
+      "transferLevel": "core_required",
+      "targetTransfer": "从新材料中选择一个可核异常结果；第一句给结果，第二句建立同维度常识对照，正文前20%兑现第一层原因。",
+      "requiredPlacements": ["strategy", "topic", "hook", "part1"],
+      "forbiddenCopy": "不得复制原人物、原事实、原物件组合或原句。",
+      "audienceResponse": "观众产生一个明确的原因问题并继续观看。",
+      "dataContribution": "主要观察开头停留和前段留存。",
+      "invariantMechanism": "必须保留先呈现异常结果、再延迟解释原因的功能顺序。",
+      "applicabilityConditions": "新题材同时具备可靠异常结果、人物行动和可兑现原因。",
+      "implementationSteps": ["筛选一句可说清的异常结果", "建立同维度常识对照", "在前20%兑现第一层答案"],
+      "acceptanceEvidence": "成稿能够逐句定位异常结果、常识对照、追踪问题和第一层答案。"
+    }
+  ],
+  "bookConversionAnalysis": {
+    "applicability": "absent",
+    "analysis": "源稿没有图书或商品段，因此只记录缺失，不虚构转化设计。",
+    "sourceEvidence": "全文未出现图书、商品介绍或购买承接。",
+    "migrationSteps": ["后续若增加图书段，必须先建立具体未满足内容需求", "主要故事承诺阶段兑现后再转入图书", "介绍后回到故事完成结局"],
+    "acceptanceEvidence": "报告明确标记absent，未虚构商品内容，并保留未来转化的内容承接条件。",
+    "noPriceContent": true,
+    "coveredSubpoints": ["transition_position", "unmet_need", "story_book_bridge", "story_to_history_need", "use_scenarios", "retention_protection", "content_evidence_loop", "trust_transfer", "return_to_story", "comment_share_click", "non_cost_objections", "data_validation"]
+  }
+}

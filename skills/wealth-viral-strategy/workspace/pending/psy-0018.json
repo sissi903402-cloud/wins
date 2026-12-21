@@ -1,0 +1,20 @@
+{
+  "id": "PSY-0018",
+  "category": "psychology",
+  "title": "结构流畅与分层推进",
+  "mechanism": "用稳定的分段、因果、问答或时间线组织信息，让受众能预测当前进度并持续获得局部结论。",
+  "steps": ["选择与内容匹配的单一主结构", "明确每段功能和递进关系", "每段提供一个独立新信息", "结尾回收主问题"],
+  "applicable_contexts": ["知识口播", "成长路径", "因果解释", "财经问答"],
+  "failure_conditions": ["只分段不递进", "层级之间重复同一结论", "为了节奏牺牲必要证据"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education", "career"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "认知流畅", "分层递进", "结构节奏"],
+  "status": "pending",
+  "notes": "补充观察中的现象—原因—本质三层结构归入本卡，不宣称必然提升完播或收藏。",
+  "formula": "主问题 → 分段进度 → 局部结论 → 递进关系 → 总结回收",
+  "related_existing_cards": ["PSY-0010"],
+  "psychology_variants": ["10 分层递进心理", "14 即时满足心理", "45 因果链条心理", "48 阶梯式成长心理", "55 反问式推进心理", "61 三段式结构心理", "64 时间线叙事心理", "65 问题-答案结构心理", "94 阶梯式成长心理"],
+  "supplemental_observations": ["分层递进结构：从现象到原因再到底层逻辑"]
+}

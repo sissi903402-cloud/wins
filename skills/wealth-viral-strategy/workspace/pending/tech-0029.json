@@ -1,0 +1,17 @@
+{
+  "id": "TECH-0029",
+  "category": "techniques",
+  "title": "需求反馈与内容复用",
+  "mechanism": "把粉丝问题沉淀为需求库，并在事实更新或表达升级时复用旧主题，形成可追踪的内容资产循环。",
+  "steps": ["收集并去重问题", "按受众和主题打标签", "选择高频真实需求创作", "用新证据案例或形式更新旧内容", "记录版本差异"],
+  "applicable_contexts": ["选题库维护", "粉丝问答", "旧内容更新", "内容资产管理"],
+  "failure_conditions": ["原样搬运旧内容", "只按高频问题忽略重要少数需求", "问题库包含隐私", "旧事实未重新核验"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "问题库", "内容复用", "反馈闭环"],
+  "status": "pending",
+  "formula": "真实问题 → 标签归类 → 内容制作 → 新证据更新 → 版本记录",
+  "technique_variants": ["AG15 翻牌粉丝问题", "LC08 问题库持续更新", "LC10 旧文新说", "LC12 翻牌粉丝问题", "MI20 征集式互动"]
+}

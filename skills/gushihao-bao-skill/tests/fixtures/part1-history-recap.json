@@ -1,0 +1,30 @@
+{
+  "level": "B",
+  "copy": "1935年，部队成立了运输组织。随后，该组织开展了物资转运任务。后来，他们发挥了重要作用。最终，这段历史体现了团结的力量。",
+  "sentences": [
+    "1935年，部队成立了运输组织。",
+    "随后，该组织开展了物资转运任务。",
+    "后来，他们发挥了重要作用。",
+    "最终，这段历史体现了团结的力量。"
+  ],
+  "paragraphs": ["1935年，部队成立了运输组织。随后，该组织开展了物资转运任务。后来，他们发挥了重要作用。最终，这段历史体现了团结的力量。"],
+  "dimensions": [
+    {"id":"hook_fulfillment","status":"PASS","evidenceQuotes":["1935年，部队成立了运输组织。"]},
+    {"id":"storytelling_tone","status":"PASS","evidenceQuotes":["随后，该组织开展了物资转运任务。"]},
+    {"id":"tension_progression","status":"PASS","evidenceQuotes":["后来，他们发挥了重要作用。"]},
+    {"id":"emotion_curve","status":"PASS","evidenceQuotes":["最终，这段历史体现了团结的力量。"]},
+    {"id":"bounded_psychology","status":"PASS","evidenceQuotes":["后来，他们发挥了重要作用。"]},
+    {"id":"sentence_linkage","status":"PASS","evidenceQuotes":["随后，该组织开展了物资转运任务。"]},
+    {"id":"paragraph_micro_loops","status":"PASS","evidenceQuotes":["最终，这段历史体现了团结的力量。"]},
+    {"id":"anti_chronicle","status":"PASS","evidenceQuotes":["1935年，部队成立了运输组织。"]}
+  ],
+  "sentenceLinks": [
+    {"fromIndex":1,"toIndex":2,"connectionTypes":["time"],"evidenceQuotes":["1935年，部队成立了运输组织。","随后，该组织开展了物资转运任务。"],"status":"PASS"},
+    {"fromIndex":2,"toIndex":3,"connectionTypes":["time"],"evidenceQuotes":["随后，该组织开展了物资转运任务。","后来，他们发挥了重要作用。"],"status":"PASS"},
+    {"fromIndex":3,"toIndex":4,"connectionTypes":["time"],"evidenceQuotes":["后来，他们发挥了重要作用。","最终，这段历史体现了团结的力量。"],"status":"PASS"}
+  ],
+  "paragraphLoops": [{"paragraphIndex":1,"carry":"1935年，部队成立了运输组织。","advance":"后来，他们发挥了重要作用。","resultOrQuestion":"最终，这段历史体现了团结的力量。","status":"PASS"}],
+  "emotionCurve": [{"sentenceIndex":1,"intensity":2,"label":"开始"},{"sentenceIndex":3,"intensity":4,"label":"作用"},{"sentenceIndex":4,"intensity":3,"label":"总结"}],
+  "psychologyInferences": [],
+  "styleFlags": {"chronicleStyle":false,"epicTrailerStyle":false,"flatBiography":false,"adjectivePiling":false}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "PSY-0001",
+  "category": "psychology",
+  "title": "认知落差",
+  "mechanism": "预期与观察不一致促使寻找解释。用于解释观众关注点与内容展开方式，需结合具体事实和目标受众判断，不能保证传播效果。",
+  "steps": [
+    "确认目标受众与心理触发的关联",
+    "用具体内容承载心理机制而非操纵情绪",
+    "检查是否存在误导恐惧或过度承诺"
+  ],
+  "applicable_contexts": [
+    "国内财富认知短视频",
+    "经济学科普",
+    "商业故事",
+    "书籍观点解读"
+  ],
+  "failure_conditions": [
+    "避免制造财富羞耻或焦虑",
+    "心理机制不等于已证实的播放增长因果"
+  ],
+  "source_ids": [
+    "SEED-EDITORIAL-2026-10",
+    "REPORT-DOUYIN-2026-CONTEXT"
+  ],
+  "source_domain": "跨领域内容创作方法论",
+  "target_domains": [
+    "财富认知",
+    "商业思维",
+    "经济知识",
+    "消费行为",
+    "金融素养"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "psychology",
+    "财富优先",
+    "预置基础方法论",
+    "未经实测验证"
+  ],
+  "status": "approved",
+  "notes": "基于编辑性归纳与公开行业趋势的候选机制；行业报告支持财经知识内容需求趋势，不直接证明本卡机制为爆款。未取得具体作品的表现数据。",
+  "seed_type": "editorial_methodology",
+  "approval_basis": "user_requested_preloaded_baseline",
+  "approved_at": "2026-10-29T00:00:00+00:00"
+}

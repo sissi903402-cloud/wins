@@ -1,0 +1,41 @@
+{
+  "storyHookRevision": 30,
+  "sourceHookText": "老李带着队伍走到山口，前面正有人拦着。他明明最会打仗，这一回却先叫大家把枪收起来。枪一收，队伍接下来怎么过这个山口？",
+  "sourceHookMechanismBrief": {
+    "revision": "SOURCE-HOOK-01",
+    "sourceSubject": "老李",
+    "mechanisms": [
+      {"transferAspect":"异常物件悬念","evidence":"先抛出不合常理的物件动作，延迟解释用途"},
+      {"transferAspect":"极限时间压迫","evidence":"用明确时限与眼前阻碍同时制造推进压力"},
+      {"transferAspect":"反常选择追问","evidence":"让人物先做反常选择，再追问选择原因"}
+    ]
+  },
+  "storyHookState": {
+    "revision": 30,
+    "entries": [
+      {"id":"SH-001","name":"异常细节证物","status":"active"},
+      {"id":"SH-004","name":"精准时间极境","status":"active"},
+      {"id":"SH-006","name":"身份能力反差","status":"active"},
+      {"id":"SH-008","name":"反常行为追因","status":"active"},
+      {"id":"SH-010","name":"结果前置缺因","status":"active"},
+      {"id":"SH-020","name":"绝境生路","status":"active"},
+      {"id":"SH-023","name":"感官触发旧事","status":"active"},
+      {"id":"SH-024","name":"微观细节设问","status":"active"},
+      {"id":"SH-028","name":"未竟关系缺口","status":"active"},
+      {"id":"SH-029","name":"关键瞬间定格","status":"active"}
+    ]
+  },
+  "hooks": [
+    {"id":"H01","hookText":"天还没亮，队伍只剩最后一口水。按常理，这口水该留给最需要走路的人。老周却先把它递给了身边的小战士，他为什么这样做？","structureId":"SH-001","structureName":"异常细节证物","fitReason":"从递水动作进故事","trackingQuestion":"他为什么把水让出去？","delayedInformation":"水从哪里来","bodyPayoff":"讲清递水后的行动与结果","riskNote":"不替人物编动机"},
+    {"id":"H02","hookText":"凌晨三点，队伍赶到江边，后面的人越追越近。按常理，到了江边就该马上上船。可岸边一条船也没有，老周准备怎么带大家过去？","structureId":"SH-004","structureName":"精准时间极境","fitReason":"从受阻现场进入","trackingQuestion":"他们怎么过江？","delayedInformation":"过江办法","bodyPayoff":"兑现找船和渡江行动","riskNote":"时间须有依据"},
+    {"id":"H03","hookText":"老周带着队伍走到河边，前面已经没有船了。他明明最会游水，这一回却先叫大家把绳子解下来。绳子一解，队伍接下来怎么过这条河？","structureId":"SH-006","structureName":"身份能力反差","fitReason":"用选择打开人物","trackingQuestion":"为什么解绳？","delayedInformation":"当时的限制","bodyPayoff":"交代选择与后果","riskNote":"不虚构原因"},
+    {"id":"H04","hookText":"队伍都在往前撤，来路已经越来越危险。按常理，这时谁也不会再往回走。老周却突然转身走了回去，他到底要找什么？","structureId":"SH-008","structureName":"反常行为追因","fitReason":"从反常动作进入","trackingQuestion":"他回去找什么？","delayedInformation":"返回原因","bodyPayoff":"兑现返回行动和代价","riskNote":"动作须可核实"},
+    {"id":"H05","hookText":"队伍过江前，老周一直护着一个同伴。按常理，两个人过了江就能一起离开。可队伍上岸后只剩老周一个人，中间发生了什么？","structureId":"SH-010","structureName":"结果前置缺因","fitReason":"从结果倒回过程","trackingQuestion":"中间发生了什么？","delayedInformation":"掉队原因","bodyPayoff":"讲清行动因果链","riskNote":"不把相关写成因果"},
+    {"id":"H06","hookText":"队伍被逼到江边，前面没有桥，后面还有人追。按常理，一根绳子根本带不了这么多人过江。可老周手里偏偏只剩这根绳子，他准备怎么用？","structureId":"SH-020","structureName":"绝境生路","fitReason":"直接进入危机","trackingQuestion":"一根绳子怎么带人过去？","delayedInformation":"应对办法","bodyPayoff":"兑现完整行动链","riskNote":"不靠巧合解围"},
+    {"id":"H07","hookText":"很多年后，老周和人谈起那支过江的队伍。按常理，一阵普通水声不该让人有什么反应。可他一听见水声，手还是会下意识攥紧，那晚到底发生了什么？","structureId":"SH-023","structureName":"感官触发旧事","fitReason":"从身体反应牵出旧事","trackingQuestion":"那晚发生了什么？","delayedInformation":"水声与往事的联系","bodyPayoff":"交代反应来源","riskNote":"不擅自诊断"},
+    {"id":"H08","hookText":"队伍马上要过江，老周先停下来系紧鞋带。按常理，眼前最急的是找船，不是管鞋带。可他偏偏先做了这个小动作，这和接下来的过江有什么关系？","structureId":"SH-024","structureName":"微观细节设问","fitReason":"用小动作打开故事","trackingQuestion":"系鞋带有什么用？","delayedInformation":"动作原因","bodyPayoff":"给出有来源的答案","riskNote":"不能把推测当答案"},
+    {"id":"H09","hookText":"老周答应过要和小陈一起回家，两个人随后跟着队伍过江。按常理，过了江就离回家更近一步。可上岸以后，队伍里只剩下一个人，另一个人去了哪里？","structureId":"SH-028","structureName":"未竟关系缺口","fitReason":"从两人关系进入","trackingQuestion":"谁没能回来？","delayedInformation":"缺席经过","bodyPayoff":"交代约定和结局","riskNote":"不虚构承诺"},
+    {"id":"H10","hookText":"队伍走进江里，水很快没到人的胸口。按常理，这时先保住自己最要紧。可老周还把装药的布袋高高举着，他为什么不肯放下？","structureId":"SH-029","structureName":"关键瞬间定格","fitReason":"定格行动瞬间","trackingQuestion":"他为什么不肯放下？","delayedInformation":"布袋的用途","bodyPayoff":"解释前因后果","riskNote":"画面须有来源"}
+  ],
+  "records": []
+}

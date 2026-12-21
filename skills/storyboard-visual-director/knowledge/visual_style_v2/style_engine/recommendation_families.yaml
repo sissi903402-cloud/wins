@@ -1,0 +1,144 @@
+version: '1.0'
+purpose: 缩小默认推荐池，保留近似风格的条件能力，并保证A/B/C具有可见制作差异
+
+core_base_styles:
+- VS0101
+- VS0102
+- VS0105
+- VS0203
+- VS0204
+- VS0205
+- VS0207
+- VS0208
+- VS0301
+- VS0302
+- VS0303
+- VS0304
+- VS0305
+- VS0306
+- VS0307
+- VS0308
+- VS0309
+- VS0401
+- VS0402
+- VS0403
+- VS0404
+- VS0405
+- VS0406
+- VS0407
+- VS0409
+- VS0410
+- VS0501
+- VS0502
+- VS0503
+- VS0504
+- VS0506
+
+conditional_base_variants:
+  VS0103:
+    replaces: VS0101
+    triggers: [事件现场, 公共活动, 新闻纪实, 现场行动关系]
+  VS0104:
+    replaces: VS0101
+    triggers: [档案段落, 年代回忆, 档案照片语汇, 历史资料感]
+  VS0106:
+    replaces: VS0102
+    triggers: [城市街头, 流动人群, 偶遇瞬间, 街头生活]
+  VS0107:
+    replaces: VS0102
+    triggers: [家庭相册, 童年快照, 非完美生活瞬间, 亲近拍摄视角]
+  VS0108:
+    replaces: VS0102
+    triggers: [自然光生活, 乡村日常, 生活观察, 克制疗愈]
+  VS0201:
+    replaces: VS0203
+    triggers: [明确1980年代, 八十年代家庭生活, 八十年代成长记忆]
+  VS0202:
+    replaces: VS0203
+    triggers: [明确1990年代, 九十年代青春, 九十年代家庭记忆]
+  VS0206:
+    replaces: VS0205
+    triggers: [连续剧情动作, 明确电影暂停帧, 镜头前后动作衔接]
+  VS0408:
+    replaces: VS0407
+    triggers: [明确Risograph, 孔版印刷, 油墨网点, 轻微套印偏差]
+  VS0505:
+    replaces: VS0501
+    triggers: [明确宋画, 宋代绘画语汇, 静观自然, 清雅小景]
+
+core_overlays:
+- VS0507
+- VS0601
+- VS0602
+- VS0603
+- VS0604
+- VS0605
+- VS0607
+
+conditional_overlay_variants:
+  VS0606:
+    replaces: VS0602
+    triggers: [连续梦境空间, 梦中电影感, 柔和非现实记忆]
+  VS0608:
+    replaces: VS0604
+    triggers: [明确哲思意象, 人生选择, 自我接纳, 通俗可读的观点空间化]
+
+family_by_style:
+  VS0101: historical-documentary
+  VS0102: humanist-documentary
+  VS0103: historical-documentary
+  VS0104: historical-documentary
+  VS0105: blackwhite-cinema
+  VS0106: humanist-documentary
+  VS0107: humanist-documentary
+  VS0108: humanist-documentary
+  VS0201: nostalgic-film
+  VS0202: nostalgic-film
+  VS0203: nostalgic-film
+  VS0204: color-film-realism
+  VS0205: modern-cinema
+  VS0206: modern-cinema
+  VS0207: eastern-cinema
+  VS0208: epic-cinema
+  VS0301: painting-delicate
+  VS0302: painting-classical
+  VS0303: painting-expressive
+  VS0304: painting-expressive
+  VS0305: painting-soft
+  VS0306: drawing-monochrome
+  VS0307: painting-expressive
+  VS0308: mural-painting
+  VS0309: painting-expressive
+  VS0401: soft-illustration
+  VS0402: soft-illustration
+  VS0403: soft-illustration
+  VS0404: editorial-illustration
+  VS0405: editorial-illustration
+  VS0406: relief-print
+  VS0407: limited-color-print
+  VS0408: limited-color-print
+  VS0409: blackboard-wealth
+  VS0410: paper-wealth-cartoon
+  VS0501: eastern-traditional
+  VS0502: eastern-traditional
+  VS0503: eastern-traditional
+  VS0504: eastern-traditional
+  VS0505: eastern-traditional
+  VS0506: eastern-traditional
+  VS0507: spatial-overlay
+  VS0601: poetic-reality-overlay
+  VS0602: nonreal-cinema-overlay
+  VS0603: surreal-overlay
+  VS0604: symbolism-overlay
+  VS0605: minimal-concept-overlay
+  VS0606: nonreal-cinema-overlay
+  VS0607: memory-overlay
+  VS0608: symbolism-overlay
+
+rules:
+  default_candidate_source: core_base_styles
+  directions_must_use_distinct_families: true
+  variant_replaces_parent: true
+  variant_and_parent_cannot_coexist: true
+  overlays_are_not_standalone_base_directions: true
+  explicit_user_style_overrides_tier: true

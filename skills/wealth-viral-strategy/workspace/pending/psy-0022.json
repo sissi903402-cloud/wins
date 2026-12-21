@@ -1,0 +1,20 @@
+{
+  "id": "PSY-0022",
+  "category": "psychology",
+  "title": "行动控制与工具带走",
+  "mechanism": "把宏大目标转化为当下可执行的小动作、工具或练习，提升受众对问题的控制感和后续使用价值。",
+  "steps": ["定义一个具体可控的问题", "给出公式、清单或最小动作", "说明使用条件和风险", "邀请记录结果而非承诺收益"],
+  "applicable_contexts": ["记账与预算", "创业计算", "学习与职业成长", "收藏型干货"],
+  "failure_conditions": ["用简单动作承诺收入翻倍", "工具缺少使用条件", "行动号召只是索取点赞关注"],
+  "source_ids": ["SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "finance_education", "career"],
+  "evidence_level": "hypothesis",
+  "tags": ["传播心理方向", "控制感", "行动", "工具"],
+  "status": "pending",
+  "notes": "来源中的省下10万元、收入至少翻倍等保证性表达不纳入可用规则。",
+  "formula": "具体问题 → 可用工具 → 最小动作 → 使用边界 → 结果记录",
+  "related_existing_cards": ["PSY-0007"],
+  "psychology_variants": ["05 工具带走心理", "24 自我提升心理", "26 简单行动心理", "28 时间复利心理", "36 收藏价值心理", "56 最小行动单元心理", "70 行动召唤心理", "78 时间复利心理"],
+  "supplemental_observations": ["落地闭环：内容结尾提供一个真实可执行的行动点"]
+}

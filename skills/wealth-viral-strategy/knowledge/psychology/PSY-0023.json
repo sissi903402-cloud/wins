@@ -1,0 +1,56 @@
+{
+  "id": "PSY-0023",
+  "category": "psychology",
+  "title": "社交扩散与身份表达",
+  "mechanism": "让内容具备可转述的观点、可帮助的对象或可讨论的问题，使分享行为同时满足表达自我、帮助他人或发起讨论的需要。",
+  "steps": [
+    "明确内容可被转述的核心价值",
+    "识别分享者和接收者关系",
+    "提供自然且不强迫的分享场景",
+    "避免用道德压力索取转发"
+  ],
+  "applicable_contexts": [
+    "观点讨论",
+    "实用提醒",
+    "群体共鸣",
+    "互动挑战"
+  ],
+  "failure_conditions": [
+    "强迫或羞辱观众转发",
+    "用身份优越感排斥他人",
+    "挑战涉及隐私、金钱炫耀或危险行为"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "career"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "传播心理方向",
+    "社交货币",
+    "分享",
+    "讨论"
+  ],
+  "status": "approved",
+  "notes": "转发只能作为可能行为，不应宣称某种话术必然提高传播。",
+  "formula": "可转述价值 → 特定接收对象 → 身份/帮助/讨论动机 → 自然分享",
+  "related_existing_cards": [
+    "PSY-0008"
+  ],
+  "psychology_variants": [
+    "31 社交货币心理",
+    "32 证明正确心理",
+    "33 帮助他人心理",
+    "34 身份标签心理",
+    "35 情绪宣泄心理",
+    "38 制造讨论心理",
+    "39 怀旧共鸣心理",
+    "40 挑战行动心理"
+  ],
+  "approved_at": "2026-10-29T16:29:58.203345+00:00"
+}

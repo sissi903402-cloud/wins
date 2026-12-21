@@ -1,0 +1,17 @@
+{
+  "id": "TECH-0016",
+  "category": "techniques",
+  "title": "长期创作与观点资产",
+  "mechanism": "把创作视为长期学习、观点积累和信任建设，用连续样本代替单条爆款评价账号。",
+  "steps": ["设定阶段性练习周期", "持续输入并形成个人判断", "观察长期趋势而非单条波动", "在真实边界内稳定输出"],
+  "applicable_contexts": ["账号长期规划", "创作者心态", "财经知识IP"],
+  "failure_conditions": ["长期主义成为不复盘的借口", "鲜明观点等于绝对化", "追求完成而忽略事实错误"],
+  "source_ids": ["SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": ["wealth", "business", "career"],
+  "evidence_level": "hypothesis",
+  "tags": ["创作技巧方向", "长期主义", "观点资产", "学习"],
+  "status": "pending",
+  "formula": "持续输入 → 形成判断 → 稳定输出 → 长期复盘 → 信任积累",
+  "technique_variants": ["AG17 持续输出个人观点", "AG18 做长期主义内容", "AG20 保持学生心态", "CA16 不追求完美先完成", "CA17 接受真实争议", "CA19 不盲追热点而积累观点", "CA20 把观众当朋友", "LC16 30条练习周期", "LC18 输出倒逼输入", "LC19 保持学生心态", "LC20 做长期主义者"]
+}

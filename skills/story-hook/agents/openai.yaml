@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Hook"
+  short_description: "真实人物故事开头口播 Hook 结构提炼、积累与生成工具"
+  default_prompt: "Use $story-hook to extract or generate opening narration Hooks for a real-person story."

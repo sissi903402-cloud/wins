@@ -1,0 +1,59 @@
+{
+  "id": "TECH-0013",
+  "category": "techniques",
+  "title": "垂直定位与品牌识别",
+  "mechanism": "用清晰受众承诺、稳定身份标签和一致视觉语言，让不同内容持续指向同一账号定位。",
+  "steps": [
+    "定义目标受众和核心价值",
+    "确定3至5个内容边界",
+    "统一简介、封面和视觉锚点",
+    "定期检查内容是否仍服务定位"
+  ],
+  "applicable_contexts": [
+    "财富认知账号定位",
+    "个人IP建设",
+    "主页改版"
+  ],
+  "failure_conditions": [
+    "虚构身份或履历",
+    "垂直等于重复同一内容",
+    "视觉统一掩盖内容空洞"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-TECHNIQUE-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "创作技巧方向",
+    "账号定位",
+    "品牌识别",
+    "IP"
+  ],
+  "status": "approved",
+  "notes": "身份、收入和职业经历必须真实；有意品牌语与无意识口头禅分开管理。",
+  "formula": "受众 → 价值承诺 → 内容边界 → 身份标签 → 视觉一致性",
+  "related_existing_cards": [
+    "TECH-0009",
+    "TECH-0011"
+  ],
+  "technique_variants": [
+    "AG01 内容标签要垂直",
+    "AG03 封面标题统一风格",
+    "AG04 简介写清楚你是谁和能提供什么",
+    "AG05 每条视频强化个人标签",
+    "DT20 统一片头片尾",
+    "MI15 固定视觉锚点",
+    "LC01 固定身份标签",
+    "LC02 用标志性表达强化记忆",
+    "PR10 底部固定slogan",
+    "EX20 下期见仪式感",
+    "MX13 统一视觉风格"
+  ],
+  "approved_at": "2026-10-30T07:36:19.976194+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "TECH-0001",
+  "category": "techniques",
+  "title": "预期与结果反差（演示卡）",
+  "mechanism": "将观众普遍相信的预期与可核实的反例并置，形成需要解释的认知落差。",
+  "steps": [
+    "识别普遍预期",
+    "找到真实例外",
+    "解释差异而非夸大结论"
+  ],
+  "applicable_contexts": [
+    "消费与储蓄",
+    "职业收入"
+  ],
+  "failure_conditions": [
+    "以个例冒充普遍规律"
+  ],
+  "source_ids": [
+    "SRC-DEMO"
+  ],
+  "source_domain": "wealth",
+  "target_domains": [
+    "wealth"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "反常识",
+    "认知反差",
+    "预置基础方法论",
+    "未经实测验证"
+  ],
+  "status": "approved",
+  "notes": "演示用途，非真实爆款研究结果；勿未经用户确认入库",
+  "seed_type": "editorial_methodology",
+  "approval_basis": "user_requested_preloaded_baseline",
+  "approved_at": "2026-10-29T00:00:00+00:00"
+}

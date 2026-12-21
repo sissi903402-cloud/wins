@@ -1,0 +1,63 @@
+{
+  "id": "PSY-0013",
+  "category": "psychology",
+  "title": "认知冲突与纠偏驱动",
+  "mechanism": "先呈现受众旧认知与新解释之间的张力，再通过可核验论证完成纠偏，使注意力从判断真假转向理解原因。",
+  "steps": [
+    "明确受众普遍认知",
+    "提出有边界的不同解释",
+    "用事实、计算或案例验证",
+    "给出适用条件和行动结论"
+  ],
+  "applicable_contexts": [
+    "财富误区纠偏",
+    "反鸡汤内容",
+    "财经概念解释",
+    "观点型口播"
+  ],
+  "failure_conditions": [
+    "为了反常识而制造错误结论",
+    "用个案代替普遍证据",
+    "否定旧观点后不给验证过程"
+  ],
+  "source_ids": [
+    "SRC-20261030-WEALTH-PSYCHOLOGY-BATCH-001"
+  ],
+  "source_domain": "wealth_content_strategy",
+  "target_domains": [
+    "wealth",
+    "business",
+    "finance_education"
+  ],
+  "evidence_level": "hypothesis",
+  "tags": [
+    "传播心理方向",
+    "认知冲突",
+    "纠偏",
+    "待数据核验"
+  ],
+  "status": "approved",
+  "notes": "与原子卡PSY-0001认知落差相关，但本卡强调从冲突到验证再到纠偏的完整操作链。",
+  "formula": "旧认知 → 有边界的新结论 → 证据验证 → 认知更新 → 应用边界",
+  "related_existing_cards": [
+    "PSY-0001",
+    "PSY-0003"
+  ],
+  "psychology_variants": [
+    "01 认知冲突心理",
+    "07 反鸡汤心理",
+    "12 简化复杂心理",
+    "30 意外结局心理",
+    "46 反常识验证心理",
+    "52 否定式开场心理",
+    "60 结果前置心理",
+    "63 否定-肯定结构心理",
+    "80 意外结局心理",
+    "91 认知升级心理",
+    "93 反常识验证心理"
+  ],
+  "supplemental_observations": [
+    "反常识切入：打破固有认知后必须兑现解释"
+  ],
+  "approved_at": "2026-10-29T16:29:57.502180+00:00"
+}
