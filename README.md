@@ -2,7 +2,7 @@
 
 这是从当前 Windows Codex 环境整理出的活动准本，目标是在 Windows 与 macOS 间通过 Git 同步，而不是复制整套 Codex 用户目录。
 
-仓库包含 57 个自定义 Skill、本次选取的来财／故事号爆／财富爆／IP爆工作流、缺失的子 Skill、运行所需的正式知识索引，以及暂停状态的 Automation 模板。登录凭据、会话记录、系统 Skill、插件缓存、原始电子书、隔离区、构建缓存和机器临时文件不在仓库中。
+仓库包含 58 个自定义 Skill、本次选取的来财／故事号爆／财富爆／IP爆／真人剧情工作流、缺失的子 Skill、运行所需的正式知识索引，以及暂停状态的 Automation 模板。登录凭据、会话记录、系统 Skill、插件缓存、原始电子书、隔离区、构建缓存和机器临时文件不在仓库中。
 
 ## Mac 安装
 
@@ -53,3 +53,7 @@ powershell -ExecutionPolicy Bypass -File scripts/install-windows.ps1 -Target "D:
 
 官方资料说明，仓库级 Skill 可放在 `.agents/skills/`，用户级 Skill 可放在 `~/.agents/skills/`；Skill 目录应包含带 `name` 和 `description` 的 `SKILL.md`。本仓库使用 `skills/` 作为 Git 准本，再由安装器链接到用户级目录。
 
+
+## 真人剧情
+
+[真人剧情 Skill](skills/juqingzhenren-skill/SKILL.md) 随安装脚本一起安装。原文中的 koubo 对应本仓库的 koubo-skill。huanjing-skill 未随包安装，缺少时按真人剧情说明中的环境描写规则执行。
